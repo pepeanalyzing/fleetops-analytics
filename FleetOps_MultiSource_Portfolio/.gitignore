@@ -1,0 +1,15 @@
+@"
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+"@ | Set-Content -Path .gitignore -Encoding utf8

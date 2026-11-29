@@ -1,0 +1,43 @@
+vehicle_id,registration,vehicle_type,make,model_year,home_depot,vehicle_status,total_trips,total_distance_km,total_engine_hours,total_idle_minutes,average_distance_km,time_quality_exceptions
+BUS-034,NZ1033,Mini Coach,Scania,2021,Hastings,Active,37,7448.8,160.85,1669,201.32,18
+BUS-015,NZ1014,Coach,Scania,2020,Palmerston North,Active,43,8362.6,190.44,2320,194.48,21
+BUS-029,NZ1028,Coach,Scania,2023,Napier,Active,38,7913.4,172.34,2176,208.25,22
+BUS-037,NZ1036,School Bus,Yutong,2022,Napier,Active,47,9191.6,199.69,2725,195.57,26
+BUS-011,NZ1010,Urban Bus,MAN,2018,Palmerston North,Active,29,6910.4,149.75,1562,238.29,21
+BUS-041,NZ1040,Coach,Yutong,2017,Napier,Active,34,7015.5,156.22,1686,206.34,12
+BUS-006,NZ1005,Coach,Mercedes-Benz,2018,Hastings,Active,42,7171.9,153.47,2258,170.76,21
+BUS-018,NZ1017,Urban Bus,Yutong,2025,Hastings,Active,47,8850.5,198.14,2490,188.31,19
+BUS-033,NZ1032,Coach,Scania,2015,Napier,Active,40,7256.5,163.23,2262,181.41,17
+BUS-038,NZ1037,Coach,Yutong,2017,Hastings,Active,43,9727.8,216.5,1920,226.23,18
+BUS-005,NZ1004,Urban Bus,Yutong,2024,Napier,Active,41,7270.7,153.45,2206,177.33,23
+BUS-023,NZ1022,Coach,Volvo,2019,Palmerston North,Active,43,8229.4,183.8,2070,191.38,21
+BUS-024,NZ1023,Urban Bus,Yutong,2021,Wellington,Active,42,7628.2,169.5,2079,181.62,22
+BUS-031,NZ1030,Mini Coach,Scania,2022,Palmerston North,Standby,42,9239.2,206.83,1890,219.98,18
+BUS-003,NZ1002,Urban Bus,Yutong,2016,Palmerston North,Active,38,7738.5,164.73,1721,203.64,15
+BUS-004,NZ1003,Urban Bus,Yutong,2019,Wellington,Active,39,6565.3,146.38,1807,168.34,19
+BUS-021,NZ1020,School Bus,Scania,2015,Napier,Active,42,7541.4,167.18,1988,179.56,19
+BUS-016,NZ1015,Coach,MAN,2015,Wellington,Active,31,6006.4,130.47,1397,193.75,14
+BUS-010,NZ1009,Urban Bus,Scania,2024,Hastings,Active,43,8341.3,181.06,1989,193.98,22
+BUS-014,NZ1013,Urban Bus,Mercedes-Benz,2024,Hastings,Active,38,6296.4,146.87,2098,170.17,23
+BUS-025,NZ1024,School Bus,Volvo,2024,Napier,Active,39,7146.4,160.3,2027,183.24,18
+BUS-032,NZ1031,Urban Bus,Mercedes-Benz,2015,Wellington,Active,46,9647.0,215.78,2420,209.72,19
+BUS-035,NZ1034,Mini Coach,MAN,2021,Palmerston North,Active,43,8926.5,198.1,2398,207.59,21
+BUS-002,NZ1001,Mini Coach,Scania,2016,Hastings,Active,40,7258.2,154.58,1904,181.46,19
+BUS-027,NZ1026,Mini Coach,Scania,2016,Palmerston North,Active,42,9057.8,199.87,1955,215.66,23
+BUS-007,NZ1006,Coach,Yutong,2021,Palmerston North,Active,29,5882.1,127.34,1443,202.83,10
+BUS-028,NZ1027,Coach,Volvo,2022,Wellington,Active,49,8671.0,186.14,2353,176.96,18
+BUS-026,NZ1025,Urban Bus,MAN,2023,Hastings,Active,33,6713.7,147.19,1834,203.45,19
+BUS-040,NZ1039,Coach,Volvo,2017,Wellington,Active,42,6377.8,146.25,2063,151.85,29
+BUS-008,NZ1007,Urban Bus,Yutong,2019,Wellington,Active,47,9340.9,207.06,2450,198.74,21
+BUS-020,NZ1019,Mini Coach,Mercedes-Benz,2015,Wellington,Active,38,7704.3,169.05,2098,202.74,16
+BUS-017,NZ1016,Coach,Scania,2016,Napier,Active,43,9369.5,206.32,2114,217.9,21
+BUS-013,NZ1012,Coach,Scania,2015,Napier,Active,55,10337.9,219.55,2999,187.96,30
+BUS-001,NZ1000,Mini Coach,MAN,2016,Napier,Active,34,5607.9,124.1,1585,164.94,14
+BUS-039,NZ1038,Urban Bus,MAN,2025,Palmerston North,Active,43,7628.1,172.8,2360,177.4,26
+BUS-022,NZ1021,Mini Coach,Yutong,2019,Hastings,Standby,43,7200.6,160.96,2111,167.46,19
+BUS-019,NZ1018,School Bus,Mercedes-Benz,2017,Palmerston North,Active,42,8626.7,191.79,1938,205.4,18
+BUS-012,NZ1011,Urban Bus,Mercedes-Benz,2018,Wellington,Active,37,6519.7,146.4,2211,176.21,16
+BUS-009,NZ1008,School Bus,Mercedes-Benz,2025,Napier,Active,33,5743.9,123.31,1858,174.06,15
+BUS-030,NZ1029,Urban Bus,MAN,2015,Hastings,Active,35,6585.8,144.43,1724,188.17,14
+BUS-042,NZ1041,School Bus,Yutong,2019,Hastings,Active,38,6669.9,153.65,2185,175.52,22
+BUS-036,NZ1035,School Bus,MAN,2020,Wellington,Active,40,6343.3,140.72,1848,158.58,21

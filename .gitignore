@@ -1,0 +1,36 @@
+﻿# Environment variables and credentials
+.env
+.env.*
+!.env.example
+profiles.yml
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# dbt generated files
+fleetops_analytics/target/
+fleetops_analytics/logs/
+fleetops_analytics/dbt_packages/
+
+# Sensitive key files
+*.pem
+*.key

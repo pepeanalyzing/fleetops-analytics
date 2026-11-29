@@ -1,0 +1,31 @@
+# PURPOSE: Configure the FleetOps Analytics Engineering project.
+
+name: 'fleetops_analytics'
+version: '1.0.0'
+config-version: 2
+
+# PURPOSE: Connect this project to the DuckDB profile.
+profile: 'fleetops_analytics'
+
+# PURPOSE: Define dbt project resource directories.
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+# PURPOSE: Define folders removed when dbt clean runs.
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# PURPOSE: Configure how dbt builds each transformation layer.
+models:
+  fleetops_analytics:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

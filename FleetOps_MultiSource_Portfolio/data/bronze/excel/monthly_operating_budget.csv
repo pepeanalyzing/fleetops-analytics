@@ -1,0 +1,193 @@
+period_month,depot,cost_category,budget_nzd
+2025-01-01,Napier,Fuel,18150.17
+2025-01-01,Napier,Maintenance,12219.37
+2025-01-01,Napier,Driver Labour,45253.76
+2025-01-01,Napier,Other Operations,9750.32
+2025-01-01,Hastings,Fuel,19202.0
+2025-01-01,Hastings,Maintenance,10283.52
+2025-01-01,Hastings,Driver Labour,37043.95
+2025-01-01,Hastings,Other Operations,8072.5
+2025-01-01,Palmerston North,Fuel,17807.69
+2025-01-01,Palmerston North,Maintenance,12832.89
+2025-01-01,Palmerston North,Driver Labour,41225.75
+2025-01-01,Palmerston North,Other Operations,9150.98
+2025-01-01,Wellington,Fuel,17176.35
+2025-01-01,Wellington,Maintenance,10260.71
+2025-01-01,Wellington,Driver Labour,45779.1
+2025-01-01,Wellington,Other Operations,8864.24
+2025-02-01,Napier,Fuel,18760.26
+2025-02-01,Napier,Maintenance,12282.0
+2025-02-01,Napier,Driver Labour,43498.24
+2025-02-01,Napier,Other Operations,8096.37
+2025-02-01,Hastings,Fuel,16673.55
+2025-02-01,Hastings,Maintenance,12098.61
+2025-02-01,Hastings,Driver Labour,38804.27
+2025-02-01,Hastings,Other Operations,8932.61
+2025-02-01,Palmerston North,Fuel,19193.08
+2025-02-01,Palmerston North,Maintenance,11495.0
+2025-02-01,Palmerston North,Driver Labour,39078.47
+2025-02-01,Palmerston North,Other Operations,7963.67
+2025-02-01,Wellington,Fuel,16813.66
+2025-02-01,Wellington,Maintenance,11450.79
+2025-02-01,Wellington,Driver Labour,44194.12
+2025-02-01,Wellington,Other Operations,8706.85
+2025-03-01,Napier,Fuel,17097.87
+2025-03-01,Napier,Maintenance,12903.03
+2025-03-01,Napier,Driver Labour,44900.9
+2025-03-01,Napier,Other Operations,10170.18
+2025-03-01,Hastings,Fuel,19338.09
+2025-03-01,Hastings,Maintenance,11712.96
+2025-03-01,Hastings,Driver Labour,41012.41
+2025-03-01,Hastings,Other Operations,10232.5
+2025-03-01,Palmerston North,Fuel,19470.92
+2025-03-01,Palmerston North,Maintenance,12808.73
+2025-03-01,Palmerston North,Driver Labour,46109.63
+2025-03-01,Palmerston North,Other Operations,8666.79
+2025-03-01,Wellington,Fuel,17321.89
+2025-03-01,Wellington,Maintenance,10191.58
+2025-03-01,Wellington,Driver Labour,44234.77
+2025-03-01,Wellington,Other Operations,8362.9
+2025-04-01,Napier,Fuel,18289.65
+2025-04-01,Napier,Maintenance,13081.76
+2025-04-01,Napier,Driver Labour,47065.66
+2025-04-01,Napier,Other Operations,10202.25
+2025-04-01,Hastings,Fuel,18812.84
+2025-04-01,Hastings,Maintenance,10920.68
+2025-04-01,Hastings,Driver Labour,45344.68
+2025-04-01,Hastings,Other Operations,10024.12
+2025-04-01,Palmerston North,Fuel,19233.75
+2025-04-01,Palmerston North,Maintenance,11248.54
+2025-04-01,Palmerston North,Driver Labour,38696.17
+2025-04-01,Palmerston North,Other Operations,10043.21
+2025-04-01,Wellington,Fuel,20454.76
+2025-04-01,Wellington,Maintenance,10734.81
+2025-04-01,Wellington,Driver Labour,38707.86
+2025-04-01,Wellington,Other Operations,8223.82
+2025-05-01,Napier,Fuel,17950.63
+2025-05-01,Napier,Maintenance,12287.93
+2025-05-01,Napier,Driver Labour,46445.97
+2025-05-01,Napier,Other Operations,9454.38
+2025-05-01,Hastings,Fuel,17359.19
+2025-05-01,Hastings,Maintenance,12930.19
+2025-05-01,Hastings,Driver Labour,42550.02
+2025-05-01,Hastings,Other Operations,9477.53
+2025-05-01,Palmerston North,Fuel,17214.44
+2025-05-01,Palmerston North,Maintenance,11655.5
+2025-05-01,Palmerston North,Driver Labour,43030.11
+2025-05-01,Palmerston North,Other Operations,8546.75
+2025-05-01,Wellington,Fuel,19571.85
+2025-05-01,Wellington,Maintenance,12489.26
+2025-05-01,Wellington,Driver Labour,38480.71
+2025-05-01,Wellington,Other Operations,8003.61
+2025-06-01,Napier,Fuel,17314.08
+2025-06-01,Napier,Maintenance,12357.37
+2025-06-01,Napier,Driver Labour,45570.6
+2025-06-01,Napier,Other Operations,9577.0
+2025-06-01,Hastings,Fuel,17003.95
+2025-06-01,Hastings,Maintenance,10353.1
+2025-06-01,Hastings,Driver Labour,42145.6
+2025-06-01,Hastings,Other Operations,8535.07
+2025-06-01,Palmerston North,Fuel,20379.91
+2025-06-01,Palmerston North,Maintenance,12291.77
+2025-06-01,Palmerston North,Driver Labour,44088.08
+2025-06-01,Palmerston North,Other Operations,8052.41
+2025-06-01,Wellington,Fuel,18069.3
+2025-06-01,Wellington,Maintenance,10587.11
+2025-06-01,Wellington,Driver Labour,38375.54
+2025-06-01,Wellington,Other Operations,8101.61
+2025-07-01,Napier,Fuel,17478.19
+2025-07-01,Napier,Maintenance,12848.19
+2025-07-01,Napier,Driver Labour,46865.71
+2025-07-01,Napier,Other Operations,8000.22
+2025-07-01,Hastings,Fuel,19387.97
+2025-07-01,Hastings,Maintenance,12895.45
+2025-07-01,Hastings,Driver Labour,45462.3
+2025-07-01,Hastings,Other Operations,8949.72
+2025-07-01,Palmerston North,Fuel,17679.26
+2025-07-01,Palmerston North,Maintenance,12827.06
+2025-07-01,Palmerston North,Driver Labour,46860.24
+2025-07-01,Palmerston North,Other Operations,9798.54
+2025-07-01,Wellington,Fuel,16195.74
+2025-07-01,Wellington,Maintenance,11416.99
+2025-07-01,Wellington,Driver Labour,39326.7
+2025-07-01,Wellington,Other Operations,9900.13
+2025-08-01,Napier,Fuel,16784.43
+2025-08-01,Napier,Maintenance,12157.33
+2025-08-01,Napier,Driver Labour,46010.92
+2025-08-01,Napier,Other Operations,10049.45
+2025-08-01,Hastings,Fuel,17729.04
+2025-08-01,Hastings,Maintenance,12072.73
+2025-08-01,Hastings,Driver Labour,46726.86
+2025-08-01,Hastings,Other Operations,10125.83
+2025-08-01,Palmerston North,Fuel,20101.08
+2025-08-01,Palmerston North,Maintenance,10226.83
+2025-08-01,Palmerston North,Driver Labour,45194.0
+2025-08-01,Palmerston North,Other Operations,9222.78
+2025-08-01,Wellington,Fuel,16690.8
+2025-08-01,Wellington,Maintenance,12837.97
+2025-08-01,Wellington,Driver Labour,40034.69
+2025-08-01,Wellington,Other Operations,9690.65
+2025-09-01,Napier,Fuel,15874.34
+2025-09-01,Napier,Maintenance,11718.84
+2025-09-01,Napier,Driver Labour,47311.32
+2025-09-01,Napier,Other Operations,9259.29
+2025-09-01,Hastings,Fuel,19541.85
+2025-09-01,Hastings,Maintenance,12308.74
+2025-09-01,Hastings,Driver Labour,40492.79
+2025-09-01,Hastings,Other Operations,8548.11
+2025-09-01,Palmerston North,Fuel,15896.39
+2025-09-01,Palmerston North,Maintenance,12456.44
+2025-09-01,Palmerston North,Driver Labour,43305.49
+2025-09-01,Palmerston North,Other Operations,9028.23
+2025-09-01,Wellington,Fuel,19031.61
+2025-09-01,Wellington,Maintenance,12807.88
+2025-09-01,Wellington,Driver Labour,41441.6
+2025-09-01,Wellington,Other Operations,8755.94
+2025-10-01,Napier,Fuel,16575.68
+2025-10-01,Napier,Maintenance,12968.01
+2025-10-01,Napier,Driver Labour,42024.2
+2025-10-01,Napier,Other Operations,8068.5
+2025-10-01,Hastings,Fuel,19899.07
+2025-10-01,Hastings,Maintenance,10261.27
+2025-10-01,Hastings,Driver Labour,42493.23
+2025-10-01,Hastings,Other Operations,8951.59
+2025-10-01,Palmerston North,Fuel,18519.92
+2025-10-01,Palmerston North,Maintenance,10275.2
+2025-10-01,Palmerston North,Driver Labour,38375.64
+2025-10-01,Palmerston North,Other Operations,8396.4
+2025-10-01,Wellington,Fuel,16788.54
+2025-10-01,Wellington,Maintenance,10576.64
+2025-10-01,Wellington,Driver Labour,45817.21
+2025-10-01,Wellington,Other Operations,8523.87
+2025-11-01,Napier,Fuel,17077.34
+2025-11-01,Napier,Maintenance,12727.19
+2025-11-01,Napier,Driver Labour,46634.68
+2025-11-01,Napier,Other Operations,9614.27
+2025-11-01,Hastings,Fuel,18722.38
+2025-11-01,Hastings,Maintenance,12838.17
+2025-11-01,Hastings,Driver Labour,45873.23
+2025-11-01,Hastings,Other Operations,8279.41
+2025-11-01,Palmerston North,Fuel,17835.7
+2025-11-01,Palmerston North,Maintenance,12006.41
+2025-11-01,Palmerston North,Driver Labour,47708.17
+2025-11-01,Palmerston North,Other Operations,9067.97
+2025-11-01,Wellington,Fuel,16068.94
+2025-11-01,Wellington,Maintenance,10665.55
+2025-11-01,Wellington,Driver Labour,44444.15
+2025-11-01,Wellington,Other Operations,9024.52
+2025-12-01,Napier,Fuel,16154.01
+2025-12-01,Napier,Maintenance,12337.73
+2025-12-01,Napier,Driver Labour,47538.82
+2025-12-01,Napier,Other Operations,8123.88
+2025-12-01,Hastings,Fuel,18135.69
+2025-12-01,Hastings,Maintenance,12053.46
+2025-12-01,Hastings,Driver Labour,43573.76
+2025-12-01,Hastings,Other Operations,8347.91
+2025-12-01,Palmerston North,Fuel,19156.4
+2025-12-01,Palmerston North,Maintenance,11554.38
+2025-12-01,Palmerston North,Driver Labour,38523.76
+2025-12-01,Palmerston North,Other Operations,9813.47
+2025-12-01,Wellington,Fuel,20508.71
+2025-12-01,Wellington,Maintenance,12677.44
+2025-12-01,Wellington,Driver Labour,44524.52
+2025-12-01,Wellington,Other Operations,7989.28

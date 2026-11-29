@@ -1,0 +1,1801 @@
+booking_id,customer_id,service_date,service_type,depot,quoted_amount_nzd,quote_status,quote_date
+BKG-00001,CUST-078,2025-06-28,Urban Service,Palmerston North,1483.39,Pending,2025-06-24
+BKG-00002,CUST-026,2025-02-15,Charter,Palmerston North,807.78,Accepted,2025-01-27
+BKG-00003,CUST-053,2025-12-11,Charter,Palmerston North,661.22,Accepted,2025-11-18
+BKG-00004,CUST-044,2025-01-23,Corporate Transfer,Palmerston North,575.09,Accepted,2025-01-13
+BKG-00005,CUST-060,2025-10-15,Intercity,Wellington,1066.32,Accepted,2025-09-11
+BKG-00006,CUST-026,2025-03-27,Urban Service,Wellington,774.45,Accepted,2025-02-26
+BKG-00007,CUST-015,2025-06-11,Corporate Transfer,Napier,1031.55,Accepted,2025-05-16
+BKG-00008,CUST-070,2025-11-19,School Contract,Palmerston North,2391.45,Declined,2025-10-17
+BKG-00009,CUST-085,2025-08-26,Urban Service,Hastings,1013.21,Pending,2025-08-16
+BKG-00010,CUST-070,2025-08-27,Charter,Hastings,980.14,Accepted,2025-07-26
+BKG-00011,CUST-047,2025-11-28,Urban Service,Palmerston North,604.26,Accepted,2025-11-24
+BKG-00012,CUST-050,2025-04-25,School Contract,Napier,834.71,Declined,2025-04-21
+BKG-00013,CUST-015,2025-03-24,Urban Service,Napier,1431.17,Accepted,2025-02-19
+BKG-00014,CUST-010,2025-06-26,School Contract,Palmerston North,1515.18,Accepted,2025-06-08
+BKG-00015,CUST-085,2025-05-17,Urban Service,Hastings,925.7,Accepted,2025-05-15
+BKG-00016,CUST-016,2025-04-19,Charter,Wellington,1212.29,Accepted,2025-04-16
+BKG-00017,CUST-050,2025-09-06,Urban Service,Hastings,1619.5,Declined,2025-08-27
+BKG-00018,CUST-008,2025-04-10,Corporate Transfer,Napier,757.98,Declined,2025-04-02
+BKG-00019,CUST-066,2025-03-08,Charter,Palmerston North,2036.83,Pending,2025-02-23
+BKG-00020,CUST-071,2025-08-13,Corporate Transfer,Palmerston North,2320.52,Declined,2025-07-20
+BKG-00021,CUST-070,2025-01-27,School Contract,Hastings,2026.64,Accepted,2025-01-11
+BKG-00022,CUST-079,2025-05-30,School Contract,Palmerston North,2132.45,Accepted,2025-05-25
+BKG-00023,CUST-017,2025-06-30,School Contract,Palmerston North,957.23,Declined,2025-06-18
+BKG-00024,CUST-063,2025-09-12,Urban Service,Hastings,1038.69,Declined,2025-08-28
+BKG-00025,CUST-048,2025-07-17,Urban Service,Palmerston North,1479.9,Declined,2025-06-22
+BKG-00026,CUST-078,2025-05-18,Corporate Transfer,Wellington,869.8,Accepted,2025-05-09
+BKG-00027,CUST-002,2025-08-13,Intercity,Palmerston North,3052.54,Accepted,2025-07-28
+BKG-00028,CUST-059,2025-10-04,Charter,Hastings,1980.97,Accepted,2025-09-10
+BKG-00029,CUST-068,2025-09-15,Corporate Transfer,Palmerston North,1005.23,Declined,2025-09-05
+BKG-00030,CUST-022,2025-08-14,Intercity,Napier,1237.42,Accepted,2025-07-31
+BKG-00031,CUST-015,2025-11-19,Intercity,Wellington,1586.46,Accepted,2025-10-16
+BKG-00032,CUST-056,2025-02-23,Charter,Palmerston North,1273.98,Accepted,2025-02-15
+BKG-00033,CUST-035,2025-02-08,Intercity,Wellington,663.53,Declined,2025-01-25
+BKG-00034,CUST-084,2025-02-11,Charter,Palmerston North,1357.12,Accepted,2025-02-09
+BKG-00035,CUST-087,2025-07-16,School Contract,Wellington,3013.2,Accepted,2025-07-07
+BKG-00036,CUST-060,2025-03-14,Corporate Transfer,Napier,466.01,Accepted,2025-02-14
+BKG-00037,CUST-036,2025-02-21,Urban Service,Napier,1735.92,Declined,2025-02-05
+BKG-00038,CUST-043,2025-09-08,Charter,Napier,2486.76,Accepted,2025-08-21
+BKG-00039,CUST-086,2025-11-01,Corporate Transfer,Palmerston North,918.11,Accepted,2025-10-09
+BKG-00040,CUST-057,2025-07-12,Urban Service,Hastings,2451.55,Accepted,2025-06-17
+BKG-00041,CUST-008,2025-05-17,School Contract,Wellington,2409.25,Accepted,2025-05-01
+BKG-00042,CUST-070,2025-05-30,Intercity,Napier,1637.74,Declined,2025-05-24
+BKG-00043,CUST-072,2025-01-18,Urban Service,Napier,425.21,Pending,2024-12-20
+BKG-00044,CUST-074,2025-07-29,Corporate Transfer,Hastings,1743.51,Accepted,2025-07-23
+BKG-00045,CUST-062,2025-05-24,Intercity,Palmerston North,638.78,Declined,2025-05-08
+BKG-00046,CUST-065,2025-07-02,Intercity,Hastings,464.75,Accepted,2025-06-17
+BKG-00047,CUST-087,2025-11-25,Intercity,Palmerston North,512.45,Declined,2025-11-22
+BKG-00048,CUST-068,2025-08-15,Urban Service,Palmerston North,305.15,Accepted,2025-07-21
+BKG-00049,CUST-030,2025-03-04,Charter,Palmerston North,1737.12,Accepted,2025-02-12
+BKG-00050,CUST-011,2025-07-20,Intercity,Wellington,2246.56,Accepted,2025-06-24
+BKG-00051,CUST-064,2025-08-05,Charter,Wellington,1252.33,Accepted,2025-07-26
+BKG-00052,CUST-015,2025-11-13,Urban Service,Palmerston North,1447.32,Accepted,2025-11-10
+BKG-00053,CUST-032,2025-10-31,Urban Service,Hastings,1288.53,Accepted,2025-10-18
+BKG-00054,CUST-041,2025-06-19,Intercity,Wellington,989.35,Pending,2025-06-07
+BKG-00055,CUST-044,2025-08-19,Corporate Transfer,Palmerston North,956.14,Pending,2025-08-06
+BKG-00056,CUST-085,2025-11-11,School Contract,Hastings,1104.25,Accepted,2025-10-11
+BKG-00057,CUST-075,2025-05-13,Corporate Transfer,Hastings,2934.76,Pending,2025-04-22
+BKG-00058,CUST-005,2025-06-29,Charter,Palmerston North,259.42,Accepted,2025-05-28
+BKG-00059,CUST-076,2025-05-14,School Contract,Hastings,1973.99,Accepted,2025-04-15
+BKG-00060,CUST-081,2025-12-23,School Contract,Wellington,1068.21,Accepted,2025-12-04
+BKG-00061,CUST-088,2025-05-06,School Contract,Wellington,471.57,Declined,2025-04-08
+BKG-00062,CUST-051,2025-08-25,Intercity,Napier,1141.95,Declined,2025-08-04
+BKG-00063,CUST-046,2025-04-06,Corporate Transfer,Napier,1868.87,Accepted,2025-04-03
+BKG-00064,CUST-064,2025-04-07,Intercity,Napier,1698.32,Accepted,2025-03-22
+BKG-00065,CUST-087,2025-07-11,Corporate Transfer,Palmerston North,2445.17,Pending,2025-06-24
+BKG-00066,CUST-089,2025-10-13,Urban Service,Napier,2289.21,Accepted,2025-09-13
+BKG-00067,CUST-056,2025-04-13,Charter,Palmerston North,1496.75,Accepted,2025-03-23
+BKG-00068,CUST-080,2025-05-05,Intercity,Hastings,950.02,Accepted,2025-04-28
+BKG-00069,CUST-081,2025-09-30,Urban Service,Palmerston North,959.55,Declined,2025-09-04
+BKG-00070,CUST-018,2025-08-04,Charter,Palmerston North,1369.4,Accepted,2025-07-26
+BKG-00071,CUST-050,2025-11-01,Intercity,Napier,691.06,Declined,2025-10-17
+BKG-00072,CUST-060,2025-09-19,School Contract,Palmerston North,2704.81,Declined,2025-09-14
+BKG-00073,CUST-017,2025-01-14,School Contract,Hastings,2236.17,Accepted,2025-01-10
+BKG-00074,CUST-086,2025-03-11,Urban Service,Napier,1493.38,Declined,2025-03-09
+BKG-00075,CUST-080,2025-05-27,Corporate Transfer,Napier,2073.39,Pending,2025-05-22
+BKG-00076,CUST-057,2025-04-05,Intercity,Wellington,1174.14,Declined,2025-03-23
+BKG-00077,CUST-012,2025-10-28,Intercity,Hastings,1969.61,Accepted,2025-10-14
+BKG-00078,CUST-053,2025-08-28,Corporate Transfer,Hastings,869.07,Pending,2025-08-21
+BKG-00079,CUST-029,2025-07-06,Urban Service,Hastings,1135.68,Accepted,2025-06-26
+BKG-00080,CUST-036,2025-07-26,Corporate Transfer,Hastings,3031.08,Pending,2025-07-20
+BKG-00081,CUST-037,2025-02-27,School Contract,Hastings,1439.19,Declined,2025-02-02
+BKG-00082,CUST-072,2025-06-20,Intercity,Hastings,1633.7,Accepted,2025-06-18
+BKG-00083,CUST-023,2025-06-25,Intercity,Wellington,873.08,Accepted,2025-05-23
+BKG-00084,CUST-074,2025-04-22,Charter,Wellington,540.52,Accepted,2025-03-26
+BKG-00085,CUST-056,2025-02-23,Charter,Palmerston North,1390.18,Accepted,2025-02-07
+BKG-00086,CUST-018,2025-06-25,School Contract,Napier,792.0,Declined,2025-06-21
+BKG-00087,CUST-030,2025-07-16,School Contract,Hastings,1015.15,Accepted,2025-07-01
+BKG-00088,CUST-071,2025-06-26,Intercity,Wellington,719.97,Accepted,2025-06-09
+BKG-00089,CUST-025,2025-04-25,School Contract,Napier,309.19,Accepted,2025-04-01
+BKG-00090,CUST-090,2025-10-20,Urban Service,Palmerston North,1960.42,Accepted,2025-09-17
+BKG-00091,CUST-002,2025-02-17,School Contract,Napier,1219.66,Accepted,2025-02-09
+BKG-00092,CUST-059,2025-03-27,Urban Service,Napier,1492.39,Accepted,2025-03-09
+BKG-00093,CUST-020,2025-05-01,Corporate Transfer,Napier,2092.37,Accepted,2025-04-11
+BKG-00094,CUST-073,2025-11-09,Corporate Transfer,Hastings,677.45,Accepted,2025-10-26
+BKG-00095,CUST-003,2025-07-08,Charter,Wellington,1789.18,Accepted,2025-06-07
+BKG-00096,CUST-030,2025-10-12,Urban Service,Napier,1795.09,Pending,2025-09-19
+BKG-00097,CUST-010,2025-03-31,Charter,Napier,1606.06,Declined,2025-03-17
+BKG-00098,CUST-090,2025-06-01,Intercity,Wellington,608.98,Accepted,2025-05-01
+BKG-00099,CUST-003,2025-01-28,Charter,Palmerston North,1160.68,Accepted,2025-01-26
+BKG-00100,CUST-043,2025-03-29,Corporate Transfer,Napier,475.53,Accepted,2025-02-27
+BKG-00101,CUST-018,2025-04-23,Intercity,Hastings,968.17,Accepted,2025-04-03
+BKG-00102,CUST-058,2025-11-13,Intercity,Hastings,1448.06,Accepted,2025-10-27
+BKG-00103,CUST-075,2025-12-26,Urban Service,Napier,693.15,Declined,2025-11-25
+BKG-00104,CUST-060,2025-02-22,Corporate Transfer,Napier,2733.22,Accepted,2025-02-12
+BKG-00105,CUST-015,2025-09-21,Charter,Napier,525.64,Accepted,2025-08-25
+BKG-00106,CUST-025,2025-10-13,School Contract,Palmerston North,2411.68,Declined,2025-09-17
+BKG-00107,CUST-016,2025-10-24,Corporate Transfer,Hastings,631.69,Accepted,2025-09-28
+BKG-00108,CUST-037,2025-03-08,Urban Service,Hastings,995.61,Declined,2025-02-27
+BKG-00109,CUST-024,2025-11-28,School Contract,Wellington,1527.49,Declined,2025-11-05
+BKG-00110,CUST-036,2025-11-01,Urban Service,Hastings,1293.07,Accepted,2025-09-29
+BKG-00111,CUST-088,2025-03-23,Corporate Transfer,Hastings,2053.07,Accepted,2025-02-24
+BKG-00112,CUST-058,2025-01-16,Charter,Hastings,2205.02,Accepted,2025-01-05
+BKG-00113,CUST-065,2025-12-02,Charter,Napier,1321.03,Accepted,2025-11-26
+BKG-00114,CUST-018,2025-07-02,Urban Service,Napier,1735.09,Accepted,2025-06-14
+BKG-00115,CUST-015,2025-07-23,Urban Service,Wellington,521.54,Declined,2025-06-28
+BKG-00116,CUST-003,2025-01-02,Urban Service,Hastings,627.72,Accepted,2024-12-12
+BKG-00117,CUST-011,2025-07-10,Intercity,Palmerston North,2675.82,Pending,2025-06-17
+BKG-00118,CUST-003,2025-12-26,School Contract,Wellington,965.73,Pending,2025-11-23
+BKG-00119,CUST-007,2025-09-22,Urban Service,Hastings,2203.27,Accepted,2025-09-13
+BKG-00120,CUST-057,2025-11-08,Urban Service,Napier,2434.36,Accepted,2025-10-06
+BKG-00121,CUST-083,2025-12-23,Corporate Transfer,Napier,988.4,Accepted,2025-12-07
+BKG-00122,CUST-013,2025-02-04,Charter,Hastings,2119.1,Pending,2025-01-10
+BKG-00123,CUST-064,2025-12-26,Charter,Wellington,989.13,Accepted,2025-12-19
+BKG-00124,CUST-044,2025-05-08,Intercity,Palmerston North,411.07,Accepted,2025-04-11
+BKG-00125,CUST-024,2025-12-09,Urban Service,Palmerston North,897.13,Declined,2025-11-30
+BKG-00126,CUST-078,2025-01-02,Corporate Transfer,Palmerston North,1340.56,Accepted,2024-12-10
+BKG-00127,CUST-036,2025-04-12,Charter,Hastings,1165.12,Accepted,2025-04-08
+BKG-00128,CUST-065,2025-11-04,Corporate Transfer,Hastings,1505.82,Accepted,2025-10-15
+BKG-00129,CUST-054,2025-08-05,Urban Service,Napier,946.86,Accepted,2025-07-05
+BKG-00130,CUST-057,2025-07-23,School Contract,Palmerston North,1343.24,Declined,2025-07-20
+BKG-00131,CUST-080,2025-06-16,Intercity,Napier,314.82,Accepted,2025-06-05
+BKG-00132,CUST-018,2025-09-25,Urban Service,Napier,1079.7,Accepted,2025-09-17
+BKG-00133,CUST-062,2025-12-01,Corporate Transfer,Palmerston North,1050.71,Accepted,2025-11-06
+BKG-00134,CUST-055,2025-03-16,Corporate Transfer,Palmerston North,1250.73,Accepted,2025-02-14
+BKG-00135,CUST-053,2025-12-04,Charter,Palmerston North,2020.6,Accepted,2025-11-22
+BKG-00136,CUST-020,2025-08-16,School Contract,Hastings,1669.74,Declined,2025-07-13
+BKG-00137,CUST-007,2025-07-20,Intercity,Palmerston North,1551.76,Accepted,2025-07-07
+BKG-00138,CUST-003,2025-03-18,Urban Service,Napier,1251.54,Accepted,2025-02-23
+BKG-00139,CUST-027,2025-10-25,School Contract,Napier,483.18,Accepted,2025-10-06
+BKG-00140,CUST-079,2025-10-24,Charter,Hastings,1935.78,Declined,2025-10-03
+BKG-00141,CUST-041,2025-10-21,Charter,Hastings,609.01,Accepted,2025-09-28
+BKG-00142,CUST-005,2025-06-07,Intercity,Napier,2461.03,Accepted,2025-05-29
+BKG-00143,CUST-064,2025-12-01,Charter,Wellington,1500.82,Accepted,2025-11-04
+BKG-00144,CUST-069,2025-12-15,Corporate Transfer,Napier,1472.73,Accepted,2025-12-10
+BKG-00145,CUST-009,2025-05-13,Intercity,Wellington,1755.44,Declined,2025-05-02
+BKG-00146,CUST-013,2025-11-16,Corporate Transfer,Wellington,1097.82,Accepted,2025-10-21
+BKG-00147,CUST-038,2025-12-13,Corporate Transfer,Palmerston North,1396.34,Accepted,2025-12-04
+BKG-00148,CUST-079,2025-12-17,Corporate Transfer,Wellington,264.15,Accepted,2025-11-17
+BKG-00149,CUST-023,2025-09-28,Corporate Transfer,Napier,1140.92,Accepted,2025-09-05
+BKG-00150,CUST-078,2025-07-17,Urban Service,Wellington,3038.39,Accepted,2025-06-19
+BKG-00151,CUST-019,2025-12-23,Intercity,Napier,503.0,Pending,2025-12-18
+BKG-00152,CUST-004,2025-06-29,Urban Service,Napier,2354.11,Accepted,2025-06-23
+BKG-00153,CUST-048,2025-10-29,Corporate Transfer,Hastings,640.47,Accepted,2025-10-04
+BKG-00154,CUST-056,2025-09-26,Intercity,Wellington,1525.03,Accepted,2025-09-19
+BKG-00155,CUST-054,2025-10-30,Intercity,Hastings,724.15,Accepted,2025-10-14
+BKG-00156,CUST-019,2025-03-15,Urban Service,Palmerston North,1469.6,Accepted,2025-03-09
+BKG-00157,CUST-044,2025-04-29,Intercity,Hastings,458.28,Accepted,2025-04-01
+BKG-00158,CUST-069,2025-11-02,Charter,Napier,817.51,Accepted,2025-10-29
+BKG-00159,CUST-022,2025-12-03,Charter,Napier,1551.6,Pending,2025-11-15
+BKG-00160,CUST-038,2025-09-10,Charter,Hastings,1722.17,Declined,2025-08-23
+BKG-00161,CUST-059,2025-11-25,Intercity,Palmerston North,2084.14,Pending,2025-10-25
+BKG-00162,CUST-080,2025-01-01,Urban Service,Hastings,1463.81,Accepted,2024-12-30
+BKG-00163,CUST-021,2025-05-12,School Contract,Wellington,379.0,Declined,2025-04-23
+BKG-00164,CUST-039,2025-04-23,Charter,Napier,1987.69,Accepted,2025-04-16
+BKG-00165,CUST-039,2025-05-17,Intercity,Hastings,696.93,Accepted,2025-05-06
+BKG-00166,CUST-066,2025-10-08,Charter,Wellington,946.93,Pending,2025-09-25
+BKG-00167,CUST-082,2025-10-10,School Contract,Hastings,935.48,Accepted,2025-10-02
+BKG-00168,CUST-078,2025-12-23,Urban Service,Wellington,1358.31,Accepted,2025-12-16
+BKG-00169,CUST-074,2025-09-24,Charter,Wellington,1491.12,Accepted,2025-08-23
+BKG-00170,CUST-043,2025-05-28,School Contract,Wellington,1724.21,Accepted,2025-05-07
+BKG-00171,CUST-004,2025-02-19,Corporate Transfer,Hastings,1905.32,Pending,2025-02-08
+BKG-00172,CUST-056,2025-08-23,Corporate Transfer,Napier,818.13,Pending,2025-07-22
+BKG-00173,CUST-013,2025-08-12,Intercity,Wellington,921.49,Accepted,2025-08-10
+BKG-00174,CUST-008,2025-05-22,Urban Service,Wellington,1201.54,Accepted,2025-04-18
+BKG-00175,CUST-044,2025-11-30,School Contract,Wellington,1683.84,Accepted,2025-10-31
+BKG-00176,CUST-013,2025-11-29,Charter,Napier,1192.99,Declined,2025-11-27
+BKG-00177,CUST-048,2025-06-19,School Contract,Wellington,828.04,Accepted,2025-06-17
+BKG-00178,CUST-005,2025-07-09,Charter,Napier,330.02,Accepted,2025-06-15
+BKG-00179,CUST-087,2025-09-25,Intercity,Hastings,1163.32,Pending,2025-09-10
+BKG-00180,CUST-074,2025-08-01,Charter,Napier,1168.21,Declined,2025-07-01
+BKG-00181,CUST-058,2025-06-23,Urban Service,Hastings,1520.99,Accepted,2025-05-22
+BKG-00182,CUST-010,2025-04-09,Urban Service,Wellington,567.05,Pending,2025-04-05
+BKG-00183,CUST-032,2025-12-06,Charter,Hastings,2131.54,Accepted,2025-11-22
+BKG-00184,CUST-022,2025-09-03,Urban Service,Palmerston North,2751.81,Accepted,2025-08-14
+BKG-00185,CUST-060,2025-05-22,Intercity,Palmerston North,880.34,Accepted,2025-05-15
+BKG-00186,CUST-054,2025-07-06,Corporate Transfer,Palmerston North,1358.96,Declined,2025-06-09
+BKG-00187,CUST-008,2025-02-04,Corporate Transfer,Napier,1730.73,Pending,2025-01-18
+BKG-00188,CUST-078,2025-08-18,School Contract,Palmerston North,2610.75,Accepted,2025-07-24
+BKG-00189,CUST-018,2025-09-20,Urban Service,Palmerston North,1347.27,Accepted,2025-08-22
+BKG-00190,CUST-039,2025-09-03,Urban Service,Napier,2221.5,Accepted,2025-08-03
+BKG-00191,CUST-032,2025-03-10,Corporate Transfer,Palmerston North,1746.35,Accepted,2025-03-04
+BKG-00192,CUST-039,2025-08-19,Urban Service,Napier,2020.9,Accepted,2025-08-08
+BKG-00193,CUST-016,2025-06-22,Charter,Wellington,912.51,Accepted,2025-06-13
+BKG-00194,CUST-004,2025-05-17,Intercity,Wellington,2366.8,Declined,2025-04-20
+BKG-00195,CUST-087,2025-05-04,Intercity,Palmerston North,1223.02,Accepted,2025-04-03
+BKG-00196,CUST-081,2025-03-13,Urban Service,Palmerston North,934.01,Accepted,2025-02-12
+BKG-00197,CUST-069,2025-09-19,Intercity,Palmerston North,640.92,Accepted,2025-08-25
+BKG-00198,CUST-022,2025-08-01,Corporate Transfer,Napier,2418.15,Accepted,2025-07-20
+BKG-00199,CUST-004,2025-01-20,Charter,Napier,612.44,Declined,2025-01-01
+BKG-00200,CUST-079,2025-05-29,Urban Service,Palmerston North,1850.97,Accepted,2025-05-27
+BKG-00201,CUST-052,2025-09-26,Intercity,Napier,1754.87,Accepted,2025-09-04
+BKG-00202,CUST-085,2025-05-23,School Contract,Napier,1606.81,Accepted,2025-05-07
+BKG-00203,CUST-072,2025-06-26,Urban Service,Napier,597.18,Pending,2025-06-10
+BKG-00204,CUST-075,2025-08-26,School Contract,Hastings,1595.3,Accepted,2025-08-10
+BKG-00205,CUST-038,2025-11-23,Corporate Transfer,Palmerston North,530.07,Accepted,2025-11-06
+BKG-00206,CUST-032,2025-12-08,Corporate Transfer,Hastings,1642.57,Pending,2025-11-25
+BKG-00207,CUST-065,2025-10-31,School Contract,Hastings,441.84,Pending,2025-10-15
+BKG-00208,CUST-050,2025-04-06,School Contract,Hastings,482.39,Accepted,2025-03-11
+BKG-00209,CUST-034,2025-10-21,Intercity,Palmerston North,1821.82,Pending,2025-10-04
+BKG-00210,CUST-035,2025-07-19,Urban Service,Palmerston North,1468.65,Accepted,2025-06-24
+BKG-00211,CUST-054,2025-08-19,School Contract,Napier,2295.6,Accepted,2025-07-29
+BKG-00212,CUST-073,2025-12-09,Corporate Transfer,Palmerston North,1942.45,Accepted,2025-12-01
+BKG-00213,CUST-086,2025-07-30,Corporate Transfer,Wellington,1734.69,Accepted,2025-07-01
+BKG-00214,CUST-042,2025-10-30,Corporate Transfer,Napier,2358.65,Accepted,2025-10-10
+BKG-00215,CUST-086,2025-08-20,Intercity,Wellington,441.08,Pending,2025-07-19
+BKG-00216,CUST-032,2025-07-28,Urban Service,Napier,600.61,Pending,2025-07-21
+BKG-00217,CUST-018,2025-02-13,Charter,Hastings,1977.18,Accepted,2025-01-21
+BKG-00218,CUST-044,2025-09-27,Intercity,Wellington,1057.34,Pending,2025-08-24
+BKG-00219,CUST-073,2025-08-15,Corporate Transfer,Napier,1248.28,Accepted,2025-07-17
+BKG-00220,CUST-019,2025-02-25,Urban Service,Palmerston North,439.29,Accepted,2025-01-22
+BKG-00221,CUST-002,2025-03-13,Charter,Napier,1479.71,Accepted,2025-02-08
+BKG-00222,CUST-076,2025-01-22,Corporate Transfer,Wellington,1438.78,Pending,2024-12-20
+BKG-00223,CUST-075,2025-02-16,School Contract,Wellington,1421.04,Accepted,2025-01-16
+BKG-00224,CUST-054,2025-02-20,Intercity,Hastings,1112.22,Accepted,2025-01-31
+BKG-00225,CUST-048,2025-06-25,School Contract,Palmerston North,955.55,Declined,2025-06-19
+BKG-00226,CUST-035,2025-12-06,Urban Service,Napier,1453.91,Accepted,2025-11-09
+BKG-00227,CUST-023,2025-11-27,Corporate Transfer,Wellington,1054.83,Accepted,2025-11-13
+BKG-00228,CUST-070,2025-02-24,Urban Service,Wellington,543.92,Accepted,2025-01-23
+BKG-00229,CUST-031,2025-05-31,Charter,Palmerston North,2604.45,Accepted,2025-05-17
+BKG-00230,CUST-060,2025-01-18,Corporate Transfer,Wellington,728.4,Accepted,2025-01-01
+BKG-00231,CUST-053,2025-11-22,Intercity,Hastings,2901.03,Accepted,2025-11-05
+BKG-00232,CUST-076,2025-04-29,Charter,Palmerston North,1751.75,Accepted,2025-04-27
+BKG-00233,CUST-081,2025-01-28,Urban Service,Napier,1987.83,Accepted,2024-12-30
+BKG-00234,CUST-003,2025-01-07,Charter,Wellington,1057.4,Pending,2024-12-28
+BKG-00235,CUST-024,2025-02-24,Corporate Transfer,Palmerston North,2195.08,Accepted,2025-01-26
+BKG-00236,CUST-008,2025-08-31,Urban Service,Palmerston North,1089.4,Accepted,2025-08-24
+BKG-00237,CUST-033,2025-08-05,School Contract,Palmerston North,2038.12,Declined,2025-07-25
+BKG-00238,CUST-090,2025-05-29,Charter,Napier,355.94,Pending,2025-05-07
+BKG-00239,CUST-011,2025-09-20,Urban Service,Palmerston North,898.36,Declined,2025-08-19
+BKG-00240,CUST-038,2025-12-04,Charter,Napier,1136.47,Accepted,2025-11-09
+BKG-00241,CUST-022,2025-12-30,Intercity,Napier,1525.12,Declined,2025-12-14
+BKG-00242,CUST-066,2025-03-29,School Contract,Wellington,1070.32,Accepted,2025-03-02
+BKG-00243,CUST-011,2025-06-13,School Contract,Napier,565.52,Accepted,2025-05-19
+BKG-00244,CUST-050,2025-06-01,School Contract,Hastings,408.49,Declined,2025-05-27
+BKG-00245,CUST-061,2025-06-17,Corporate Transfer,Wellington,738.19,Accepted,2025-06-09
+BKG-00246,CUST-050,2025-05-03,Urban Service,Napier,696.74,Accepted,2025-04-02
+BKG-00247,CUST-088,2025-03-11,School Contract,Hastings,689.75,Accepted,2025-02-28
+BKG-00248,CUST-042,2025-08-02,Intercity,Palmerston North,1483.7,Accepted,2025-07-05
+BKG-00249,CUST-064,2025-12-07,Intercity,Wellington,2000.56,Declined,2025-11-08
+BKG-00250,CUST-015,2025-04-19,Urban Service,Wellington,1426.16,Accepted,2025-03-24
+BKG-00251,CUST-041,2025-08-03,Intercity,Palmerston North,2032.28,Pending,2025-07-17
+BKG-00252,CUST-033,2025-02-05,Corporate Transfer,Wellington,429.23,Accepted,2025-01-15
+BKG-00253,CUST-059,2025-06-23,Charter,Hastings,654.6,Accepted,2025-06-12
+BKG-00254,CUST-028,2025-04-19,Corporate Transfer,Napier,801.71,Accepted,2025-04-10
+BKG-00255,CUST-019,2025-05-26,School Contract,Palmerston North,2025.5,Declined,2025-05-20
+BKG-00256,CUST-001,2025-11-17,Intercity,Palmerston North,1199.73,Declined,2025-11-14
+BKG-00257,CUST-004,2025-10-02,Corporate Transfer,Palmerston North,850.82,Accepted,2025-09-12
+BKG-00258,CUST-077,2025-01-30,Urban Service,Palmerston North,1822.34,Accepted,2024-12-29
+BKG-00259,CUST-023,2025-05-30,School Contract,Wellington,1091.17,Pending,2025-05-20
+BKG-00260,CUST-083,2025-01-20,Intercity,Palmerston North,916.61,Accepted,2024-12-20
+BKG-00261,CUST-083,2025-08-12,Intercity,Napier,1379.34,Declined,2025-07-24
+BKG-00262,CUST-006,2025-05-12,Charter,Wellington,507.23,Pending,2025-04-09
+BKG-00263,CUST-061,2025-04-05,School Contract,Palmerston North,685.9,Accepted,2025-03-15
+BKG-00264,CUST-042,2025-08-23,Charter,Napier,1164.63,Accepted,2025-08-05
+BKG-00265,CUST-033,2025-06-15,Intercity,Napier,1498.78,Accepted,2025-06-11
+BKG-00266,CUST-022,2025-05-06,Charter,Wellington,1517.05,Accepted,2025-04-05
+BKG-00267,CUST-012,2025-04-21,Charter,Wellington,1095.17,Accepted,2025-03-18
+BKG-00268,CUST-004,2025-07-23,Intercity,Wellington,537.85,Declined,2025-07-02
+BKG-00269,CUST-014,2025-07-14,School Contract,Palmerston North,645.28,Declined,2025-07-11
+BKG-00270,CUST-021,2025-03-11,Corporate Transfer,Wellington,2012.18,Accepted,2025-03-08
+BKG-00271,CUST-047,2025-02-19,Intercity,Napier,1358.11,Pending,2025-01-29
+BKG-00272,CUST-029,2025-05-08,Intercity,Palmerston North,705.85,Accepted,2025-04-23
+BKG-00273,CUST-080,2025-03-25,Urban Service,Napier,906.59,Accepted,2025-03-12
+BKG-00274,CUST-035,2025-11-10,Charter,Hastings,2119.96,Accepted,2025-11-03
+BKG-00275,CUST-051,2025-11-19,Charter,Hastings,1118.22,Accepted,2025-11-16
+BKG-00276,CUST-002,2025-08-07,Intercity,Wellington,1080.25,Accepted,2025-07-15
+BKG-00277,CUST-021,2025-08-09,Charter,Napier,997.94,Declined,2025-07-21
+BKG-00278,CUST-045,2025-05-17,School Contract,Palmerston North,965.39,Pending,2025-04-28
+BKG-00279,CUST-040,2025-11-26,Intercity,Palmerston North,1534.2,Accepted,2025-10-25
+BKG-00280,CUST-001,2025-11-07,School Contract,Napier,1539.79,Accepted,2025-10-11
+BKG-00281,CUST-003,2025-04-22,Urban Service,Palmerston North,328.95,Accepted,2025-04-04
+BKG-00282,CUST-051,2025-03-20,Urban Service,Wellington,1643.82,Declined,2025-03-13
+BKG-00283,CUST-077,2025-11-02,Urban Service,Napier,1400.19,Accepted,2025-10-13
+BKG-00284,CUST-081,2025-07-01,School Contract,Napier,644.08,Accepted,2025-06-21
+BKG-00285,CUST-027,2025-07-23,Intercity,Hastings,1244.28,Declined,2025-06-21
+BKG-00286,CUST-026,2025-01-04,Charter,Hastings,765.25,Accepted,2024-12-04
+BKG-00287,CUST-049,2025-10-06,Urban Service,Hastings,2403.32,Pending,2025-10-02
+BKG-00288,CUST-073,2025-03-26,Intercity,Wellington,1673.54,Declined,2025-03-18
+BKG-00289,CUST-084,2025-04-21,Urban Service,Hastings,1787.79,Accepted,2025-04-12
+BKG-00290,CUST-046,2025-10-09,School Contract,Hastings,2139.88,Accepted,2025-09-11
+BKG-00291,CUST-082,2025-04-02,Corporate Transfer,Palmerston North,1898.48,Accepted,2025-03-11
+BKG-00292,CUST-064,2025-04-04,School Contract,Wellington,3009.66,Accepted,2025-03-08
+BKG-00293,CUST-046,2025-09-27,Charter,Hastings,1444.16,Accepted,2025-09-17
+BKG-00294,CUST-090,2025-03-14,Urban Service,Wellington,2290.24,Accepted,2025-03-09
+BKG-00295,CUST-027,2025-11-29,Urban Service,Napier,1106.11,Accepted,2025-11-20
+BKG-00296,CUST-010,2025-09-14,Charter,Wellington,2821.13,Accepted,2025-08-24
+BKG-00297,CUST-064,2025-01-17,Corporate Transfer,Hastings,2652.25,Pending,2024-12-22
+BKG-00298,CUST-027,2025-07-09,Corporate Transfer,Napier,1696.3,Accepted,2025-07-05
+BKG-00299,CUST-055,2025-05-16,Corporate Transfer,Hastings,819.55,Accepted,2025-04-17
+BKG-00300,CUST-080,2025-06-05,Charter,Wellington,890.71,Accepted,2025-05-20
+BKG-00301,CUST-072,2025-07-05,Corporate Transfer,Wellington,514.75,Accepted,2025-06-15
+BKG-00302,CUST-064,2025-05-05,School Contract,Palmerston North,2624.07,Accepted,2025-04-13
+BKG-00303,CUST-011,2025-04-09,Corporate Transfer,Hastings,2360.93,Accepted,2025-03-17
+BKG-00304,CUST-058,2025-10-22,Corporate Transfer,Wellington,1798.82,Accepted,2025-10-03
+BKG-00305,CUST-043,2025-06-19,Corporate Transfer,Palmerston North,1561.91,Accepted,2025-05-21
+BKG-00306,CUST-075,2025-10-02,Corporate Transfer,Hastings,1107.23,Accepted,2025-09-28
+BKG-00307,CUST-065,2025-11-28,Corporate Transfer,Hastings,750.67,Accepted,2025-11-13
+BKG-00308,CUST-055,2025-07-24,Urban Service,Palmerston North,830.59,Pending,2025-06-24
+BKG-00309,CUST-053,2025-12-12,Intercity,Wellington,1999.51,Accepted,2025-12-08
+BKG-00310,CUST-048,2025-09-18,Intercity,Wellington,1687.22,Accepted,2025-08-15
+BKG-00311,CUST-013,2025-07-13,Urban Service,Hastings,1960.98,Declined,2025-06-19
+BKG-00312,CUST-054,2025-06-22,Intercity,Hastings,374.63,Accepted,2025-05-30
+BKG-00313,CUST-081,2025-04-15,Urban Service,Napier,722.8,Accepted,2025-03-12
+BKG-00314,CUST-063,2025-09-05,Corporate Transfer,Wellington,1706.55,Pending,2025-08-19
+BKG-00315,CUST-051,2025-07-27,Intercity,Palmerston North,2053.35,Accepted,2025-07-24
+BKG-00316,CUST-039,2025-02-11,Intercity,Napier,516.27,Accepted,2025-02-09
+BKG-00317,CUST-040,2025-11-04,Urban Service,Napier,1048.76,Accepted,2025-10-08
+BKG-00318,CUST-005,2025-09-27,School Contract,Palmerston North,2005.33,Accepted,2025-09-05
+BKG-00319,CUST-008,2025-01-24,Intercity,Wellington,2319.69,Accepted,2025-01-08
+BKG-00320,CUST-013,2025-10-26,Charter,Wellington,1016.74,Accepted,2025-09-28
+BKG-00321,CUST-067,2025-03-08,Charter,Hastings,2003.17,Accepted,2025-02-06
+BKG-00322,CUST-034,2025-02-21,Corporate Transfer,Palmerston North,2713.78,Accepted,2025-02-16
+BKG-00323,CUST-068,2025-06-22,Corporate Transfer,Palmerston North,997.54,Declined,2025-05-26
+BKG-00324,CUST-059,2025-02-18,Intercity,Palmerston North,486.25,Accepted,2025-01-16
+BKG-00325,CUST-020,2025-09-16,School Contract,Hastings,1623.49,Declined,2025-08-20
+BKG-00326,CUST-001,2025-06-02,Urban Service,Palmerston North,1539.24,Accepted,2025-05-17
+BKG-00327,CUST-047,2025-06-18,Urban Service,Napier,1514.57,Pending,2025-05-23
+BKG-00328,CUST-078,2025-07-15,School Contract,Hastings,1048.05,Declined,2025-06-16
+BKG-00329,CUST-044,2025-03-25,Charter,Hastings,1939.35,Accepted,2025-02-21
+BKG-00330,CUST-063,2025-10-03,Intercity,Napier,664.39,Accepted,2025-09-12
+BKG-00331,CUST-042,2025-11-09,Charter,Palmerston North,816.77,Accepted,2025-10-07
+BKG-00332,CUST-002,2025-12-15,Corporate Transfer,Wellington,911.4,Accepted,2025-12-04
+BKG-00333,CUST-041,2025-01-07,Intercity,Hastings,502.66,Accepted,2024-12-15
+BKG-00334,CUST-085,2025-08-24,Urban Service,Napier,1387.95,Accepted,2025-07-22
+BKG-00335,CUST-036,2025-04-13,School Contract,Wellington,1950.42,Declined,2025-03-23
+BKG-00336,CUST-066,2025-05-17,Urban Service,Palmerston North,971.2,Pending,2025-05-09
+BKG-00337,CUST-029,2025-12-07,School Contract,Hastings,2518.91,Accepted,2025-12-01
+BKG-00338,CUST-053,2025-01-29,Charter,Palmerston North,1484.06,Declined,2025-01-01
+BKG-00339,CUST-079,2025-12-17,Urban Service,Hastings,1211.83,Pending,2025-11-20
+BKG-00340,CUST-005,2025-08-07,Urban Service,Napier,590.97,Accepted,2025-07-24
+BKG-00341,CUST-011,2025-04-22,Intercity,Hastings,1840.27,Accepted,2025-04-13
+BKG-00342,CUST-031,2025-01-10,Corporate Transfer,Palmerston North,1881.72,Accepted,2024-12-23
+BKG-00343,CUST-007,2025-01-22,Charter,Napier,960.44,Accepted,2025-01-17
+BKG-00344,CUST-086,2025-08-25,Urban Service,Wellington,1800.19,Accepted,2025-08-23
+BKG-00345,CUST-072,2025-05-30,Urban Service,Palmerston North,689.42,Accepted,2025-05-11
+BKG-00346,CUST-075,2025-11-12,Intercity,Wellington,1680.08,Declined,2025-11-07
+BKG-00347,CUST-043,2025-08-08,School Contract,Palmerston North,2580.0,Accepted,2025-07-10
+BKG-00348,CUST-088,2025-12-26,Corporate Transfer,Hastings,844.41,Accepted,2025-11-24
+BKG-00349,CUST-047,2025-01-15,Corporate Transfer,Napier,2688.68,Pending,2024-12-20
+BKG-00350,CUST-087,2025-07-05,Charter,Napier,1538.31,Accepted,2025-06-10
+BKG-00351,CUST-046,2025-10-18,Charter,Napier,587.1,Declined,2025-10-14
+BKG-00352,CUST-035,2025-07-25,Charter,Hastings,994.28,Accepted,2025-07-20
+BKG-00353,CUST-084,2025-04-16,School Contract,Hastings,507.21,Accepted,2025-04-11
+BKG-00354,CUST-048,2025-05-06,Charter,Wellington,1237.39,Accepted,2025-04-22
+BKG-00355,CUST-060,2025-06-10,Intercity,Wellington,1370.0,Declined,2025-05-21
+BKG-00356,CUST-057,2025-11-30,Urban Service,Wellington,2611.79,Declined,2025-10-28
+BKG-00357,CUST-059,2025-02-15,Urban Service,Palmerston North,2555.14,Accepted,2025-01-30
+BKG-00358,CUST-050,2025-08-25,School Contract,Palmerston North,1560.6,Pending,2025-08-19
+BKG-00359,CUST-070,2025-04-26,Intercity,Palmerston North,949.92,Pending,2025-04-03
+BKG-00360,CUST-089,2025-01-03,School Contract,Hastings,395.84,Declined,2024-12-07
+BKG-00361,CUST-083,2025-02-23,Intercity,Palmerston North,1359.65,Declined,2025-02-08
+BKG-00362,CUST-029,2025-12-25,Charter,Napier,1260.78,Accepted,2025-12-01
+BKG-00363,CUST-029,2025-09-02,Intercity,Napier,2403.81,Accepted,2025-08-23
+BKG-00364,CUST-012,2025-06-16,Corporate Transfer,Hastings,372.85,Accepted,2025-06-07
+BKG-00365,CUST-002,2025-08-20,Charter,Palmerston North,1331.15,Accepted,2025-07-23
+BKG-00366,CUST-055,2025-12-19,Corporate Transfer,Hastings,2405.09,Declined,2025-12-08
+BKG-00367,CUST-081,2025-06-27,School Contract,Napier,793.39,Accepted,2025-05-24
+BKG-00368,CUST-020,2025-02-26,Urban Service,Hastings,1637.71,Accepted,2025-02-20
+BKG-00369,CUST-076,2025-08-22,School Contract,Palmerston North,456.99,Declined,2025-07-28
+BKG-00370,CUST-030,2025-11-03,Charter,Palmerston North,1341.97,Accepted,2025-11-01
+BKG-00371,CUST-070,2025-12-06,Corporate Transfer,Palmerston North,1221.97,Pending,2025-11-11
+BKG-00372,CUST-037,2025-12-27,Intercity,Hastings,521.93,Declined,2025-12-18
+BKG-00373,CUST-026,2025-03-30,Intercity,Wellington,374.9,Accepted,2025-03-13
+BKG-00374,CUST-008,2025-01-27,Intercity,Wellington,1287.91,Pending,2025-01-02
+BKG-00375,CUST-018,2025-04-27,Urban Service,Wellington,1349.02,Declined,2025-04-15
+BKG-00376,CUST-070,2025-12-05,Charter,Wellington,576.08,Accepted,2025-11-04
+BKG-00377,CUST-010,2025-12-11,School Contract,Hastings,1278.34,Accepted,2025-11-14
+BKG-00378,CUST-087,2025-07-03,Intercity,Palmerston North,1868.9,Accepted,2025-06-01
+BKG-00379,CUST-079,2025-11-08,Intercity,Palmerston North,339.82,Declined,2025-10-12
+BKG-00380,CUST-071,2025-09-23,Urban Service,Wellington,949.65,Accepted,2025-09-15
+BKG-00381,CUST-076,2025-02-24,Intercity,Napier,1001.43,Accepted,2025-02-07
+BKG-00382,CUST-022,2025-03-23,Charter,Hastings,1599.37,Accepted,2025-02-18
+BKG-00383,CUST-022,2025-05-24,Charter,Hastings,1706.04,Declined,2025-04-27
+BKG-00384,CUST-084,2025-07-29,Urban Service,Palmerston North,918.06,Accepted,2025-07-07
+BKG-00385,CUST-035,2025-02-17,Charter,Hastings,880.89,Accepted,2025-01-22
+BKG-00386,CUST-005,2025-01-30,Charter,Wellington,2369.4,Accepted,2025-01-04
+BKG-00387,CUST-053,2025-06-06,School Contract,Hastings,1223.14,Accepted,2025-06-04
+BKG-00388,CUST-009,2025-12-19,Urban Service,Napier,762.09,Accepted,2025-11-27
+BKG-00389,CUST-040,2025-09-28,Urban Service,Hastings,2507.18,Pending,2025-09-08
+BKG-00390,CUST-089,2025-12-14,Charter,Napier,954.34,Declined,2025-11-30
+BKG-00391,CUST-025,2025-08-12,Charter,Hastings,2513.47,Accepted,2025-07-19
+BKG-00392,CUST-026,2025-03-28,School Contract,Palmerston North,1100.04,Pending,2025-03-24
+BKG-00393,CUST-021,2025-09-28,Charter,Hastings,289.66,Accepted,2025-09-04
+BKG-00394,CUST-035,2025-02-09,School Contract,Napier,860.71,Accepted,2025-01-17
+BKG-00395,CUST-036,2025-04-17,Intercity,Wellington,1100.37,Declined,2025-04-06
+BKG-00396,CUST-070,2025-05-20,School Contract,Hastings,1440.64,Pending,2025-04-25
+BKG-00397,CUST-051,2025-07-06,Charter,Wellington,2192.57,Accepted,2025-07-03
+BKG-00398,CUST-018,2025-08-01,Corporate Transfer,Palmerston North,1790.05,Declined,2025-07-11
+BKG-00399,CUST-045,2025-09-27,Intercity,Wellington,1568.47,Declined,2025-09-23
+BKG-00400,CUST-090,2025-06-10,Intercity,Hastings,676.93,Accepted,2025-05-15
+BKG-00401,CUST-051,2025-02-06,Charter,Napier,2432.28,Accepted,2025-01-28
+BKG-00402,CUST-090,2025-07-31,Urban Service,Palmerston North,1754.73,Accepted,2025-06-27
+BKG-00403,CUST-012,2025-01-15,Intercity,Wellington,2889.02,Accepted,2025-01-11
+BKG-00404,CUST-024,2025-05-01,Corporate Transfer,Hastings,1945.95,Declined,2025-03-28
+BKG-00405,CUST-080,2025-05-07,School Contract,Napier,1565.83,Accepted,2025-04-13
+BKG-00406,CUST-021,2025-09-18,Intercity,Napier,1583.14,Accepted,2025-09-04
+BKG-00407,CUST-021,2025-05-16,Corporate Transfer,Wellington,661.13,Accepted,2025-05-11
+BKG-00408,CUST-088,2025-01-14,School Contract,Hastings,1660.17,Accepted,2025-01-05
+BKG-00409,CUST-037,2025-01-27,School Contract,Napier,562.22,Declined,2024-12-25
+BKG-00410,CUST-024,2025-04-10,Intercity,Hastings,1140.88,Declined,2025-03-20
+BKG-00411,CUST-038,2025-09-11,Intercity,Wellington,1833.41,Accepted,2025-09-03
+BKG-00412,CUST-037,2025-08-14,Charter,Hastings,366.96,Pending,2025-07-23
+BKG-00413,CUST-057,2025-12-20,Urban Service,Napier,1890.81,Accepted,2025-12-05
+BKG-00414,CUST-074,2025-08-01,School Contract,Napier,877.42,Accepted,2025-07-25
+BKG-00415,CUST-055,2025-07-18,School Contract,Hastings,1356.53,Pending,2025-06-28
+BKG-00416,CUST-027,2025-11-07,Intercity,Palmerston North,361.02,Accepted,2025-10-23
+BKG-00417,CUST-086,2025-04-04,Urban Service,Napier,788.42,Accepted,2025-03-14
+BKG-00418,CUST-065,2025-05-10,Charter,Wellington,1179.42,Accepted,2025-04-22
+BKG-00419,CUST-089,2025-08-06,Intercity,Napier,2115.7,Accepted,2025-07-20
+BKG-00420,CUST-059,2025-10-08,Corporate Transfer,Napier,2021.32,Accepted,2025-09-20
+BKG-00421,CUST-021,2025-02-03,Intercity,Hastings,1281.38,Accepted,2025-01-26
+BKG-00422,CUST-002,2025-11-02,Corporate Transfer,Napier,1243.85,Declined,2025-10-28
+BKG-00423,CUST-054,2025-11-21,Urban Service,Palmerston North,637.45,Accepted,2025-11-14
+BKG-00424,CUST-060,2025-12-17,Intercity,Wellington,746.33,Accepted,2025-12-06
+BKG-00425,CUST-002,2025-10-12,Charter,Wellington,1050.58,Accepted,2025-09-12
+BKG-00426,CUST-044,2025-02-05,Corporate Transfer,Palmerston North,1561.82,Accepted,2025-01-06
+BKG-00427,CUST-051,2025-10-23,Charter,Hastings,1700.51,Accepted,2025-09-30
+BKG-00428,CUST-078,2025-06-26,School Contract,Palmerston North,1559.88,Accepted,2025-05-27
+BKG-00429,CUST-039,2025-09-24,Corporate Transfer,Hastings,725.75,Accepted,2025-09-06
+BKG-00430,CUST-010,2025-07-07,School Contract,Hastings,1786.98,Accepted,2025-06-08
+BKG-00431,CUST-019,2025-08-22,Urban Service,Palmerston North,2353.1,Accepted,2025-07-25
+BKG-00432,CUST-051,2025-12-22,School Contract,Napier,1831.97,Accepted,2025-12-12
+BKG-00433,CUST-003,2025-07-31,Urban Service,Napier,601.09,Accepted,2025-07-12
+BKG-00434,CUST-004,2025-06-17,Corporate Transfer,Palmerston North,969.21,Accepted,2025-06-11
+BKG-00435,CUST-014,2025-06-30,Corporate Transfer,Wellington,996.17,Declined,2025-06-12
+BKG-00436,CUST-049,2025-12-08,Intercity,Wellington,1396.79,Accepted,2025-12-03
+BKG-00437,CUST-039,2025-05-01,School Contract,Hastings,2344.18,Accepted,2025-04-27
+BKG-00438,CUST-046,2025-01-28,Corporate Transfer,Hastings,886.68,Accepted,2025-01-03
+BKG-00439,CUST-007,2025-12-22,Intercity,Hastings,2891.0,Declined,2025-12-18
+BKG-00440,CUST-016,2025-01-03,School Contract,Napier,1941.96,Accepted,2024-12-08
+BKG-00441,CUST-020,2025-11-06,Intercity,Wellington,965.0,Pending,2025-10-06
+BKG-00442,CUST-051,2025-01-10,Urban Service,Palmerston North,753.74,Accepted,2024-12-08
+BKG-00443,CUST-075,2025-02-11,Charter,Napier,2450.89,Accepted,2025-02-04
+BKG-00444,CUST-066,2025-06-08,Corporate Transfer,Napier,1289.94,Declined,2025-05-30
+BKG-00445,CUST-036,2025-03-17,Corporate Transfer,Hastings,733.21,Accepted,2025-02-20
+BKG-00446,CUST-057,2025-04-16,Urban Service,Napier,1830.29,Accepted,2025-04-07
+BKG-00447,CUST-054,2025-02-23,Intercity,Wellington,1638.4,Accepted,2025-02-20
+BKG-00448,CUST-003,2025-08-08,Corporate Transfer,Hastings,1100.58,Accepted,2025-07-25
+BKG-00449,CUST-036,2025-10-20,Corporate Transfer,Palmerston North,880.31,Accepted,2025-10-12
+BKG-00450,CUST-067,2025-02-28,Charter,Palmerston North,1457.97,Declined,2025-02-07
+BKG-00451,CUST-002,2025-12-24,Corporate Transfer,Palmerston North,1817.3,Declined,2025-11-30
+BKG-00452,CUST-042,2025-06-04,Corporate Transfer,Wellington,1454.27,Accepted,2025-05-30
+BKG-00453,CUST-072,2025-02-06,School Contract,Palmerston North,2169.95,Accepted,2025-01-08
+BKG-00454,CUST-007,2025-06-24,Urban Service,Wellington,1400.76,Accepted,2025-06-20
+BKG-00455,CUST-041,2025-03-11,Urban Service,Hastings,1445.16,Accepted,2025-02-20
+BKG-00456,CUST-011,2025-10-08,Charter,Wellington,1192.01,Pending,2025-09-21
+BKG-00457,CUST-012,2025-05-16,Urban Service,Wellington,742.45,Accepted,2025-05-13
+BKG-00458,CUST-087,2025-07-09,Corporate Transfer,Hastings,764.26,Accepted,2025-06-11
+BKG-00459,CUST-033,2025-12-20,Intercity,Hastings,1724.03,Accepted,2025-11-17
+BKG-00460,CUST-017,2025-05-10,School Contract,Hastings,1422.77,Accepted,2025-04-20
+BKG-00461,CUST-001,2025-02-04,Urban Service,Palmerston North,1087.43,Accepted,2025-01-15
+BKG-00462,CUST-024,2025-02-20,Corporate Transfer,Hastings,2150.35,Declined,2025-01-17
+BKG-00463,CUST-065,2025-04-24,Charter,Palmerston North,2000.12,Accepted,2025-04-05
+BKG-00464,CUST-051,2025-07-06,Charter,Wellington,1144.66,Accepted,2025-06-23
+BKG-00465,CUST-061,2025-08-19,Charter,Wellington,1934.69,Declined,2025-07-29
+BKG-00466,CUST-029,2025-11-09,Urban Service,Napier,2575.4,Accepted,2025-11-05
+BKG-00467,CUST-044,2025-11-19,School Contract,Napier,1929.09,Accepted,2025-10-31
+BKG-00468,CUST-014,2025-06-12,Intercity,Napier,1865.7,Accepted,2025-05-12
+BKG-00469,CUST-086,2025-04-11,Charter,Napier,2177.78,Declined,2025-04-02
+BKG-00470,CUST-052,2025-04-18,Charter,Napier,1851.79,Accepted,2025-04-13
+BKG-00471,CUST-054,2025-03-15,Intercity,Hastings,2001.22,Accepted,2025-03-05
+BKG-00472,CUST-066,2025-01-03,Charter,Wellington,1146.37,Accepted,2024-12-27
+BKG-00473,CUST-002,2025-08-16,Urban Service,Napier,1702.63,Declined,2025-07-29
+BKG-00474,CUST-050,2025-07-17,Intercity,Wellington,2080.81,Accepted,2025-06-26
+BKG-00475,CUST-030,2025-10-04,Intercity,Palmerston North,714.02,Accepted,2025-09-10
+BKG-00476,CUST-013,2025-04-18,Corporate Transfer,Napier,1525.34,Accepted,2025-03-23
+BKG-00477,CUST-017,2025-02-15,Intercity,Hastings,2346.19,Accepted,2025-02-10
+BKG-00478,CUST-003,2025-09-03,School Contract,Hastings,494.93,Accepted,2025-08-23
+BKG-00479,CUST-016,2025-08-06,Intercity,Wellington,849.42,Accepted,2025-07-30
+BKG-00480,CUST-046,2025-04-11,School Contract,Palmerston North,766.32,Accepted,2025-04-08
+BKG-00481,CUST-067,2025-06-01,School Contract,Palmerston North,1067.31,Accepted,2025-05-30
+BKG-00482,CUST-027,2025-10-21,Charter,Palmerston North,2904.7,Accepted,2025-09-22
+BKG-00483,CUST-078,2025-03-10,Urban Service,Wellington,1630.52,Accepted,2025-02-26
+BKG-00484,CUST-068,2025-07-26,Charter,Napier,840.77,Accepted,2025-06-24
+BKG-00485,CUST-021,2025-08-17,Urban Service,Wellington,1303.12,Declined,2025-07-19
+BKG-00486,CUST-052,2025-06-09,Charter,Napier,1432.35,Declined,2025-05-16
+BKG-00487,CUST-067,2025-03-23,School Contract,Hastings,622.44,Accepted,2025-02-27
+BKG-00488,CUST-065,2025-09-02,Urban Service,Napier,2826.17,Accepted,2025-08-06
+BKG-00489,CUST-024,2025-07-29,Corporate Transfer,Hastings,2226.89,Accepted,2025-07-08
+BKG-00490,CUST-032,2025-09-11,Intercity,Hastings,2501.12,Declined,2025-08-28
+BKG-00491,CUST-072,2025-05-30,Intercity,Napier,2998.55,Accepted,2025-05-15
+BKG-00492,CUST-027,2025-09-23,Urban Service,Wellington,1001.66,Accepted,2025-09-10
+BKG-00493,CUST-074,2025-03-05,School Contract,Napier,731.23,Pending,2025-02-11
+BKG-00494,CUST-067,2025-09-16,Intercity,Palmerston North,1519.5,Accepted,2025-08-21
+BKG-00495,CUST-008,2025-08-02,School Contract,Wellington,796.7,Accepted,2025-06-29
+BKG-00496,CUST-061,2025-10-02,Charter,Wellington,2154.66,Accepted,2025-09-21
+BKG-00497,CUST-005,2025-10-10,Intercity,Napier,1758.18,Accepted,2025-09-19
+BKG-00498,CUST-003,2025-12-21,Urban Service,Napier,846.0,Declined,2025-12-09
+BKG-00499,CUST-040,2025-06-26,Urban Service,Napier,1321.15,Accepted,2025-06-04
+BKG-00500,CUST-073,2025-09-16,Charter,Palmerston North,1648.66,Accepted,2025-08-15
+BKG-00501,CUST-089,2025-01-13,School Contract,Palmerston North,1565.58,Accepted,2024-12-30
+BKG-00502,CUST-071,2025-09-24,Corporate Transfer,Wellington,1631.9,Accepted,2025-08-24
+BKG-00503,CUST-089,2025-10-11,Intercity,Napier,1028.84,Declined,2025-09-22
+BKG-00504,CUST-044,2025-01-11,Intercity,Napier,1960.49,Accepted,2024-12-28
+BKG-00505,CUST-056,2025-12-18,Urban Service,Napier,347.44,Accepted,2025-11-21
+BKG-00506,CUST-013,2025-03-11,Charter,Palmerston North,710.1,Accepted,2025-02-14
+BKG-00507,CUST-040,2025-08-05,Urban Service,Napier,1299.8,Declined,2025-07-26
+BKG-00508,CUST-029,2025-08-21,Intercity,Hastings,1234.75,Declined,2025-08-16
+BKG-00509,CUST-006,2025-10-02,Corporate Transfer,Palmerston North,1978.6,Accepted,2025-09-18
+BKG-00510,CUST-081,2025-04-13,Corporate Transfer,Wellington,443.13,Accepted,2025-04-09
+BKG-00511,CUST-025,2025-03-28,Charter,Napier,2012.27,Accepted,2025-03-26
+BKG-00512,CUST-011,2025-11-23,Charter,Wellington,445.68,Accepted,2025-10-23
+BKG-00513,CUST-021,2025-02-18,Corporate Transfer,Wellington,1458.72,Accepted,2025-02-13
+BKG-00514,CUST-074,2025-11-06,Urban Service,Wellington,1601.88,Accepted,2025-10-14
+BKG-00515,CUST-034,2025-03-06,Intercity,Hastings,909.17,Accepted,2025-02-04
+BKG-00516,CUST-074,2025-04-06,School Contract,Hastings,865.6,Accepted,2025-03-31
+BKG-00517,CUST-024,2025-03-11,Intercity,Hastings,1060.05,Pending,2025-02-26
+BKG-00518,CUST-014,2025-09-27,Urban Service,Wellington,2518.02,Accepted,2025-09-20
+BKG-00519,CUST-088,2025-11-11,Corporate Transfer,Wellington,1996.6,Accepted,2025-11-03
+BKG-00520,CUST-086,2025-08-05,School Contract,Napier,880.29,Declined,2025-08-01
+BKG-00521,CUST-071,2025-07-15,Corporate Transfer,Hastings,2512.71,Accepted,2025-06-27
+BKG-00522,CUST-025,2025-02-02,Intercity,Napier,2027.88,Declined,2025-01-06
+BKG-00523,CUST-038,2025-05-18,School Contract,Palmerston North,849.82,Accepted,2025-05-15
+BKG-00524,CUST-032,2025-06-03,School Contract,Wellington,514.81,Accepted,2025-05-14
+BKG-00525,CUST-023,2025-06-22,Urban Service,Palmerston North,1040.62,Accepted,2025-06-11
+BKG-00526,CUST-071,2025-09-17,Corporate Transfer,Hastings,1231.49,Accepted,2025-09-07
+BKG-00527,CUST-026,2025-04-26,Corporate Transfer,Wellington,2147.55,Accepted,2025-04-22
+BKG-00528,CUST-002,2025-07-25,Corporate Transfer,Palmerston North,1274.97,Declined,2025-07-21
+BKG-00529,CUST-007,2025-01-16,Charter,Hastings,552.74,Pending,2024-12-26
+BKG-00530,CUST-025,2025-01-10,School Contract,Palmerston North,1129.66,Declined,2024-12-08
+BKG-00531,CUST-084,2025-07-17,Urban Service,Palmerston North,2229.76,Accepted,2025-06-28
+BKG-00532,CUST-005,2025-12-05,Intercity,Hastings,2941.95,Accepted,2025-11-18
+BKG-00533,CUST-056,2025-06-22,Corporate Transfer,Palmerston North,895.01,Accepted,2025-06-07
+BKG-00534,CUST-065,2025-01-18,Intercity,Napier,1850.71,Accepted,2024-12-28
+BKG-00535,CUST-084,2025-04-12,Urban Service,Wellington,2116.2,Accepted,2025-03-23
+BKG-00536,CUST-012,2025-08-01,School Contract,Napier,1487.1,Pending,2025-07-12
+BKG-00537,CUST-066,2025-11-16,Intercity,Palmerston North,1153.66,Declined,2025-10-20
+BKG-00538,CUST-016,2025-07-11,Charter,Wellington,744.28,Declined,2025-06-08
+BKG-00539,CUST-025,2025-07-16,School Contract,Napier,1027.44,Accepted,2025-07-12
+BKG-00540,CUST-090,2025-09-07,Intercity,Napier,1239.53,Accepted,2025-08-09
+BKG-00541,CUST-018,2025-12-02,Intercity,Hastings,660.46,Accepted,2025-11-21
+BKG-00542,CUST-083,2025-12-21,Urban Service,Wellington,853.95,Declined,2025-12-11
+BKG-00543,CUST-069,2025-09-23,School Contract,Wellington,2325.4,Accepted,2025-08-24
+BKG-00544,CUST-045,2025-11-05,Urban Service,Napier,1444.74,Accepted,2025-10-03
+BKG-00545,CUST-013,2025-06-23,Charter,Wellington,572.93,Accepted,2025-06-15
+BKG-00546,CUST-032,2025-11-20,School Contract,Palmerston North,1241.41,Accepted,2025-11-02
+BKG-00547,CUST-022,2025-10-03,Corporate Transfer,Wellington,2312.44,Accepted,2025-08-31
+BKG-00548,CUST-036,2025-04-16,Corporate Transfer,Napier,1490.07,Accepted,2025-04-12
+BKG-00549,CUST-061,2025-05-12,Corporate Transfer,Wellington,1007.48,Accepted,2025-04-24
+BKG-00550,CUST-065,2025-04-05,Urban Service,Wellington,2916.01,Accepted,2025-04-03
+BKG-00551,CUST-028,2025-11-30,School Contract,Hastings,986.83,Accepted,2025-11-25
+BKG-00552,CUST-026,2025-04-17,Intercity,Wellington,1172.12,Accepted,2025-03-18
+BKG-00553,CUST-001,2025-06-01,Intercity,Napier,796.52,Accepted,2025-05-19
+BKG-00554,CUST-053,2025-07-28,Urban Service,Palmerston North,1051.21,Accepted,2025-07-12
+BKG-00555,CUST-043,2025-12-20,Charter,Napier,833.78,Pending,2025-11-27
+BKG-00556,CUST-052,2025-07-02,Corporate Transfer,Hastings,500.33,Accepted,2025-06-11
+BKG-00557,CUST-023,2025-03-17,School Contract,Wellington,1018.25,Accepted,2025-03-13
+BKG-00558,CUST-047,2025-03-29,Urban Service,Palmerston North,1753.86,Accepted,2025-03-05
+BKG-00559,CUST-015,2025-11-05,School Contract,Hastings,2512.89,Accepted,2025-10-14
+BKG-00560,CUST-048,2025-01-18,Intercity,Napier,1402.05,Declined,2025-01-03
+BKG-00561,CUST-016,2025-05-19,Intercity,Hastings,935.67,Pending,2025-05-12
+BKG-00562,CUST-051,2025-11-09,Corporate Transfer,Napier,985.09,Accepted,2025-10-12
+BKG-00563,CUST-006,2025-12-26,Charter,Wellington,476.86,Accepted,2025-12-09
+BKG-00564,CUST-073,2025-08-20,Intercity,Hastings,450.32,Declined,2025-07-22
+BKG-00565,CUST-009,2025-04-05,Charter,Napier,661.21,Accepted,2025-03-02
+BKG-00566,CUST-033,2025-04-26,Charter,Hastings,1954.87,Pending,2025-04-09
+BKG-00567,CUST-076,2025-09-29,Urban Service,Palmerston North,1417.13,Pending,2025-09-12
+BKG-00568,CUST-023,2025-04-05,Intercity,Napier,2614.87,Accepted,2025-03-13
+BKG-00569,CUST-090,2025-03-20,Corporate Transfer,Hastings,2260.0,Accepted,2025-03-09
+BKG-00570,CUST-046,2025-11-26,Corporate Transfer,Wellington,489.7,Declined,2025-11-15
+BKG-00571,CUST-003,2025-08-09,Intercity,Wellington,1018.0,Accepted,2025-07-12
+BKG-00572,CUST-061,2025-05-08,Charter,Palmerston North,1011.74,Accepted,2025-05-02
+BKG-00573,CUST-030,2025-07-01,School Contract,Hastings,1157.79,Pending,2025-06-04
+BKG-00574,CUST-028,2025-07-09,Urban Service,Hastings,477.1,Accepted,2025-06-16
+BKG-00575,CUST-090,2025-03-07,Charter,Napier,1422.9,Pending,2025-02-20
+BKG-00576,CUST-083,2025-03-06,Charter,Napier,1894.1,Accepted,2025-02-24
+BKG-00577,CUST-036,2025-01-22,Intercity,Palmerston North,1474.54,Accepted,2025-01-20
+BKG-00578,CUST-060,2025-09-17,Intercity,Wellington,587.04,Accepted,2025-09-10
+BKG-00579,CUST-078,2025-06-22,Corporate Transfer,Hastings,377.14,Accepted,2025-05-24
+BKG-00580,CUST-016,2025-05-20,Corporate Transfer,Palmerston North,1014.26,Accepted,2025-05-13
+BKG-00581,CUST-041,2025-07-23,Corporate Transfer,Palmerston North,1414.87,Accepted,2025-07-19
+BKG-00582,CUST-045,2025-05-31,Corporate Transfer,Palmerston North,1528.06,Accepted,2025-05-06
+BKG-00583,CUST-001,2025-05-07,Corporate Transfer,Wellington,2491.97,Accepted,2025-05-05
+BKG-00584,CUST-012,2025-08-30,Urban Service,Napier,918.32,Declined,2025-07-30
+BKG-00585,CUST-050,2025-02-12,School Contract,Napier,568.86,Accepted,2025-01-30
+BKG-00586,CUST-082,2025-08-26,Corporate Transfer,Wellington,2131.41,Accepted,2025-07-30
+BKG-00587,CUST-042,2025-11-23,Corporate Transfer,Hastings,1068.8,Accepted,2025-11-08
+BKG-00588,CUST-075,2025-06-14,School Contract,Hastings,1198.6,Accepted,2025-06-01
+BKG-00589,CUST-072,2025-02-15,School Contract,Napier,1751.2,Declined,2025-02-05
+BKG-00590,CUST-084,2025-01-29,School Contract,Hastings,1409.74,Accepted,2025-01-08
+BKG-00591,CUST-058,2025-03-05,Charter,Napier,1864.72,Accepted,2025-01-31
+BKG-00592,CUST-007,2025-08-11,Charter,Hastings,1305.63,Accepted,2025-07-17
+BKG-00593,CUST-070,2025-02-07,Charter,Hastings,1779.69,Accepted,2025-01-25
+BKG-00594,CUST-071,2025-05-24,Corporate Transfer,Hastings,1363.4,Accepted,2025-05-18
+BKG-00595,CUST-034,2025-09-28,Charter,Napier,746.46,Declined,2025-09-08
+BKG-00596,CUST-020,2025-06-03,Intercity,Palmerston North,2314.83,Declined,2025-05-15
+BKG-00597,CUST-066,2025-05-21,Corporate Transfer,Palmerston North,1017.84,Accepted,2025-05-08
+BKG-00598,CUST-081,2025-06-07,Intercity,Hastings,415.11,Accepted,2025-06-01
+BKG-00599,CUST-009,2025-06-13,Corporate Transfer,Napier,583.42,Accepted,2025-06-01
+BKG-00600,CUST-005,2025-07-28,Charter,Hastings,1712.46,Pending,2025-06-25
+BKG-00601,CUST-011,2025-05-25,Urban Service,Napier,1419.22,Accepted,2025-05-21
+BKG-00602,CUST-033,2025-08-25,Urban Service,Wellington,759.71,Accepted,2025-08-09
+BKG-00603,CUST-003,2025-12-11,Corporate Transfer,Wellington,2094.38,Accepted,2025-12-05
+BKG-00604,CUST-011,2025-10-02,Charter,Palmerston North,1972.01,Accepted,2025-09-20
+BKG-00605,CUST-072,2025-03-10,Charter,Palmerston North,503.38,Pending,2025-02-18
+BKG-00606,CUST-057,2025-03-28,Urban Service,Hastings,360.13,Pending,2025-02-22
+BKG-00607,CUST-055,2025-04-01,Charter,Hastings,2004.79,Accepted,2025-03-14
+BKG-00608,CUST-003,2025-08-13,Corporate Transfer,Wellington,1302.04,Accepted,2025-07-18
+BKG-00609,CUST-088,2025-10-03,School Contract,Hastings,343.28,Accepted,2025-09-10
+BKG-00610,CUST-089,2025-11-14,Corporate Transfer,Hastings,997.01,Accepted,2025-11-06
+BKG-00611,CUST-029,2025-06-18,School Contract,Hastings,756.37,Accepted,2025-05-20
+BKG-00612,CUST-020,2025-07-02,School Contract,Napier,1420.51,Accepted,2025-06-12
+BKG-00613,CUST-085,2025-02-09,Charter,Hastings,1306.17,Accepted,2025-01-11
+BKG-00614,CUST-022,2025-05-11,Corporate Transfer,Palmerston North,1220.9,Pending,2025-04-18
+BKG-00615,CUST-013,2025-07-29,School Contract,Wellington,2047.65,Accepted,2025-06-26
+BKG-00616,CUST-014,2025-05-07,Corporate Transfer,Wellington,1562.93,Declined,2025-04-03
+BKG-00617,CUST-041,2025-08-08,Urban Service,Hastings,685.04,Pending,2025-07-14
+BKG-00618,CUST-022,2025-08-21,School Contract,Napier,1168.52,Accepted,2025-07-20
+BKG-00619,CUST-006,2025-03-27,School Contract,Hastings,918.1,Declined,2025-03-20
+BKG-00620,CUST-004,2025-10-23,School Contract,Napier,2002.15,Pending,2025-09-21
+BKG-00621,CUST-061,2025-08-06,Corporate Transfer,Hastings,1946.84,Accepted,2025-07-10
+BKG-00622,CUST-029,2025-10-10,Corporate Transfer,Napier,1149.44,Accepted,2025-09-28
+BKG-00623,CUST-052,2025-12-12,Corporate Transfer,Palmerston North,2472.22,Accepted,2025-11-30
+BKG-00624,CUST-059,2025-06-12,School Contract,Napier,2278.8,Accepted,2025-05-30
+BKG-00625,CUST-090,2025-05-16,Urban Service,Napier,1404.43,Accepted,2025-04-13
+BKG-00626,CUST-041,2025-06-04,Charter,Hastings,1562.43,Declined,2025-05-03
+BKG-00627,CUST-017,2025-10-07,Urban Service,Palmerston North,475.65,Accepted,2025-09-29
+BKG-00628,CUST-079,2025-06-14,Corporate Transfer,Palmerston North,1127.25,Declined,2025-05-15
+BKG-00629,CUST-085,2025-03-12,Corporate Transfer,Hastings,902.1,Accepted,2025-02-12
+BKG-00630,CUST-061,2025-04-02,Urban Service,Hastings,1742.39,Accepted,2025-03-02
+BKG-00631,CUST-069,2025-12-09,Urban Service,Napier,1281.2,Accepted,2025-11-27
+BKG-00632,CUST-083,2025-04-06,Corporate Transfer,Wellington,992.37,Declined,2025-03-23
+BKG-00633,CUST-048,2025-01-30,Corporate Transfer,Wellington,2070.38,Accepted,2025-01-25
+BKG-00634,CUST-007,2025-06-09,Urban Service,Napier,2223.05,Declined,2025-06-01
+BKG-00635,CUST-068,2025-05-19,Charter,Napier,456.78,Accepted,2025-05-11
+BKG-00636,CUST-056,2025-12-12,Intercity,Palmerston North,2517.79,Accepted,2025-12-04
+BKG-00637,CUST-022,2025-09-01,Intercity,Palmerston North,1481.35,Accepted,2025-08-09
+BKG-00638,CUST-040,2025-09-12,Charter,Wellington,1510.98,Accepted,2025-08-31
+BKG-00639,CUST-053,2025-11-27,Urban Service,Wellington,1982.27,Accepted,2025-10-26
+BKG-00640,CUST-002,2025-12-22,Urban Service,Napier,496.43,Accepted,2025-12-03
+BKG-00641,CUST-026,2025-12-24,Corporate Transfer,Palmerston North,981.61,Accepted,2025-12-06
+BKG-00642,CUST-003,2025-08-15,Urban Service,Napier,2314.43,Accepted,2025-08-03
+BKG-00643,CUST-034,2025-10-08,Intercity,Napier,2082.19,Pending,2025-09-04
+BKG-00644,CUST-007,2025-12-08,School Contract,Hastings,2288.73,Declined,2025-11-15
+BKG-00645,CUST-021,2025-07-22,Corporate Transfer,Napier,2623.4,Accepted,2025-06-20
+BKG-00646,CUST-017,2025-09-27,Charter,Napier,1344.72,Accepted,2025-08-30
+BKG-00647,CUST-049,2025-01-06,Corporate Transfer,Napier,563.5,Accepted,2024-12-08
+BKG-00648,CUST-032,2025-07-03,Corporate Transfer,Wellington,729.43,Accepted,2025-06-04
+BKG-00649,CUST-014,2025-12-03,Charter,Hastings,1733.0,Accepted,2025-11-23
+BKG-00650,CUST-018,2025-03-21,Urban Service,Wellington,1674.16,Declined,2025-03-09
+BKG-00651,CUST-014,2025-03-05,Intercity,Palmerston North,2027.81,Pending,2025-02-11
+BKG-00652,CUST-007,2025-04-30,Charter,Napier,2437.02,Accepted,2025-04-07
+BKG-00653,CUST-002,2025-03-05,Urban Service,Wellington,1037.32,Accepted,2025-02-11
+BKG-00654,CUST-030,2025-08-06,School Contract,Hastings,2767.67,Declined,2025-08-01
+BKG-00655,CUST-034,2025-07-05,School Contract,Napier,896.96,Accepted,2025-06-11
+BKG-00656,CUST-086,2025-12-20,School Contract,Palmerston North,490.49,Accepted,2025-12-09
+BKG-00657,CUST-062,2025-07-14,School Contract,Palmerston North,527.14,Accepted,2025-06-27
+BKG-00658,CUST-035,2025-01-15,Intercity,Napier,2100.88,Pending,2024-12-19
+BKG-00659,CUST-016,2025-06-16,Corporate Transfer,Hastings,966.48,Accepted,2025-06-13
+BKG-00660,CUST-072,2025-11-09,Intercity,Hastings,398.56,Accepted,2025-10-07
+BKG-00661,CUST-037,2025-12-09,Intercity,Palmerston North,810.27,Accepted,2025-12-03
+BKG-00662,CUST-079,2025-03-01,Corporate Transfer,Napier,2149.81,Accepted,2025-01-30
+BKG-00663,CUST-050,2025-12-26,Urban Service,Wellington,1358.11,Accepted,2025-12-04
+BKG-00664,CUST-021,2025-04-06,Charter,Hastings,1450.81,Declined,2025-03-11
+BKG-00665,CUST-038,2025-11-30,Charter,Napier,635.29,Accepted,2025-11-15
+BKG-00666,CUST-059,2025-12-12,School Contract,Wellington,1870.73,Accepted,2025-11-11
+BKG-00667,CUST-055,2025-04-17,Corporate Transfer,Wellington,1884.53,Accepted,2025-04-11
+BKG-00668,CUST-060,2025-09-08,Corporate Transfer,Wellington,853.67,Accepted,2025-08-22
+BKG-00669,CUST-018,2025-06-18,School Contract,Wellington,2080.32,Accepted,2025-05-27
+BKG-00670,CUST-048,2025-07-25,Charter,Palmerston North,2288.55,Accepted,2025-07-13
+BKG-00671,CUST-006,2025-11-08,School Contract,Napier,873.87,Declined,2025-10-27
+BKG-00672,CUST-006,2025-04-07,Charter,Palmerston North,1426.04,Accepted,2025-03-18
+BKG-00673,CUST-082,2025-04-14,Corporate Transfer,Napier,2637.46,Accepted,2025-03-26
+BKG-00674,CUST-067,2025-03-22,School Contract,Napier,1628.16,Declined,2025-03-18
+BKG-00675,CUST-055,2025-09-10,Urban Service,Palmerston North,1136.11,Accepted,2025-08-24
+BKG-00676,CUST-002,2025-03-11,Corporate Transfer,Napier,936.85,Declined,2025-02-15
+BKG-00677,CUST-007,2025-01-05,Charter,Palmerston North,1397.5,Declined,2024-12-20
+BKG-00678,CUST-055,2025-01-25,Charter,Wellington,819.59,Declined,2025-01-14
+BKG-00679,CUST-012,2025-08-01,Intercity,Hastings,334.07,Accepted,2025-07-19
+BKG-00680,CUST-004,2025-04-09,School Contract,Napier,2220.83,Pending,2025-03-25
+BKG-00681,CUST-090,2025-11-07,School Contract,Hastings,370.16,Declined,2025-10-13
+BKG-00682,CUST-067,2025-07-22,School Contract,Palmerston North,1459.94,Accepted,2025-06-20
+BKG-00683,CUST-067,2025-03-27,Urban Service,Hastings,597.03,Accepted,2025-03-14
+BKG-00684,CUST-062,2025-06-11,Corporate Transfer,Wellington,916.18,Accepted,2025-05-20
+BKG-00685,CUST-032,2025-11-01,Corporate Transfer,Palmerston North,497.41,Pending,2025-10-23
+BKG-00686,CUST-030,2025-10-12,Urban Service,Napier,1241.42,Accepted,2025-09-09
+BKG-00687,CUST-002,2025-08-24,School Contract,Hastings,859.2,Accepted,2025-08-19
+BKG-00688,CUST-038,2025-10-25,School Contract,Napier,1778.78,Accepted,2025-09-27
+BKG-00689,CUST-039,2025-10-29,Intercity,Wellington,642.95,Accepted,2025-09-29
+BKG-00690,CUST-069,2025-12-07,School Contract,Hastings,1551.11,Accepted,2025-11-25
+BKG-00691,CUST-017,2025-10-13,Corporate Transfer,Palmerston North,2954.42,Declined,2025-09-21
+BKG-00692,CUST-012,2025-08-24,School Contract,Wellington,1221.92,Accepted,2025-07-25
+BKG-00693,CUST-065,2025-04-10,Charter,Wellington,1616.74,Accepted,2025-03-14
+BKG-00694,CUST-049,2025-08-18,School Contract,Hastings,450.17,Accepted,2025-08-15
+BKG-00695,CUST-086,2025-10-11,Intercity,Palmerston North,2080.7,Declined,2025-09-27
+BKG-00696,CUST-090,2025-10-07,Corporate Transfer,Napier,961.14,Accepted,2025-09-13
+BKG-00697,CUST-025,2025-09-02,Charter,Palmerston North,851.64,Accepted,2025-08-20
+BKG-00698,CUST-004,2025-02-14,School Contract,Palmerston North,1966.93,Accepted,2025-02-11
+BKG-00699,CUST-021,2025-11-23,Intercity,Napier,884.2,Declined,2025-11-09
+BKG-00700,CUST-045,2025-12-19,Urban Service,Wellington,360.73,Accepted,2025-12-12
+BKG-00701,CUST-062,2025-12-05,Urban Service,Napier,2521.36,Declined,2025-11-25
+BKG-00702,CUST-057,2025-09-30,School Contract,Wellington,1788.78,Accepted,2025-09-24
+BKG-00703,CUST-014,2025-12-05,Corporate Transfer,Wellington,532.8,Accepted,2025-11-30
+BKG-00704,CUST-003,2025-01-09,Urban Service,Hastings,295.0,Declined,2024-12-12
+BKG-00705,CUST-021,2025-08-05,Urban Service,Wellington,1792.42,Declined,2025-07-11
+BKG-00706,CUST-015,2025-11-24,School Contract,Hastings,1862.49,Accepted,2025-11-12
+BKG-00707,CUST-028,2025-08-04,Corporate Transfer,Palmerston North,692.46,Accepted,2025-07-08
+BKG-00708,CUST-077,2025-07-30,Corporate Transfer,Hastings,877.91,Accepted,2025-07-12
+BKG-00709,CUST-066,2025-12-14,Corporate Transfer,Wellington,3097.2,Declined,2025-11-30
+BKG-00710,CUST-050,2025-01-01,School Contract,Hastings,1673.8,Accepted,2024-12-09
+BKG-00711,CUST-009,2025-03-02,Corporate Transfer,Napier,2054.73,Declined,2025-01-27
+BKG-00712,CUST-089,2025-09-12,School Contract,Napier,620.02,Accepted,2025-08-11
+BKG-00713,CUST-060,2025-06-20,Intercity,Wellington,1496.7,Accepted,2025-06-15
+BKG-00714,CUST-085,2025-02-25,School Contract,Napier,1501.63,Accepted,2025-02-14
+BKG-00715,CUST-024,2025-04-05,Urban Service,Palmerston North,2260.35,Declined,2025-03-25
+BKG-00716,CUST-071,2025-11-21,Charter,Napier,487.6,Declined,2025-11-05
+BKG-00717,CUST-062,2025-10-29,Corporate Transfer,Napier,1481.92,Declined,2025-10-19
+BKG-00718,CUST-009,2025-12-11,Corporate Transfer,Hastings,413.52,Accepted,2025-11-25
+BKG-00719,CUST-024,2025-12-23,Corporate Transfer,Hastings,1332.17,Accepted,2025-12-09
+BKG-00720,CUST-029,2025-06-28,Corporate Transfer,Napier,2029.93,Accepted,2025-06-17
+BKG-00721,CUST-021,2025-02-01,Intercity,Palmerston North,2341.23,Declined,2025-01-02
+BKG-00722,CUST-088,2025-02-09,School Contract,Hastings,1107.91,Pending,2025-01-23
+BKG-00723,CUST-008,2025-06-10,Intercity,Palmerston North,1388.77,Accepted,2025-05-22
+BKG-00724,CUST-012,2025-05-21,Intercity,Hastings,570.41,Accepted,2025-04-27
+BKG-00725,CUST-084,2025-05-31,Charter,Hastings,423.81,Declined,2025-05-20
+BKG-00726,CUST-051,2025-08-30,Intercity,Wellington,2264.19,Declined,2025-08-17
+BKG-00727,CUST-038,2025-10-30,Intercity,Napier,1284.25,Accepted,2025-10-19
+BKG-00728,CUST-011,2025-10-15,School Contract,Palmerston North,1364.21,Accepted,2025-10-06
+BKG-00729,CUST-039,2025-04-01,Urban Service,Napier,2158.39,Accepted,2025-03-08
+BKG-00730,CUST-057,2025-12-21,Intercity,Napier,526.48,Accepted,2025-11-19
+BKG-00731,CUST-025,2025-02-04,Charter,Wellington,512.36,Accepted,2025-01-19
+BKG-00732,CUST-026,2025-05-10,Urban Service,Hastings,793.63,Accepted,2025-04-19
+BKG-00733,CUST-061,2025-10-18,Urban Service,Wellington,597.18,Accepted,2025-10-12
+BKG-00734,CUST-052,2025-02-04,Charter,Napier,2325.39,Accepted,2025-01-26
+BKG-00735,CUST-002,2025-07-11,Intercity,Hastings,2103.49,Pending,2025-06-12
+BKG-00736,CUST-014,2025-08-01,Urban Service,Hastings,1709.35,Declined,2025-07-12
+BKG-00737,CUST-038,2025-06-22,Intercity,Hastings,1363.96,Accepted,2025-05-28
+BKG-00738,CUST-016,2025-11-18,Charter,Palmerston North,2802.13,Declined,2025-11-10
+BKG-00739,CUST-053,2025-04-21,School Contract,Palmerston North,2606.32,Declined,2025-04-16
+BKG-00740,CUST-072,2025-02-28,Charter,Napier,1707.37,Accepted,2025-02-06
+BKG-00741,CUST-051,2025-03-19,Urban Service,Palmerston North,2924.25,Accepted,2025-03-14
+BKG-00742,CUST-040,2025-11-01,Urban Service,Napier,742.0,Accepted,2025-10-20
+BKG-00743,CUST-010,2025-11-19,School Contract,Wellington,735.46,Declined,2025-10-16
+BKG-00744,CUST-054,2025-11-27,Corporate Transfer,Wellington,2078.11,Pending,2025-10-31
+BKG-00745,CUST-027,2025-04-17,School Contract,Napier,1396.75,Accepted,2025-04-14
+BKG-00746,CUST-069,2025-01-08,Intercity,Hastings,711.41,Declined,2025-01-03
+BKG-00747,CUST-038,2025-07-31,Charter,Napier,1363.5,Declined,2025-07-26
+BKG-00748,CUST-074,2025-04-08,School Contract,Napier,634.46,Accepted,2025-04-03
+BKG-00749,CUST-084,2025-06-25,Charter,Napier,767.16,Accepted,2025-06-23
+BKG-00750,CUST-041,2025-04-07,Corporate Transfer,Palmerston North,1729.3,Declined,2025-03-27
+BKG-00751,CUST-070,2025-07-06,Intercity,Hastings,1906.24,Accepted,2025-06-04
+BKG-00752,CUST-054,2025-05-21,Corporate Transfer,Wellington,595.69,Accepted,2025-04-25
+BKG-00753,CUST-037,2025-08-29,Charter,Napier,1758.07,Pending,2025-08-13
+BKG-00754,CUST-035,2025-09-15,Urban Service,Hastings,1581.86,Accepted,2025-09-02
+BKG-00755,CUST-081,2025-11-09,School Contract,Wellington,928.78,Accepted,2025-10-12
+BKG-00756,CUST-085,2025-04-13,Corporate Transfer,Napier,1045.24,Pending,2025-03-13
+BKG-00757,CUST-015,2025-08-29,Intercity,Wellington,787.26,Accepted,2025-08-22
+BKG-00758,CUST-085,2025-09-11,Corporate Transfer,Wellington,912.39,Accepted,2025-09-03
+BKG-00759,CUST-057,2025-04-27,Intercity,Hastings,718.71,Declined,2025-03-27
+BKG-00760,CUST-081,2025-03-06,Urban Service,Palmerston North,1289.83,Accepted,2025-02-14
+BKG-00761,CUST-011,2025-09-05,School Contract,Hastings,689.82,Declined,2025-08-03
+BKG-00762,CUST-079,2025-12-21,Charter,Palmerston North,784.85,Accepted,2025-12-11
+BKG-00763,CUST-002,2025-08-16,Charter,Palmerston North,1125.28,Accepted,2025-08-14
+BKG-00764,CUST-049,2025-10-20,Charter,Wellington,654.0,Pending,2025-10-05
+BKG-00765,CUST-024,2025-06-05,Charter,Wellington,1592.77,Accepted,2025-05-10
+BKG-00766,CUST-074,2025-12-17,Intercity,Napier,1989.22,Accepted,2025-11-17
+BKG-00767,CUST-002,2025-11-29,Corporate Transfer,Hastings,2030.6,Pending,2025-11-02
+BKG-00768,CUST-080,2025-01-24,Intercity,Hastings,589.36,Accepted,2024-12-23
+BKG-00769,CUST-036,2025-10-11,School Contract,Palmerston North,700.02,Accepted,2025-09-10
+BKG-00770,CUST-090,2025-06-05,Charter,Wellington,1487.22,Accepted,2025-05-09
+BKG-00771,CUST-065,2025-11-21,Charter,Palmerston North,993.25,Declined,2025-10-26
+BKG-00772,CUST-082,2025-12-14,Urban Service,Palmerston North,1237.77,Accepted,2025-11-24
+BKG-00773,CUST-060,2025-05-20,Intercity,Napier,749.11,Accepted,2025-05-04
+BKG-00774,CUST-082,2025-04-28,School Contract,Napier,2396.36,Accepted,2025-04-03
+BKG-00775,CUST-048,2025-05-29,School Contract,Palmerston North,1493.88,Accepted,2025-05-04
+BKG-00776,CUST-087,2025-07-30,School Contract,Palmerston North,2153.68,Accepted,2025-06-30
+BKG-00777,CUST-057,2025-04-15,Urban Service,Wellington,561.09,Accepted,2025-03-31
+BKG-00778,CUST-049,2025-02-13,Urban Service,Hastings,1343.82,Accepted,2025-01-12
+BKG-00779,CUST-034,2025-12-23,Charter,Napier,2444.78,Accepted,2025-11-19
+BKG-00780,CUST-055,2025-04-16,Intercity,Palmerston North,572.18,Accepted,2025-03-13
+BKG-00781,CUST-001,2025-05-05,School Contract,Palmerston North,2279.52,Accepted,2025-05-02
+BKG-00782,CUST-011,2025-07-16,Urban Service,Napier,1051.79,Accepted,2025-06-23
+BKG-00783,CUST-063,2025-07-17,Urban Service,Palmerston North,1110.2,Accepted,2025-07-06
+BKG-00784,CUST-068,2025-02-26,Charter,Wellington,587.59,Accepted,2025-02-19
+BKG-00785,CUST-079,2025-10-27,Intercity,Napier,1479.51,Declined,2025-10-01
+BKG-00786,CUST-012,2025-07-01,Charter,Hastings,1985.44,Accepted,2025-06-12
+BKG-00787,CUST-011,2025-01-08,Charter,Napier,1562.34,Pending,2024-12-28
+BKG-00788,CUST-040,2025-07-07,Intercity,Hastings,983.17,Pending,2025-06-23
+BKG-00789,CUST-048,2025-09-15,Urban Service,Napier,2304.27,Declined,2025-08-12
+BKG-00790,CUST-058,2025-09-06,Intercity,Wellington,590.78,Accepted,2025-08-17
+BKG-00791,CUST-002,2025-07-16,Charter,Palmerston North,1572.69,Accepted,2025-07-06
+BKG-00792,CUST-038,2025-12-08,School Contract,Hastings,758.63,Accepted,2025-11-18
+BKG-00793,CUST-021,2025-01-16,School Contract,Palmerston North,1502.86,Pending,2024-12-18
+BKG-00794,CUST-016,2025-08-04,Corporate Transfer,Napier,667.05,Accepted,2025-07-21
+BKG-00795,CUST-047,2025-02-14,Charter,Palmerston North,1259.9,Accepted,2025-01-17
+BKG-00796,CUST-003,2025-05-06,Intercity,Hastings,1697.47,Accepted,2025-04-12
+BKG-00797,CUST-037,2025-04-21,Urban Service,Napier,665.26,Accepted,2025-03-18
+BKG-00798,CUST-044,2025-06-26,Charter,Napier,693.76,Accepted,2025-06-12
+BKG-00799,CUST-059,2025-01-20,Charter,Wellington,900.31,Accepted,2025-01-02
+BKG-00800,CUST-077,2025-01-18,Charter,Hastings,1716.92,Declined,2024-12-18
+BKG-00801,CUST-066,2025-09-19,School Contract,Wellington,2190.28,Declined,2025-08-23
+BKG-00802,CUST-072,2025-10-07,Urban Service,Palmerston North,2290.87,Accepted,2025-09-10
+BKG-00803,CUST-051,2025-12-28,Charter,Palmerston North,1601.54,Accepted,2025-12-19
+BKG-00804,CUST-045,2025-11-20,Charter,Palmerston North,1724.1,Accepted,2025-11-11
+BKG-00805,CUST-010,2025-08-02,Intercity,Wellington,554.37,Pending,2025-07-28
+BKG-00806,CUST-017,2025-02-25,Corporate Transfer,Wellington,1368.5,Accepted,2025-02-06
+BKG-00807,CUST-003,2025-01-23,School Contract,Napier,1229.3,Accepted,2024-12-28
+BKG-00808,CUST-049,2025-05-26,School Contract,Hastings,1485.59,Accepted,2025-05-09
+BKG-00809,CUST-041,2025-02-21,Urban Service,Napier,642.74,Accepted,2025-02-19
+BKG-00810,CUST-049,2025-07-27,Corporate Transfer,Palmerston North,2433.94,Declined,2025-06-28
+BKG-00811,CUST-007,2025-07-01,Intercity,Wellington,1505.04,Accepted,2025-06-21
+BKG-00812,CUST-036,2025-09-15,School Contract,Wellington,672.98,Declined,2025-09-05
+BKG-00813,CUST-019,2025-10-13,School Contract,Hastings,943.65,Accepted,2025-09-15
+BKG-00814,CUST-029,2025-08-31,Charter,Napier,698.64,Declined,2025-08-19
+BKG-00815,CUST-086,2025-06-28,Corporate Transfer,Palmerston North,1375.42,Pending,2025-06-17
+BKG-00816,CUST-084,2025-10-19,School Contract,Palmerston North,977.56,Declined,2025-09-17
+BKG-00817,CUST-077,2025-07-23,School Contract,Hastings,1640.32,Pending,2025-07-12
+BKG-00818,CUST-054,2025-01-28,Corporate Transfer,Palmerston North,1971.63,Pending,2025-01-25
+BKG-00819,CUST-034,2025-01-03,Intercity,Hastings,1020.44,Pending,2024-12-02
+BKG-00820,CUST-052,2025-07-25,Charter,Hastings,1963.17,Accepted,2025-07-20
+BKG-00821,CUST-038,2025-03-23,Corporate Transfer,Hastings,1191.49,Pending,2025-02-17
+BKG-00822,CUST-073,2025-10-17,Charter,Palmerston North,1684.74,Accepted,2025-09-23
+BKG-00823,CUST-004,2025-01-11,Charter,Hastings,1216.82,Accepted,2024-12-17
+BKG-00824,CUST-010,2025-05-13,Urban Service,Palmerston North,601.5,Accepted,2025-04-18
+BKG-00825,CUST-017,2025-02-02,School Contract,Hastings,1845.04,Pending,2025-01-11
+BKG-00826,CUST-063,2025-11-12,Urban Service,Napier,890.3,Accepted,2025-10-28
+BKG-00827,CUST-023,2025-11-02,Intercity,Hastings,788.98,Accepted,2025-10-28
+BKG-00828,CUST-001,2025-04-02,Urban Service,Napier,480.71,Accepted,2025-03-11
+BKG-00829,CUST-026,2025-03-18,Charter,Hastings,1334.05,Accepted,2025-03-03
+BKG-00830,CUST-017,2025-01-14,Corporate Transfer,Palmerston North,993.99,Accepted,2024-12-27
+BKG-00831,CUST-072,2025-05-29,Urban Service,Palmerston North,952.82,Accepted,2025-05-19
+BKG-00832,CUST-068,2025-05-07,Charter,Wellington,2779.99,Accepted,2025-05-05
+BKG-00833,CUST-029,2025-05-07,Charter,Wellington,1833.62,Declined,2025-04-03
+BKG-00834,CUST-021,2025-05-17,Urban Service,Hastings,2166.16,Accepted,2025-04-25
+BKG-00835,CUST-057,2025-01-20,Charter,Napier,561.45,Accepted,2024-12-28
+BKG-00836,CUST-014,2025-11-09,Charter,Hastings,1842.78,Accepted,2025-11-03
+BKG-00837,CUST-051,2025-05-13,Charter,Napier,880.56,Accepted,2025-05-02
+BKG-00838,CUST-041,2025-02-16,Corporate Transfer,Napier,1153.27,Accepted,2025-02-02
+BKG-00839,CUST-074,2025-09-03,Corporate Transfer,Wellington,2354.16,Pending,2025-08-06
+BKG-00840,CUST-047,2025-01-13,Intercity,Palmerston North,1129.32,Pending,2024-12-19
+BKG-00841,CUST-087,2025-11-16,School Contract,Palmerston North,2017.89,Accepted,2025-11-06
+BKG-00842,CUST-036,2025-06-24,Corporate Transfer,Palmerston North,610.07,Declined,2025-06-04
+BKG-00843,CUST-015,2025-11-13,Intercity,Napier,641.6,Accepted,2025-10-19
+BKG-00844,CUST-003,2025-03-01,Corporate Transfer,Wellington,1178.35,Accepted,2025-02-26
+BKG-00845,CUST-053,2025-11-20,Intercity,Hastings,1242.1,Declined,2025-10-18
+BKG-00846,CUST-045,2025-10-31,Charter,Wellington,1088.15,Accepted,2025-10-04
+BKG-00847,CUST-059,2025-10-30,School Contract,Palmerston North,2571.47,Declined,2025-10-22
+BKG-00848,CUST-066,2025-11-22,School Contract,Wellington,1050.41,Accepted,2025-11-10
+BKG-00849,CUST-058,2025-10-14,School Contract,Palmerston North,2010.93,Accepted,2025-09-11
+BKG-00850,CUST-028,2025-01-07,Urban Service,Napier,534.03,Accepted,2024-12-17
+BKG-00851,CUST-058,2025-05-30,School Contract,Wellington,2003.07,Declined,2025-05-26
+BKG-00852,CUST-058,2025-04-29,Urban Service,Palmerston North,1090.01,Accepted,2025-03-28
+BKG-00853,CUST-075,2025-01-14,Urban Service,Hastings,2057.77,Accepted,2024-12-21
+BKG-00854,CUST-075,2025-03-14,Charter,Hastings,1598.43,Pending,2025-03-06
+BKG-00855,CUST-052,2025-01-05,Corporate Transfer,Wellington,1461.5,Accepted,2024-12-28
+BKG-00856,CUST-038,2025-05-09,Intercity,Napier,2947.78,Pending,2025-04-19
+BKG-00857,CUST-040,2025-05-23,Corporate Transfer,Palmerston North,3059.67,Accepted,2025-05-03
+BKG-00858,CUST-069,2025-05-30,Intercity,Napier,1237.24,Accepted,2025-05-14
+BKG-00859,CUST-032,2025-12-03,Corporate Transfer,Wellington,1731.95,Pending,2025-11-18
+BKG-00860,CUST-045,2025-09-28,Charter,Napier,1385.7,Accepted,2025-09-26
+BKG-00861,CUST-009,2025-10-24,Charter,Palmerston North,1199.39,Accepted,2025-10-14
+BKG-00862,CUST-044,2025-04-28,Corporate Transfer,Hastings,2095.62,Declined,2025-04-10
+BKG-00863,CUST-075,2025-12-07,Charter,Napier,436.97,Accepted,2025-11-12
+BKG-00864,CUST-073,2025-08-28,Corporate Transfer,Hastings,1185.36,Accepted,2025-08-23
+BKG-00865,CUST-061,2025-05-21,School Contract,Hastings,3243.9,Accepted,2025-04-27
+BKG-00866,CUST-011,2025-01-21,School Contract,Wellington,1702.12,Accepted,2025-01-11
+BKG-00867,CUST-002,2025-10-14,Corporate Transfer,Napier,1780.3,Declined,2025-10-11
+BKG-00868,CUST-044,2025-04-27,Corporate Transfer,Palmerston North,451.1,Pending,2025-04-10
+BKG-00869,CUST-063,2025-04-05,School Contract,Palmerston North,1207.87,Accepted,2025-03-16
+BKG-00870,CUST-066,2025-07-15,Urban Service,Wellington,1506.1,Declined,2025-06-18
+BKG-00871,CUST-083,2025-05-19,Charter,Palmerston North,1103.92,Accepted,2025-05-02
+BKG-00872,CUST-090,2025-07-20,Corporate Transfer,Wellington,1806.48,Pending,2025-06-18
+BKG-00873,CUST-063,2025-10-27,Charter,Wellington,1041.96,Declined,2025-09-23
+BKG-00874,CUST-024,2025-09-23,Urban Service,Wellington,833.99,Accepted,2025-09-06
+BKG-00875,CUST-057,2025-08-20,Corporate Transfer,Wellington,1002.51,Declined,2025-07-29
+BKG-00876,CUST-018,2025-12-04,School Contract,Napier,2068.4,Declined,2025-11-10
+BKG-00877,CUST-028,2025-12-15,Charter,Wellington,376.11,Accepted,2025-11-28
+BKG-00878,CUST-029,2025-11-13,Charter,Wellington,1123.22,Declined,2025-10-15
+BKG-00879,CUST-053,2025-06-24,Intercity,Wellington,445.49,Accepted,2025-05-21
+BKG-00880,CUST-025,2025-07-21,Urban Service,Wellington,1746.84,Declined,2025-07-01
+BKG-00881,CUST-024,2025-10-29,Intercity,Wellington,1540.29,Accepted,2025-10-27
+BKG-00882,CUST-039,2025-02-10,School Contract,Hastings,1347.97,Accepted,2025-01-27
+BKG-00883,CUST-034,2025-11-23,Charter,Wellington,2056.95,Accepted,2025-10-29
+BKG-00884,CUST-061,2025-10-11,School Contract,Hastings,2471.65,Accepted,2025-09-28
+BKG-00885,CUST-087,2025-03-24,Corporate Transfer,Hastings,1698.48,Pending,2025-02-28
+BKG-00886,CUST-071,2025-12-26,School Contract,Palmerston North,1096.87,Accepted,2025-12-07
+BKG-00887,CUST-063,2025-05-23,Intercity,Palmerston North,840.83,Accepted,2025-05-17
+BKG-00888,CUST-051,2025-02-09,Corporate Transfer,Palmerston North,1278.24,Accepted,2025-01-12
+BKG-00889,CUST-022,2025-04-18,Urban Service,Hastings,1354.0,Accepted,2025-03-16
+BKG-00890,CUST-084,2025-10-12,School Contract,Hastings,1108.45,Pending,2025-09-12
+BKG-00891,CUST-045,2025-03-10,Corporate Transfer,Palmerston North,432.95,Declined,2025-02-13
+BKG-00892,CUST-052,2025-04-15,School Contract,Palmerston North,1599.8,Declined,2025-03-17
+BKG-00893,CUST-023,2025-12-30,Charter,Palmerston North,1095.64,Accepted,2025-11-28
+BKG-00894,CUST-081,2025-05-07,School Contract,Napier,2468.74,Accepted,2025-04-27
+BKG-00895,CUST-023,2025-06-02,Intercity,Wellington,2900.6,Declined,2025-05-08
+BKG-00896,CUST-028,2025-07-19,Intercity,Wellington,1357.43,Accepted,2025-07-14
+BKG-00897,CUST-044,2025-10-10,School Contract,Palmerston North,252.56,Accepted,2025-09-25
+BKG-00898,CUST-002,2025-04-30,Corporate Transfer,Palmerston North,689.94,Accepted,2025-04-11
+BKG-00899,CUST-061,2025-06-18,School Contract,Palmerston North,1060.87,Accepted,2025-05-18
+BKG-00900,CUST-062,2025-01-24,Urban Service,Hastings,2033.76,Pending,2025-01-03
+BKG-00901,CUST-082,2025-01-24,Corporate Transfer,Hastings,2846.63,Pending,2025-01-03
+BKG-00902,CUST-079,2025-06-10,School Contract,Wellington,832.09,Pending,2025-05-11
+BKG-00903,CUST-029,2025-06-04,Charter,Wellington,878.13,Accepted,2025-05-12
+BKG-00904,CUST-079,2025-06-30,Corporate Transfer,Hastings,358.35,Declined,2025-06-05
+BKG-00905,CUST-008,2025-05-06,Charter,Hastings,1471.74,Accepted,2025-04-23
+BKG-00906,CUST-009,2025-06-30,Charter,Wellington,1631.25,Accepted,2025-05-27
+BKG-00907,CUST-079,2025-06-12,Intercity,Hastings,1503.03,Accepted,2025-06-06
+BKG-00908,CUST-067,2025-02-15,Urban Service,Wellington,1671.1,Accepted,2025-01-27
+BKG-00909,CUST-005,2025-09-18,Corporate Transfer,Napier,1758.25,Pending,2025-08-15
+BKG-00910,CUST-063,2025-12-25,Corporate Transfer,Palmerston North,1665.29,Accepted,2025-12-20
+BKG-00911,CUST-050,2025-01-20,Intercity,Napier,2536.91,Accepted,2025-01-04
+BKG-00912,CUST-016,2025-07-21,Corporate Transfer,Hastings,476.24,Declined,2025-06-27
+BKG-00913,CUST-010,2025-11-15,Urban Service,Hastings,1412.48,Accepted,2025-10-19
+BKG-00914,CUST-005,2025-09-15,Urban Service,Wellington,2466.49,Accepted,2025-09-13
+BKG-00915,CUST-034,2025-05-18,Charter,Wellington,1114.6,Accepted,2025-04-15
+BKG-00916,CUST-077,2025-01-03,Corporate Transfer,Napier,1504.73,Accepted,2024-12-26
+BKG-00917,CUST-073,2025-06-06,Charter,Napier,2035.57,Accepted,2025-05-20
+BKG-00918,CUST-007,2025-10-09,Intercity,Napier,2036.64,Accepted,2025-09-26
+BKG-00919,CUST-004,2025-12-26,School Contract,Hastings,526.17,Declined,2025-12-22
+BKG-00920,CUST-014,2025-01-22,Corporate Transfer,Napier,260.94,Accepted,2025-01-08
+BKG-00921,CUST-056,2025-06-04,School Contract,Wellington,2618.7,Accepted,2025-05-21
+BKG-00922,CUST-020,2025-04-28,Charter,Palmerston North,1379.24,Accepted,2025-04-19
+BKG-00923,CUST-012,2025-08-01,Charter,Napier,1054.5,Accepted,2025-07-25
+BKG-00924,CUST-087,2025-10-06,Urban Service,Napier,383.47,Accepted,2025-09-06
+BKG-00925,CUST-076,2025-06-19,Intercity,Hastings,364.16,Declined,2025-06-15
+BKG-00926,CUST-084,2025-09-07,Urban Service,Wellington,1312.37,Accepted,2025-08-23
+BKG-00927,CUST-066,2025-11-10,Charter,Napier,2535.61,Accepted,2025-10-31
+BKG-00928,CUST-067,2025-07-06,Intercity,Hastings,1966.74,Accepted,2025-06-08
+BKG-00929,CUST-079,2025-04-11,Charter,Napier,704.33,Pending,2025-03-14
+BKG-00930,CUST-051,2025-11-16,Intercity,Hastings,1812.09,Accepted,2025-11-03
+BKG-00931,CUST-063,2025-05-31,Corporate Transfer,Wellington,590.1,Accepted,2025-05-25
+BKG-00932,CUST-056,2025-01-14,School Contract,Wellington,1468.73,Accepted,2024-12-18
+BKG-00933,CUST-078,2025-08-09,Intercity,Wellington,833.16,Accepted,2025-08-05
+BKG-00934,CUST-022,2025-11-22,Charter,Wellington,1229.07,Accepted,2025-10-27
+BKG-00935,CUST-031,2025-02-27,Charter,Palmerston North,474.98,Accepted,2025-02-06
+BKG-00936,CUST-051,2025-04-15,Urban Service,Napier,1131.42,Accepted,2025-04-03
+BKG-00937,CUST-066,2025-11-09,Charter,Hastings,1919.11,Accepted,2025-10-09
+BKG-00938,CUST-069,2025-02-09,Charter,Napier,849.72,Accepted,2025-01-07
+BKG-00939,CUST-050,2025-10-18,Intercity,Hastings,3030.18,Accepted,2025-09-24
+BKG-00940,CUST-065,2025-11-28,Intercity,Palmerston North,1566.39,Declined,2025-11-16
+BKG-00941,CUST-036,2025-04-03,Charter,Napier,1371.89,Accepted,2025-03-07
+BKG-00942,CUST-033,2025-04-12,Charter,Wellington,337.92,Accepted,2025-03-11
+BKG-00943,CUST-018,2025-04-09,Intercity,Napier,595.97,Accepted,2025-03-17
+BKG-00944,CUST-033,2025-12-04,Corporate Transfer,Palmerston North,2365.42,Accepted,2025-11-21
+BKG-00945,CUST-064,2025-08-10,School Contract,Palmerston North,815.96,Pending,2025-07-28
+BKG-00946,CUST-086,2025-05-29,Corporate Transfer,Wellington,1437.48,Accepted,2025-04-25
+BKG-00947,CUST-087,2025-08-30,Charter,Hastings,1912.9,Accepted,2025-07-29
+BKG-00948,CUST-077,2025-10-07,Charter,Hastings,553.98,Accepted,2025-09-26
+BKG-00949,CUST-040,2025-01-03,Charter,Wellington,2187.79,Accepted,2024-12-04
+BKG-00950,CUST-052,2025-11-08,Corporate Transfer,Palmerston North,1718.51,Accepted,2025-10-11
+BKG-00951,CUST-033,2025-03-18,Corporate Transfer,Wellington,730.95,Accepted,2025-03-06
+BKG-00952,CUST-008,2025-07-26,Corporate Transfer,Palmerston North,460.34,Pending,2025-07-20
+BKG-00953,CUST-082,2025-11-13,Intercity,Wellington,1560.93,Accepted,2025-10-23
+BKG-00954,CUST-080,2025-02-15,Intercity,Hastings,1675.14,Accepted,2025-01-20
+BKG-00955,CUST-048,2025-06-09,Urban Service,Wellington,1635.37,Accepted,2025-06-04
+BKG-00956,CUST-001,2025-04-17,Urban Service,Napier,1591.08,Accepted,2025-03-24
+BKG-00957,CUST-031,2025-03-21,Corporate Transfer,Napier,811.75,Pending,2025-02-19
+BKG-00958,CUST-041,2025-01-05,Intercity,Napier,2107.67,Accepted,2024-12-30
+BKG-00959,CUST-007,2025-10-11,Corporate Transfer,Palmerston North,1562.42,Declined,2025-09-23
+BKG-00960,CUST-001,2025-11-09,Charter,Hastings,1008.05,Accepted,2025-10-31
+BKG-00961,CUST-079,2025-07-08,Corporate Transfer,Wellington,1549.57,Accepted,2025-06-16
+BKG-00962,CUST-040,2025-06-10,Urban Service,Wellington,714.39,Accepted,2025-05-12
+BKG-00963,CUST-022,2025-02-08,Intercity,Wellington,1238.68,Accepted,2025-01-05
+BKG-00964,CUST-031,2025-04-05,Intercity,Hastings,1939.47,Accepted,2025-03-16
+BKG-00965,CUST-021,2025-11-17,Charter,Wellington,1635.5,Declined,2025-10-27
+BKG-00966,CUST-061,2025-08-23,Urban Service,Palmerston North,1647.37,Accepted,2025-07-25
+BKG-00967,CUST-082,2025-03-23,Corporate Transfer,Hastings,2128.39,Accepted,2025-03-17
+BKG-00968,CUST-066,2025-06-26,Charter,Napier,1068.27,Declined,2025-05-28
+BKG-00969,CUST-033,2025-02-27,Charter,Hastings,2031.76,Pending,2025-02-22
+BKG-00970,CUST-022,2025-08-21,Corporate Transfer,Wellington,1719.62,Pending,2025-08-19
+BKG-00971,CUST-051,2025-07-25,School Contract,Napier,2290.34,Accepted,2025-07-10
+BKG-00972,CUST-021,2025-09-30,Urban Service,Napier,1104.32,Accepted,2025-09-27
+BKG-00973,CUST-084,2025-05-21,Charter,Wellington,849.85,Accepted,2025-05-06
+BKG-00974,CUST-025,2025-06-22,School Contract,Hastings,739.19,Accepted,2025-05-24
+BKG-00975,CUST-033,2025-07-15,Urban Service,Napier,2333.62,Accepted,2025-06-12
+BKG-00976,CUST-009,2025-04-24,School Contract,Napier,676.01,Accepted,2025-04-22
+BKG-00977,CUST-053,2025-01-15,Charter,Hastings,507.97,Accepted,2025-01-04
+BKG-00978,CUST-007,2025-01-09,Urban Service,Palmerston North,1563.25,Pending,2024-12-31
+BKG-00979,CUST-048,2025-10-11,School Contract,Hastings,1347.04,Accepted,2025-09-24
+BKG-00980,CUST-070,2025-03-07,School Contract,Wellington,1446.39,Accepted,2025-02-20
+BKG-00981,CUST-039,2025-12-31,Charter,Palmerston North,985.01,Accepted,2025-12-20
+BKG-00982,CUST-088,2025-05-06,Urban Service,Napier,506.58,Declined,2025-04-17
+BKG-00983,CUST-073,2025-04-23,Urban Service,Wellington,1333.37,Accepted,2025-04-14
+BKG-00984,CUST-013,2025-09-23,Intercity,Wellington,838.52,Accepted,2025-09-13
+BKG-00985,CUST-018,2025-04-27,Urban Service,Hastings,796.57,Accepted,2025-04-01
+BKG-00986,CUST-065,2025-04-24,Charter,Hastings,961.27,Declined,2025-04-17
+BKG-00987,CUST-058,2025-04-29,School Contract,Napier,2450.1,Accepted,2025-04-09
+BKG-00988,CUST-001,2025-01-08,Charter,Wellington,1193.42,Accepted,2024-12-06
+BKG-00989,CUST-080,2025-11-10,School Contract,Napier,822.31,Accepted,2025-10-27
+BKG-00990,CUST-064,2025-05-05,Corporate Transfer,Hastings,2629.61,Accepted,2025-04-08
+BKG-00991,CUST-020,2025-12-28,Corporate Transfer,Hastings,732.76,Accepted,2025-12-24
+BKG-00992,CUST-070,2025-10-26,Urban Service,Palmerston North,1045.84,Pending,2025-09-27
+BKG-00993,CUST-035,2025-08-27,Urban Service,Palmerston North,1603.36,Accepted,2025-08-16
+BKG-00994,CUST-039,2025-04-28,Corporate Transfer,Napier,403.07,Accepted,2025-04-07
+BKG-00995,CUST-025,2025-11-22,Corporate Transfer,Napier,774.94,Accepted,2025-11-18
+BKG-00996,CUST-074,2025-02-24,Intercity,Palmerston North,1489.25,Accepted,2025-02-10
+BKG-00997,CUST-084,2025-02-17,Charter,Napier,2031.59,Accepted,2025-02-05
+BKG-00998,CUST-042,2025-07-06,Urban Service,Palmerston North,1972.57,Accepted,2025-06-08
+BKG-00999,CUST-078,2025-12-01,School Contract,Hastings,757.07,Accepted,2025-11-29
+BKG-01000,CUST-088,2025-11-10,School Contract,Napier,532.63,Accepted,2025-10-13
+BKG-01001,CUST-064,2025-07-24,Charter,Hastings,1241.74,Accepted,2025-06-23
+BKG-01002,CUST-069,2025-10-04,School Contract,Hastings,734.96,Accepted,2025-09-16
+BKG-01003,CUST-090,2025-06-07,School Contract,Palmerston North,644.96,Accepted,2025-05-24
+BKG-01004,CUST-029,2025-07-19,Intercity,Napier,807.56,Accepted,2025-07-10
+BKG-01005,CUST-001,2025-02-07,School Contract,Wellington,1346.57,Declined,2025-01-13
+BKG-01006,CUST-073,2025-01-21,Urban Service,Wellington,2097.89,Declined,2024-12-30
+BKG-01007,CUST-042,2025-10-07,Corporate Transfer,Napier,2018.84,Accepted,2025-09-19
+BKG-01008,CUST-020,2025-07-02,Corporate Transfer,Hastings,446.15,Accepted,2025-06-10
+BKG-01009,CUST-041,2025-06-17,School Contract,Hastings,467.85,Accepted,2025-06-10
+BKG-01010,CUST-075,2025-01-13,Urban Service,Hastings,1760.08,Accepted,2024-12-27
+BKG-01011,CUST-056,2025-09-06,Charter,Napier,968.1,Accepted,2025-08-21
+BKG-01012,CUST-053,2025-07-02,Urban Service,Palmerston North,369.56,Pending,2025-06-01
+BKG-01013,CUST-020,2025-01-28,Urban Service,Napier,1055.68,Accepted,2025-01-04
+BKG-01014,CUST-049,2025-11-05,Intercity,Palmerston North,518.62,Pending,2025-10-29
+BKG-01015,CUST-018,2025-07-26,Corporate Transfer,Wellington,1316.31,Accepted,2025-06-30
+BKG-01016,CUST-003,2025-02-09,Intercity,Wellington,262.65,Accepted,2025-01-28
+BKG-01017,CUST-030,2025-06-13,Charter,Wellington,1512.87,Accepted,2025-05-23
+BKG-01018,CUST-084,2025-06-15,Charter,Napier,1458.12,Accepted,2025-05-28
+BKG-01019,CUST-012,2025-04-18,Urban Service,Palmerston North,1361.52,Accepted,2025-03-27
+BKG-01020,CUST-027,2025-11-03,Charter,Hastings,397.76,Accepted,2025-10-25
+BKG-01021,CUST-016,2025-06-14,Intercity,Palmerston North,1564.93,Accepted,2025-06-09
+BKG-01022,CUST-085,2025-09-05,Corporate Transfer,Napier,1813.42,Accepted,2025-08-12
+BKG-01023,CUST-049,2025-08-23,Intercity,Wellington,456.32,Declined,2025-08-01
+BKG-01024,CUST-014,2025-06-16,School Contract,Palmerston North,486.0,Declined,2025-06-06
+BKG-01025,CUST-076,2025-01-11,Charter,Wellington,1781.8,Accepted,2025-01-06
+BKG-01026,CUST-041,2025-11-17,Urban Service,Palmerston North,2052.52,Accepted,2025-11-13
+BKG-01027,CUST-014,2025-01-04,Urban Service,Napier,1256.45,Pending,2024-12-29
+BKG-01028,CUST-048,2025-12-23,Charter,Hastings,1875.33,Accepted,2025-11-22
+BKG-01029,CUST-053,2025-07-15,Charter,Palmerston North,1382.88,Accepted,2025-07-02
+BKG-01030,CUST-041,2025-04-05,Intercity,Hastings,794.29,Accepted,2025-03-20
+BKG-01031,CUST-056,2025-08-21,Corporate Transfer,Palmerston North,282.68,Declined,2025-08-13
+BKG-01032,CUST-012,2025-08-16,Intercity,Palmerston North,2927.3,Accepted,2025-07-19
+BKG-01033,CUST-051,2025-05-07,Urban Service,Palmerston North,2295.59,Accepted,2025-04-12
+BKG-01034,CUST-047,2025-03-07,Corporate Transfer,Hastings,1419.74,Accepted,2025-02-01
+BKG-01035,CUST-070,2025-12-06,School Contract,Napier,627.81,Declined,2025-11-10
+BKG-01036,CUST-025,2025-06-04,Corporate Transfer,Wellington,1000.32,Declined,2025-06-01
+BKG-01037,CUST-036,2025-07-18,Intercity,Palmerston North,1591.7,Accepted,2025-06-18
+BKG-01038,CUST-018,2025-10-05,Charter,Palmerston North,389.52,Declined,2025-09-23
+BKG-01039,CUST-022,2025-06-27,Urban Service,Palmerston North,658.76,Accepted,2025-06-08
+BKG-01040,CUST-034,2025-09-25,Intercity,Napier,2434.93,Declined,2025-09-06
+BKG-01041,CUST-074,2025-06-22,School Contract,Palmerston North,2345.54,Accepted,2025-06-19
+BKG-01042,CUST-025,2025-12-08,Urban Service,Palmerston North,571.39,Accepted,2025-11-19
+BKG-01043,CUST-023,2025-08-07,Urban Service,Napier,1917.32,Accepted,2025-08-04
+BKG-01044,CUST-037,2025-10-02,Corporate Transfer,Palmerston North,279.59,Accepted,2025-09-22
+BKG-01045,CUST-020,2025-11-22,Corporate Transfer,Wellington,617.3,Accepted,2025-11-14
+BKG-01046,CUST-090,2025-02-07,Urban Service,Hastings,559.76,Accepted,2025-01-09
+BKG-01047,CUST-083,2025-06-19,Intercity,Palmerston North,1820.25,Accepted,2025-06-02
+BKG-01048,CUST-073,2025-10-24,School Contract,Napier,1773.63,Accepted,2025-10-20
+BKG-01049,CUST-054,2025-11-24,School Contract,Napier,1028.52,Pending,2025-11-03
+BKG-01050,CUST-030,2025-02-13,Intercity,Palmerston North,801.29,Pending,2025-02-08
+BKG-01051,CUST-032,2025-05-26,School Contract,Hastings,473.39,Accepted,2025-05-15
+BKG-01052,CUST-058,2025-09-13,Urban Service,Napier,1743.63,Declined,2025-08-16
+BKG-01053,CUST-034,2025-10-12,School Contract,Hastings,1397.72,Accepted,2025-10-10
+BKG-01054,CUST-035,2025-12-20,Urban Service,Wellington,1846.89,Accepted,2025-11-25
+BKG-01055,CUST-047,2025-10-09,Urban Service,Napier,1558.63,Accepted,2025-09-21
+BKG-01056,CUST-018,2025-07-21,Charter,Hastings,1557.71,Accepted,2025-06-25
+BKG-01057,CUST-071,2025-08-16,Corporate Transfer,Napier,1754.7,Accepted,2025-07-18
+BKG-01058,CUST-041,2025-01-29,Urban Service,Palmerston North,1318.8,Accepted,2025-01-24
+BKG-01059,CUST-081,2025-07-12,School Contract,Napier,1323.83,Declined,2025-06-10
+BKG-01060,CUST-089,2025-04-11,Charter,Napier,1998.23,Declined,2025-03-15
+BKG-01061,CUST-032,2025-04-09,Corporate Transfer,Napier,342.69,Accepted,2025-03-26
+BKG-01062,CUST-082,2025-04-12,School Contract,Palmerston North,511.82,Accepted,2025-03-16
+BKG-01063,CUST-027,2025-11-18,School Contract,Hastings,2472.66,Accepted,2025-10-24
+BKG-01064,CUST-007,2025-10-30,School Contract,Napier,1192.93,Accepted,2025-10-11
+BKG-01065,CUST-010,2025-06-10,School Contract,Napier,1239.55,Declined,2025-06-03
+BKG-01066,CUST-037,2025-11-24,Corporate Transfer,Palmerston North,816.75,Pending,2025-11-08
+BKG-01067,CUST-013,2025-02-20,Intercity,Wellington,844.27,Accepted,2025-02-17
+BKG-01068,CUST-043,2025-05-15,Corporate Transfer,Hastings,499.19,Accepted,2025-04-25
+BKG-01069,CUST-018,2025-01-16,School Contract,Napier,592.67,Accepted,2024-12-29
+BKG-01070,CUST-047,2025-11-22,Intercity,Napier,906.98,Accepted,2025-11-07
+BKG-01071,CUST-059,2025-02-22,Corporate Transfer,Palmerston North,2285.36,Declined,2025-01-22
+BKG-01072,CUST-008,2025-05-21,Urban Service,Wellington,1494.47,Accepted,2025-05-11
+BKG-01073,CUST-036,2025-09-19,Intercity,Palmerston North,407.29,Accepted,2025-08-23
+BKG-01074,CUST-086,2025-10-02,Intercity,Napier,1657.67,Accepted,2025-09-30
+BKG-01075,CUST-063,2025-03-19,Intercity,Palmerston North,2070.74,Declined,2025-02-22
+BKG-01076,CUST-083,2025-01-15,Corporate Transfer,Hastings,719.02,Accepted,2024-12-20
+BKG-01077,CUST-053,2025-02-22,Intercity,Wellington,301.68,Accepted,2025-02-08
+BKG-01078,CUST-015,2025-02-20,School Contract,Wellington,816.9,Accepted,2025-02-18
+BKG-01079,CUST-008,2025-02-19,Urban Service,Wellington,690.22,Accepted,2025-01-20
+BKG-01080,CUST-022,2025-12-12,Urban Service,Hastings,2146.69,Accepted,2025-11-17
+BKG-01081,CUST-003,2025-02-05,Urban Service,Wellington,629.33,Accepted,2025-01-22
+BKG-01082,CUST-003,2025-09-28,Intercity,Hastings,837.87,Accepted,2025-09-23
+BKG-01083,CUST-004,2025-01-01,School Contract,Hastings,846.66,Pending,2024-12-26
+BKG-01084,CUST-021,2025-06-03,Intercity,Wellington,930.42,Accepted,2025-05-14
+BKG-01085,CUST-076,2025-05-10,Charter,Napier,2573.58,Accepted,2025-05-06
+BKG-01086,CUST-030,2025-05-30,Urban Service,Wellington,2035.27,Accepted,2025-05-03
+BKG-01087,CUST-069,2025-08-01,Corporate Transfer,Palmerston North,1286.39,Accepted,2025-07-18
+BKG-01088,CUST-035,2025-04-27,Charter,Napier,2171.12,Accepted,2025-03-28
+BKG-01089,CUST-012,2025-04-26,Intercity,Hastings,939.36,Accepted,2025-04-04
+BKG-01090,CUST-089,2025-04-30,Charter,Wellington,1705.32,Accepted,2025-04-24
+BKG-01091,CUST-090,2025-04-22,Urban Service,Hastings,1004.27,Pending,2025-03-23
+BKG-01092,CUST-069,2025-11-09,Urban Service,Hastings,2501.01,Accepted,2025-11-07
+BKG-01093,CUST-006,2025-11-10,Urban Service,Napier,1310.51,Accepted,2025-10-07
+BKG-01094,CUST-083,2025-06-01,Charter,Wellington,1093.0,Declined,2025-05-29
+BKG-01095,CUST-054,2025-03-16,Intercity,Napier,1886.13,Accepted,2025-03-04
+BKG-01096,CUST-051,2025-03-30,Intercity,Napier,1707.55,Accepted,2025-03-23
+BKG-01097,CUST-014,2025-02-21,Corporate Transfer,Napier,2403.85,Accepted,2025-02-14
+BKG-01098,CUST-077,2025-05-12,Charter,Napier,1937.82,Accepted,2025-05-10
+BKG-01099,CUST-052,2025-03-25,Charter,Hastings,1596.27,Declined,2025-02-23
+BKG-01100,CUST-018,2025-10-01,School Contract,Napier,1802.32,Accepted,2025-09-11
+BKG-01101,CUST-088,2025-12-19,Corporate Transfer,Palmerston North,795.86,Accepted,2025-12-12
+BKG-01102,CUST-016,2025-04-18,Intercity,Hastings,977.53,Declined,2025-03-17
+BKG-01103,CUST-007,2025-12-25,School Contract,Wellington,2337.4,Accepted,2025-11-25
+BKG-01104,CUST-039,2025-07-02,Intercity,Hastings,997.51,Accepted,2025-06-10
+BKG-01105,CUST-024,2025-04-27,School Contract,Palmerston North,1770.45,Accepted,2025-04-22
+BKG-01106,CUST-079,2025-09-22,Intercity,Napier,1335.35,Pending,2025-08-19
+BKG-01107,CUST-074,2025-01-11,Urban Service,Napier,973.34,Accepted,2024-12-19
+BKG-01108,CUST-020,2025-10-20,Corporate Transfer,Palmerston North,1276.48,Declined,2025-09-22
+BKG-01109,CUST-077,2025-01-16,Charter,Palmerston North,1732.34,Pending,2025-01-08
+BKG-01110,CUST-063,2025-03-14,Charter,Palmerston North,270.35,Accepted,2025-02-26
+BKG-01111,CUST-044,2025-11-20,Corporate Transfer,Napier,1149.68,Accepted,2025-10-23
+BKG-01112,CUST-030,2025-04-26,School Contract,Hastings,534.06,Declined,2025-04-24
+BKG-01113,CUST-045,2025-05-18,Intercity,Wellington,855.69,Accepted,2025-05-07
+BKG-01114,CUST-062,2025-03-08,Corporate Transfer,Napier,764.6,Declined,2025-02-15
+BKG-01115,CUST-001,2025-11-06,Corporate Transfer,Napier,2584.85,Declined,2025-10-25
+BKG-01116,CUST-002,2025-07-27,School Contract,Hastings,1171.74,Accepted,2025-07-13
+BKG-01117,CUST-081,2025-10-01,Intercity,Hastings,2534.34,Accepted,2025-08-29
+BKG-01118,CUST-036,2025-01-08,School Contract,Palmerston North,994.5,Declined,2024-12-07
+BKG-01119,CUST-001,2025-01-07,Corporate Transfer,Palmerston North,1710.57,Accepted,2024-12-27
+BKG-01120,CUST-059,2025-04-28,Intercity,Hastings,717.39,Accepted,2025-04-26
+BKG-01121,CUST-052,2025-08-09,Charter,Wellington,2316.43,Declined,2025-07-21
+BKG-01122,CUST-039,2025-04-25,Intercity,Hastings,1041.84,Accepted,2025-03-27
+BKG-01123,CUST-046,2025-11-19,Intercity,Hastings,943.79,Accepted,2025-10-25
+BKG-01124,CUST-046,2025-01-17,Intercity,Napier,976.76,Accepted,2025-01-03
+BKG-01125,CUST-032,2025-06-17,Corporate Transfer,Napier,1120.56,Accepted,2025-06-04
+BKG-01126,CUST-077,2025-09-13,Intercity,Wellington,1392.82,Accepted,2025-09-02
+BKG-01127,CUST-075,2025-03-17,Corporate Transfer,Hastings,639.88,Accepted,2025-02-20
+BKG-01128,CUST-070,2025-11-02,Intercity,Hastings,1613.65,Accepted,2025-10-29
+BKG-01129,CUST-045,2025-02-24,Charter,Palmerston North,2774.94,Accepted,2025-02-03
+BKG-01130,CUST-074,2025-06-29,School Contract,Palmerston North,481.08,Accepted,2025-06-16
+BKG-01131,CUST-086,2025-02-02,School Contract,Hastings,294.91,Accepted,2025-01-06
+BKG-01132,CUST-024,2025-02-02,Charter,Palmerston North,1675.51,Accepted,2025-01-25
+BKG-01133,CUST-036,2025-11-24,Intercity,Wellington,653.61,Accepted,2025-10-24
+BKG-01134,CUST-019,2025-06-06,School Contract,Hastings,1749.47,Accepted,2025-05-05
+BKG-01135,CUST-062,2025-04-12,School Contract,Hastings,1884.17,Accepted,2025-03-26
+BKG-01136,CUST-038,2025-09-24,School Contract,Napier,397.46,Accepted,2025-08-21
+BKG-01137,CUST-060,2025-07-06,Urban Service,Hastings,1940.67,Declined,2025-06-23
+BKG-01138,CUST-029,2025-01-02,Charter,Hastings,1561.27,Declined,2024-12-20
+BKG-01139,CUST-082,2025-03-16,Charter,Palmerston North,1621.27,Declined,2025-03-02
+BKG-01140,CUST-014,2025-01-06,Urban Service,Wellington,1275.67,Declined,2024-12-14
+BKG-01141,CUST-090,2025-11-28,School Contract,Palmerston North,2272.8,Accepted,2025-10-28
+BKG-01142,CUST-047,2025-04-19,School Contract,Hastings,2261.39,Accepted,2025-04-11
+BKG-01143,CUST-090,2025-10-16,Corporate Transfer,Napier,877.73,Accepted,2025-09-18
+BKG-01144,CUST-066,2025-02-15,School Contract,Hastings,1699.34,Accepted,2025-02-03
+BKG-01145,CUST-056,2025-10-14,Charter,Palmerston North,1155.53,Accepted,2025-09-16
+BKG-01146,CUST-022,2025-06-17,Corporate Transfer,Napier,1170.09,Declined,2025-05-22
+BKG-01147,CUST-030,2025-05-19,School Contract,Napier,524.07,Accepted,2025-05-15
+BKG-01148,CUST-032,2025-11-13,Intercity,Palmerston North,900.04,Pending,2025-10-10
+BKG-01149,CUST-047,2025-02-09,Corporate Transfer,Palmerston North,1934.73,Accepted,2025-02-01
+BKG-01150,CUST-015,2025-03-09,Charter,Wellington,459.01,Accepted,2025-02-13
+BKG-01151,CUST-030,2025-11-10,Intercity,Napier,589.76,Accepted,2025-10-21
+BKG-01152,CUST-014,2025-12-22,Corporate Transfer,Palmerston North,2132.3,Accepted,2025-12-18
+BKG-01153,CUST-073,2025-10-28,School Contract,Napier,1606.5,Pending,2025-10-17
+BKG-01154,CUST-009,2025-04-18,School Contract,Napier,275.85,Accepted,2025-04-07
+BKG-01155,CUST-053,2025-11-20,School Contract,Napier,1357.05,Accepted,2025-10-31
+BKG-01156,CUST-019,2025-01-08,Intercity,Wellington,937.07,Accepted,2024-12-25
+BKG-01157,CUST-086,2025-03-06,Charter,Napier,476.05,Declined,2025-02-11
+BKG-01158,CUST-075,2025-06-13,Charter,Palmerston North,1604.64,Accepted,2025-05-22
+BKG-01159,CUST-023,2025-06-25,Corporate Transfer,Wellington,2663.48,Declined,2025-05-29
+BKG-01160,CUST-087,2025-02-03,Corporate Transfer,Napier,1046.78,Accepted,2025-01-31
+BKG-01161,CUST-045,2025-12-26,Charter,Palmerston North,1552.08,Accepted,2025-12-04
+BKG-01162,CUST-027,2025-01-22,Urban Service,Palmerston North,1497.26,Declined,2025-01-06
+BKG-01163,CUST-022,2025-10-19,Charter,Hastings,1549.15,Accepted,2025-10-04
+BKG-01164,CUST-073,2025-07-03,Intercity,Palmerston North,2929.12,Accepted,2025-06-23
+BKG-01165,CUST-074,2025-01-09,Intercity,Napier,1708.8,Pending,2024-12-07
+BKG-01166,CUST-032,2025-11-25,School Contract,Palmerston North,1472.86,Accepted,2025-11-20
+BKG-01167,CUST-008,2025-05-21,Corporate Transfer,Hastings,425.39,Declined,2025-05-17
+BKG-01168,CUST-063,2025-06-02,Intercity,Napier,2952.82,Accepted,2025-05-09
+BKG-01169,CUST-036,2025-01-23,School Contract,Hastings,461.74,Accepted,2024-12-29
+BKG-01170,CUST-061,2025-04-20,Charter,Napier,1576.65,Declined,2025-04-09
+BKG-01171,CUST-054,2025-07-24,Urban Service,Wellington,1894.34,Pending,2025-06-29
+BKG-01172,CUST-009,2025-03-22,Charter,Hastings,762.44,Declined,2025-03-04
+BKG-01173,CUST-033,2025-12-07,School Contract,Palmerston North,751.15,Accepted,2025-11-26
+BKG-01174,CUST-038,2025-11-12,Urban Service,Palmerston North,2257.47,Accepted,2025-11-08
+BKG-01175,CUST-064,2025-06-16,Corporate Transfer,Wellington,1379.76,Accepted,2025-06-03
+BKG-01176,CUST-008,2025-10-19,Urban Service,Napier,1589.14,Accepted,2025-09-29
+BKG-01177,CUST-074,2025-09-30,Charter,Hastings,899.62,Accepted,2025-09-27
+BKG-01178,CUST-007,2025-01-23,Intercity,Napier,2245.57,Declined,2025-01-16
+BKG-01179,CUST-048,2025-12-05,Intercity,Hastings,720.48,Declined,2025-12-01
+BKG-01180,CUST-033,2025-04-14,Corporate Transfer,Hastings,1634.11,Declined,2025-03-15
+BKG-01181,CUST-041,2025-09-03,School Contract,Palmerston North,1015.8,Accepted,2025-08-02
+BKG-01182,CUST-071,2025-10-13,School Contract,Wellington,953.47,Declined,2025-10-09
+BKG-01183,CUST-087,2025-04-02,Charter,Palmerston North,2387.25,Accepted,2025-03-31
+BKG-01184,CUST-066,2025-08-10,Charter,Hastings,934.41,Pending,2025-07-20
+BKG-01185,CUST-086,2025-07-09,Intercity,Napier,535.89,Accepted,2025-07-05
+BKG-01186,CUST-068,2025-12-06,Intercity,Wellington,804.42,Declined,2025-11-21
+BKG-01187,CUST-078,2025-06-08,Corporate Transfer,Hastings,787.82,Declined,2025-06-02
+BKG-01188,CUST-070,2025-01-11,Intercity,Palmerston North,1329.33,Pending,2024-12-14
+BKG-01189,CUST-018,2025-08-20,Urban Service,Wellington,1330.29,Declined,2025-07-19
+BKG-01190,CUST-052,2025-06-26,Corporate Transfer,Wellington,614.34,Accepted,2025-06-17
+BKG-01191,CUST-012,2025-05-14,Charter,Hastings,1223.64,Accepted,2025-05-05
+BKG-01192,CUST-075,2025-09-18,School Contract,Hastings,535.33,Accepted,2025-09-09
+BKG-01193,CUST-090,2025-04-06,Intercity,Wellington,1395.4,Accepted,2025-04-01
+BKG-01194,CUST-084,2025-08-24,Charter,Napier,1423.71,Accepted,2025-08-15
+BKG-01195,CUST-059,2025-05-27,Urban Service,Wellington,1609.77,Accepted,2025-04-25
+BKG-01196,CUST-025,2025-11-11,Charter,Palmerston North,2256.66,Accepted,2025-11-04
+BKG-01197,CUST-021,2025-05-22,School Contract,Hastings,2538.37,Declined,2025-04-23
+BKG-01198,CUST-042,2025-05-08,Intercity,Napier,638.05,Accepted,2025-04-07
+BKG-01199,CUST-028,2025-03-08,Intercity,Napier,1921.44,Accepted,2025-02-24
+BKG-01200,CUST-027,2025-08-21,Corporate Transfer,Napier,1810.18,Accepted,2025-08-13
+BKG-01201,CUST-083,2025-03-18,School Contract,Palmerston North,577.49,Accepted,2025-03-02
+BKG-01202,CUST-046,2025-03-29,Intercity,Napier,529.18,Accepted,2025-03-09
+BKG-01203,CUST-023,2025-10-26,Charter,Napier,593.83,Declined,2025-10-14
+BKG-01204,CUST-065,2025-11-20,School Contract,Wellington,390.65,Accepted,2025-11-02
+BKG-01205,CUST-086,2025-09-27,Corporate Transfer,Palmerston North,1318.5,Declined,2025-09-08
+BKG-01206,CUST-084,2025-04-09,Urban Service,Wellington,406.13,Accepted,2025-04-01
+BKG-01207,CUST-042,2025-08-15,Urban Service,Hastings,1048.61,Accepted,2025-07-29
+BKG-01208,CUST-049,2025-09-24,School Contract,Palmerston North,2930.75,Accepted,2025-08-28
+BKG-01209,CUST-071,2025-10-27,School Contract,Wellington,488.67,Accepted,2025-10-15
+BKG-01210,CUST-089,2025-09-24,School Contract,Hastings,2738.65,Accepted,2025-09-08
+BKG-01211,CUST-078,2025-06-16,Corporate Transfer,Hastings,1947.08,Accepted,2025-05-18
+BKG-01212,CUST-043,2025-03-03,Charter,Palmerston North,381.36,Accepted,2025-02-05
+BKG-01213,CUST-066,2025-02-16,Intercity,Hastings,2959.71,Accepted,2025-01-23
+BKG-01214,CUST-083,2025-08-19,Charter,Napier,1867.81,Declined,2025-08-08
+BKG-01215,CUST-032,2025-10-23,Charter,Hastings,514.82,Accepted,2025-09-23
+BKG-01216,CUST-087,2025-08-05,Intercity,Wellington,1015.74,Accepted,2025-07-26
+BKG-01217,CUST-006,2025-09-25,Charter,Palmerston North,1269.96,Declined,2025-08-25
+BKG-01218,CUST-018,2025-03-02,Urban Service,Napier,2062.27,Accepted,2025-02-23
+BKG-01219,CUST-089,2025-09-06,Urban Service,Wellington,1407.51,Accepted,2025-08-13
+BKG-01220,CUST-018,2025-08-07,Intercity,Wellington,1408.02,Accepted,2025-07-10
+BKG-01221,CUST-062,2025-03-19,School Contract,Wellington,1251.51,Accepted,2025-02-22
+BKG-01222,CUST-045,2025-09-14,Intercity,Hastings,1027.44,Declined,2025-08-14
+BKG-01223,CUST-033,2025-08-21,Charter,Napier,505.99,Accepted,2025-07-26
+BKG-01224,CUST-052,2025-11-02,Intercity,Hastings,2136.65,Accepted,2025-10-30
+BKG-01225,CUST-025,2025-07-04,Urban Service,Wellington,1572.97,Pending,2025-06-07
+BKG-01226,CUST-010,2025-11-01,Intercity,Napier,1955.48,Pending,2025-10-28
+BKG-01227,CUST-007,2025-10-24,Urban Service,Hastings,1472.98,Pending,2025-10-09
+BKG-01228,CUST-053,2025-11-08,Intercity,Napier,1345.7,Accepted,2025-10-11
+BKG-01229,CUST-008,2025-09-19,Corporate Transfer,Napier,1571.86,Accepted,2025-09-11
+BKG-01230,CUST-082,2025-08-17,Corporate Transfer,Wellington,963.88,Pending,2025-08-08
+BKG-01231,CUST-072,2025-10-13,Charter,Hastings,378.11,Accepted,2025-09-15
+BKG-01232,CUST-070,2025-10-01,Intercity,Palmerston North,1483.17,Accepted,2025-09-27
+BKG-01233,CUST-087,2025-08-12,School Contract,Palmerston North,1509.57,Accepted,2025-07-21
+BKG-01234,CUST-014,2025-04-18,Intercity,Napier,499.6,Pending,2025-03-27
+BKG-01235,CUST-059,2025-12-09,Urban Service,Hastings,1382.25,Accepted,2025-11-23
+BKG-01236,CUST-057,2025-12-09,Corporate Transfer,Napier,985.97,Accepted,2025-11-26
+BKG-01237,CUST-019,2025-12-18,School Contract,Palmerston North,1398.1,Accepted,2025-11-15
+BKG-01238,CUST-034,2025-01-06,Corporate Transfer,Hastings,540.1,Accepted,2024-12-08
+BKG-01239,CUST-032,2025-04-16,Charter,Palmerston North,355.86,Pending,2025-03-23
+BKG-01240,CUST-067,2025-04-07,Intercity,Napier,2001.19,Accepted,2025-03-19
+BKG-01241,CUST-063,2025-10-20,Urban Service,Hastings,1269.55,Declined,2025-09-22
+BKG-01242,CUST-089,2025-01-12,Corporate Transfer,Hastings,315.79,Accepted,2024-12-16
+BKG-01243,CUST-083,2025-10-30,Charter,Hastings,1683.19,Declined,2025-10-09
+BKG-01244,CUST-009,2025-03-28,Corporate Transfer,Palmerston North,899.41,Accepted,2025-02-25
+BKG-01245,CUST-053,2025-02-05,Intercity,Napier,1210.68,Accepted,2025-01-06
+BKG-01246,CUST-064,2025-03-30,Corporate Transfer,Wellington,1998.82,Declined,2025-02-25
+BKG-01247,CUST-082,2025-12-16,Charter,Hastings,543.49,Accepted,2025-12-13
+BKG-01248,CUST-024,2025-07-24,Charter,Palmerston North,3059.52,Accepted,2025-06-26
+BKG-01249,CUST-080,2025-01-06,Corporate Transfer,Palmerston North,2488.74,Accepted,2024-12-17
+BKG-01250,CUST-065,2025-11-12,Corporate Transfer,Hastings,1774.03,Declined,2025-10-20
+BKG-01251,CUST-006,2025-07-15,Charter,Hastings,1291.14,Declined,2025-06-23
+BKG-01252,CUST-021,2025-12-07,Charter,Hastings,1226.11,Accepted,2025-11-15
+BKG-01253,CUST-008,2025-02-26,Urban Service,Napier,1133.59,Accepted,2025-02-14
+BKG-01254,CUST-072,2025-09-08,Corporate Transfer,Wellington,875.37,Pending,2025-08-20
+BKG-01255,CUST-001,2025-07-24,Charter,Palmerston North,988.77,Declined,2025-06-24
+BKG-01256,CUST-010,2025-01-25,Charter,Palmerston North,1913.48,Accepted,2025-01-22
+BKG-01257,CUST-053,2025-10-28,Intercity,Napier,2972.34,Accepted,2025-10-11
+BKG-01258,CUST-066,2025-04-28,School Contract,Palmerston North,724.28,Accepted,2025-04-26
+BKG-01259,CUST-014,2025-09-13,Intercity,Wellington,380.46,Accepted,2025-08-27
+BKG-01260,CUST-044,2025-03-03,Intercity,Hastings,1128.46,Accepted,2025-01-31
+BKG-01261,CUST-034,2025-03-06,Intercity,Hastings,1373.94,Accepted,2025-03-01
+BKG-01262,CUST-009,2025-10-22,School Contract,Wellington,810.18,Accepted,2025-09-24
+BKG-01263,CUST-042,2025-09-26,Urban Service,Hastings,1390.74,Declined,2025-09-04
+BKG-01264,CUST-066,2025-05-27,Intercity,Hastings,656.2,Accepted,2025-05-06
+BKG-01265,CUST-059,2025-11-26,Urban Service,Napier,2404.79,Accepted,2025-11-07
+BKG-01266,CUST-032,2025-03-30,Charter,Napier,715.69,Declined,2025-02-28
+BKG-01267,CUST-089,2025-04-03,Intercity,Napier,1113.7,Accepted,2025-03-14
+BKG-01268,CUST-024,2025-11-05,Charter,Hastings,1281.52,Declined,2025-10-26
+BKG-01269,CUST-089,2025-10-18,School Contract,Napier,1171.31,Accepted,2025-10-15
+BKG-01270,CUST-048,2025-08-11,School Contract,Hastings,1234.63,Declined,2025-07-12
+BKG-01271,CUST-033,2025-05-05,Charter,Hastings,1116.17,Accepted,2025-05-03
+BKG-01272,CUST-041,2025-12-14,Charter,Palmerston North,1159.2,Accepted,2025-11-14
+BKG-01273,CUST-032,2025-10-02,School Contract,Palmerston North,1326.9,Accepted,2025-09-16
+BKG-01274,CUST-029,2025-03-10,Intercity,Palmerston North,1314.02,Declined,2025-02-12
+BKG-01275,CUST-028,2025-09-06,Urban Service,Wellington,2277.63,Declined,2025-08-10
+BKG-01276,CUST-047,2025-05-19,School Contract,Wellington,1032.54,Accepted,2025-04-18
+BKG-01277,CUST-009,2025-12-29,Urban Service,Napier,2121.94,Declined,2025-12-08
+BKG-01278,CUST-064,2025-03-23,Corporate Transfer,Hastings,1551.7,Accepted,2025-03-12
+BKG-01279,CUST-051,2025-09-03,Charter,Hastings,1349.41,Accepted,2025-08-25
+BKG-01280,CUST-078,2025-05-29,Urban Service,Palmerston North,591.0,Accepted,2025-05-06
+BKG-01281,CUST-045,2025-03-28,Corporate Transfer,Hastings,1250.65,Pending,2025-03-13
+BKG-01282,CUST-059,2025-07-04,Charter,Napier,2218.35,Declined,2025-06-24
+BKG-01283,CUST-063,2025-04-09,Urban Service,Palmerston North,314.45,Accepted,2025-03-29
+BKG-01284,CUST-011,2025-08-07,Intercity,Hastings,1058.69,Declined,2025-07-21
+BKG-01285,CUST-066,2025-07-18,Urban Service,Napier,815.34,Accepted,2025-06-14
+BKG-01286,CUST-081,2025-11-12,Intercity,Hastings,2824.02,Accepted,2025-10-24
+BKG-01287,CUST-083,2025-05-06,Charter,Wellington,3022.77,Accepted,2025-05-01
+BKG-01288,CUST-039,2025-01-07,School Contract,Wellington,920.43,Accepted,2024-12-29
+BKG-01289,CUST-053,2025-08-25,Corporate Transfer,Palmerston North,590.5,Declined,2025-07-25
+BKG-01290,CUST-013,2025-12-10,Corporate Transfer,Wellington,694.85,Declined,2025-11-24
+BKG-01291,CUST-079,2025-04-19,Charter,Napier,1965.6,Accepted,2025-03-27
+BKG-01292,CUST-024,2025-04-12,Charter,Hastings,1644.0,Accepted,2025-03-20
+BKG-01293,CUST-063,2025-12-12,Urban Service,Palmerston North,1006.31,Declined,2025-11-30
+BKG-01294,CUST-077,2025-06-04,School Contract,Hastings,912.47,Accepted,2025-05-18
+BKG-01295,CUST-046,2025-08-04,Charter,Wellington,3141.18,Accepted,2025-07-12
+BKG-01296,CUST-005,2025-01-08,Urban Service,Napier,1228.13,Declined,2024-12-14
+BKG-01297,CUST-075,2025-08-23,School Contract,Palmerston North,2258.97,Pending,2025-08-21
+BKG-01298,CUST-050,2025-12-05,Urban Service,Napier,581.25,Accepted,2025-11-15
+BKG-01299,CUST-046,2025-10-28,Corporate Transfer,Napier,1625.11,Accepted,2025-10-26
+BKG-01300,CUST-052,2025-08-03,Charter,Wellington,2836.97,Accepted,2025-07-31
+BKG-01301,CUST-013,2025-10-14,School Contract,Napier,1763.06,Declined,2025-10-08
+BKG-01302,CUST-070,2025-01-04,School Contract,Hastings,2955.86,Pending,2024-12-15
+BKG-01303,CUST-074,2025-02-06,Corporate Transfer,Wellington,3171.96,Declined,2025-01-30
+BKG-01304,CUST-076,2025-08-02,Urban Service,Palmerston North,1075.47,Accepted,2025-07-01
+BKG-01305,CUST-019,2025-01-18,Urban Service,Hastings,2052.15,Accepted,2024-12-25
+BKG-01306,CUST-031,2025-09-11,School Contract,Napier,839.81,Accepted,2025-08-22
+BKG-01307,CUST-076,2025-10-07,Urban Service,Palmerston North,2211.61,Accepted,2025-09-11
+BKG-01308,CUST-051,2025-10-17,Corporate Transfer,Wellington,1073.44,Accepted,2025-09-28
+BKG-01309,CUST-017,2025-08-19,Charter,Napier,580.25,Accepted,2025-08-17
+BKG-01310,CUST-023,2025-09-13,Corporate Transfer,Napier,689.55,Accepted,2025-09-08
+BKG-01311,CUST-061,2025-08-23,Intercity,Hastings,1247.18,Accepted,2025-08-07
+BKG-01312,CUST-023,2025-12-17,Charter,Hastings,1817.05,Accepted,2025-11-18
+BKG-01313,CUST-046,2025-04-14,Corporate Transfer,Napier,993.96,Accepted,2025-03-15
+BKG-01314,CUST-044,2025-12-17,Urban Service,Wellington,948.16,Pending,2025-11-26
+BKG-01315,CUST-054,2025-06-29,Intercity,Hastings,1584.43,Pending,2025-06-04
+BKG-01316,CUST-059,2025-06-23,Charter,Hastings,1928.58,Accepted,2025-05-31
+BKG-01317,CUST-042,2025-09-03,Urban Service,Napier,671.02,Accepted,2025-08-03
+BKG-01318,CUST-013,2025-08-15,Corporate Transfer,Napier,2741.26,Declined,2025-08-03
+BKG-01319,CUST-042,2025-11-17,Charter,Hastings,582.8,Accepted,2025-10-25
+BKG-01320,CUST-017,2025-12-12,Intercity,Hastings,1380.92,Pending,2025-12-04
+BKG-01321,CUST-029,2025-07-17,Intercity,Napier,668.45,Accepted,2025-06-22
+BKG-01322,CUST-088,2025-11-30,School Contract,Hastings,1830.87,Pending,2025-11-19
+BKG-01323,CUST-013,2025-11-04,School Contract,Wellington,2906.86,Accepted,2025-10-27
+BKG-01324,CUST-055,2025-03-25,Intercity,Wellington,1361.83,Declined,2025-03-09
+BKG-01325,CUST-021,2025-07-16,School Contract,Wellington,1306.34,Accepted,2025-07-12
+BKG-01326,CUST-037,2025-06-17,School Contract,Napier,1668.81,Pending,2025-06-04
+BKG-01327,CUST-069,2025-01-30,Corporate Transfer,Napier,2676.07,Declined,2025-01-22
+BKG-01328,CUST-077,2025-06-14,School Contract,Napier,1171.91,Declined,2025-06-05
+BKG-01329,CUST-029,2025-04-03,Corporate Transfer,Hastings,1444.42,Declined,2025-03-02
+BKG-01330,CUST-011,2025-07-30,Urban Service,Hastings,943.58,Accepted,2025-06-29
+BKG-01331,CUST-072,2025-03-24,Urban Service,Hastings,1763.04,Accepted,2025-03-11
+BKG-01332,CUST-036,2025-07-17,School Contract,Napier,1696.71,Declined,2025-06-30
+BKG-01333,CUST-020,2025-12-28,School Contract,Palmerston North,964.78,Accepted,2025-12-10
+BKG-01334,CUST-088,2025-05-18,Intercity,Wellington,1160.77,Declined,2025-05-12
+BKG-01335,CUST-066,2025-03-09,School Contract,Palmerston North,1563.31,Accepted,2025-02-12
+BKG-01336,CUST-037,2025-05-26,Intercity,Napier,1492.28,Accepted,2025-05-04
+BKG-01337,CUST-066,2025-06-07,Intercity,Palmerston North,1475.37,Accepted,2025-06-02
+BKG-01338,CUST-059,2025-03-09,Corporate Transfer,Hastings,1772.57,Declined,2025-03-03
+BKG-01339,CUST-060,2025-08-18,Intercity,Hastings,1319.67,Accepted,2025-07-29
+BKG-01340,CUST-074,2025-02-11,Corporate Transfer,Napier,1708.41,Accepted,2025-01-28
+BKG-01341,CUST-056,2025-08-13,School Contract,Napier,1677.31,Declined,2025-08-06
+BKG-01342,CUST-031,2025-03-25,Intercity,Wellington,1020.38,Declined,2025-03-05
+BKG-01343,CUST-060,2025-09-19,Intercity,Hastings,2324.22,Accepted,2025-09-09
+BKG-01344,CUST-046,2025-02-09,School Contract,Napier,2987.95,Pending,2025-01-25
+BKG-01345,CUST-086,2025-08-28,Corporate Transfer,Palmerston North,429.23,Accepted,2025-08-11
+BKG-01346,CUST-047,2025-11-03,Corporate Transfer,Wellington,929.41,Declined,2025-10-09
+BKG-01347,CUST-065,2025-01-25,Corporate Transfer,Palmerston North,1471.09,Accepted,2025-01-06
+BKG-01348,CUST-039,2025-07-13,Urban Service,Palmerston North,1642.09,Accepted,2025-07-05
+BKG-01349,CUST-075,2025-11-22,Corporate Transfer,Hastings,1794.47,Accepted,2025-11-20
+BKG-01350,CUST-006,2025-05-10,Urban Service,Wellington,550.82,Accepted,2025-05-03
+BKG-01351,CUST-070,2025-02-28,Intercity,Wellington,3137.14,Declined,2025-02-25
+BKG-01352,CUST-061,2025-04-07,Urban Service,Wellington,1379.29,Accepted,2025-03-04
+BKG-01353,CUST-019,2025-02-11,Urban Service,Wellington,2555.11,Declined,2025-01-11
+BKG-01354,CUST-084,2025-06-18,Charter,Napier,2494.37,Accepted,2025-06-11
+BKG-01355,CUST-051,2025-02-27,Urban Service,Napier,1315.87,Accepted,2025-02-17
+BKG-01356,CUST-024,2025-04-29,School Contract,Palmerston North,2116.24,Pending,2025-04-11
+BKG-01357,CUST-058,2025-08-29,Corporate Transfer,Palmerston North,2241.26,Accepted,2025-08-11
+BKG-01358,CUST-030,2025-06-10,Urban Service,Hastings,391.34,Accepted,2025-06-01
+BKG-01359,CUST-066,2025-04-19,Charter,Napier,752.56,Declined,2025-04-04
+BKG-01360,CUST-009,2025-08-28,Intercity,Napier,552.24,Accepted,2025-08-18
+BKG-01361,CUST-073,2025-03-22,Intercity,Hastings,878.52,Declined,2025-02-18
+BKG-01362,CUST-068,2025-06-17,Corporate Transfer,Palmerston North,639.39,Declined,2025-05-29
+BKG-01363,CUST-014,2025-07-03,School Contract,Wellington,982.44,Declined,2025-06-30
+BKG-01364,CUST-089,2025-06-19,Corporate Transfer,Napier,468.33,Declined,2025-05-22
+BKG-01365,CUST-008,2025-03-07,Urban Service,Hastings,989.13,Accepted,2025-02-14
+BKG-01366,CUST-032,2025-08-27,Corporate Transfer,Palmerston North,2130.69,Accepted,2025-08-05
+BKG-01367,CUST-073,2025-11-14,Urban Service,Wellington,1098.11,Accepted,2025-10-25
+BKG-01368,CUST-022,2025-03-11,Corporate Transfer,Wellington,756.18,Accepted,2025-02-28
+BKG-01369,CUST-022,2025-01-23,Urban Service,Napier,1923.38,Accepted,2024-12-25
+BKG-01370,CUST-008,2025-02-05,Urban Service,Wellington,1180.19,Accepted,2025-01-27
+BKG-01371,CUST-043,2025-07-19,Corporate Transfer,Wellington,1350.11,Declined,2025-06-30
+BKG-01372,CUST-061,2025-01-12,Corporate Transfer,Wellington,2937.22,Declined,2024-12-23
+BKG-01373,CUST-082,2025-05-08,Intercity,Napier,1531.44,Accepted,2025-04-06
+BKG-01374,CUST-022,2025-05-28,Urban Service,Wellington,534.28,Accepted,2025-05-15
+BKG-01375,CUST-042,2025-05-03,Corporate Transfer,Napier,1677.37,Accepted,2025-04-07
+BKG-01376,CUST-034,2025-01-16,Charter,Napier,1271.64,Declined,2025-01-04
+BKG-01377,CUST-083,2025-01-28,Urban Service,Napier,2483.38,Pending,2025-01-20
+BKG-01378,CUST-046,2025-07-08,Charter,Napier,1738.63,Accepted,2025-06-09
+BKG-01379,CUST-044,2025-02-25,Corporate Transfer,Palmerston North,559.54,Declined,2025-02-10
+BKG-01380,CUST-064,2025-07-29,School Contract,Napier,1966.31,Declined,2025-07-05
+BKG-01381,CUST-060,2025-02-04,School Contract,Palmerston North,2138.5,Accepted,2025-01-18
+BKG-01382,CUST-074,2025-11-02,Corporate Transfer,Palmerston North,2239.15,Declined,2025-10-18
+BKG-01383,CUST-004,2025-12-15,Charter,Palmerston North,1788.29,Accepted,2025-12-08
+BKG-01384,CUST-048,2025-12-23,Urban Service,Wellington,700.33,Pending,2025-12-18
+BKG-01385,CUST-052,2025-02-13,Urban Service,Napier,1466.21,Declined,2025-01-13
+BKG-01386,CUST-088,2025-09-08,School Contract,Wellington,1693.95,Accepted,2025-09-06
+BKG-01387,CUST-060,2025-07-10,Corporate Transfer,Hastings,547.17,Declined,2025-07-06
+BKG-01388,CUST-003,2025-07-07,School Contract,Hastings,865.03,Accepted,2025-06-13
+BKG-01389,CUST-057,2025-09-17,School Contract,Wellington,1676.87,Accepted,2025-08-31
+BKG-01390,CUST-064,2025-08-23,Urban Service,Palmerston North,1912.28,Accepted,2025-07-23
+BKG-01391,CUST-027,2025-09-24,Charter,Palmerston North,1708.54,Declined,2025-09-17
+BKG-01392,CUST-014,2025-11-27,Charter,Napier,871.47,Accepted,2025-10-28
+BKG-01393,CUST-054,2025-02-19,Charter,Hastings,1355.97,Accepted,2025-02-08
+BKG-01394,CUST-065,2025-03-09,Corporate Transfer,Wellington,566.23,Declined,2025-02-28
+BKG-01395,CUST-090,2025-02-23,Intercity,Palmerston North,2440.91,Accepted,2025-02-13
+BKG-01396,CUST-076,2025-10-09,Charter,Wellington,2273.64,Accepted,2025-09-12
+BKG-01397,CUST-042,2025-11-03,Intercity,Hastings,697.46,Accepted,2025-10-31
+BKG-01398,CUST-016,2025-09-09,Intercity,Napier,2125.07,Pending,2025-09-03
+BKG-01399,CUST-005,2025-12-27,Charter,Napier,1520.78,Accepted,2025-12-19
+BKG-01400,CUST-018,2025-02-25,School Contract,Palmerston North,1278.15,Accepted,2025-01-30
+BKG-01401,CUST-077,2025-09-10,Intercity,Napier,1323.1,Declined,2025-08-28
+BKG-01402,CUST-058,2025-08-25,School Contract,Napier,730.96,Pending,2025-08-22
+BKG-01403,CUST-050,2025-04-14,Charter,Napier,349.42,Declined,2025-04-09
+BKG-01404,CUST-017,2025-01-31,Urban Service,Wellington,561.81,Accepted,2025-01-07
+BKG-01405,CUST-075,2025-08-28,School Contract,Napier,1204.92,Accepted,2025-08-04
+BKG-01406,CUST-065,2025-07-05,Charter,Palmerston North,1055.18,Accepted,2025-06-15
+BKG-01407,CUST-060,2025-03-24,Urban Service,Hastings,622.04,Accepted,2025-03-11
+BKG-01408,CUST-010,2025-09-09,Charter,Napier,1159.88,Declined,2025-08-15
+BKG-01409,CUST-029,2025-10-03,School Contract,Palmerston North,2837.08,Declined,2025-09-20
+BKG-01410,CUST-026,2025-03-15,Intercity,Palmerston North,1336.4,Declined,2025-02-26
+BKG-01411,CUST-064,2025-12-18,Corporate Transfer,Wellington,2230.99,Declined,2025-12-05
+BKG-01412,CUST-076,2025-04-10,Urban Service,Wellington,1457.51,Accepted,2025-03-14
+BKG-01413,CUST-027,2025-05-05,Intercity,Hastings,609.39,Declined,2025-04-08
+BKG-01414,CUST-087,2025-07-13,Intercity,Hastings,1431.7,Accepted,2025-06-09
+BKG-01415,CUST-010,2025-02-17,Charter,Wellington,990.48,Declined,2025-01-17
+BKG-01416,CUST-051,2025-12-31,Corporate Transfer,Palmerston North,2359.92,Accepted,2025-12-24
+BKG-01417,CUST-009,2025-04-11,School Contract,Wellington,562.34,Declined,2025-03-19
+BKG-01418,CUST-088,2025-09-13,Urban Service,Napier,1228.66,Accepted,2025-08-27
+BKG-01419,CUST-055,2025-05-12,School Contract,Napier,1116.71,Accepted,2025-04-18
+BKG-01420,CUST-034,2025-07-18,Urban Service,Palmerston North,2882.56,Accepted,2025-07-10
+BKG-01421,CUST-061,2025-12-18,Urban Service,Hastings,1272.75,Accepted,2025-12-12
+BKG-01422,CUST-033,2025-10-22,Intercity,Wellington,1710.73,Accepted,2025-09-23
+BKG-01423,CUST-059,2025-07-16,School Contract,Palmerston North,2178.55,Declined,2025-07-11
+BKG-01424,CUST-066,2025-05-22,Charter,Hastings,220.32,Accepted,2025-05-03
+BKG-01425,CUST-024,2025-02-02,Intercity,Napier,1180.06,Accepted,2025-01-30
+BKG-01426,CUST-051,2025-01-21,Urban Service,Wellington,829.77,Pending,2024-12-21
+BKG-01427,CUST-011,2025-10-25,Intercity,Hastings,409.92,Accepted,2025-10-06
+BKG-01428,CUST-017,2025-11-25,School Contract,Palmerston North,3246.53,Accepted,2025-10-24
+BKG-01429,CUST-088,2025-12-29,Urban Service,Hastings,1995.02,Declined,2025-12-22
+BKG-01430,CUST-007,2025-08-25,Intercity,Napier,821.42,Accepted,2025-08-17
+BKG-01431,CUST-083,2025-04-26,Urban Service,Wellington,2009.93,Accepted,2025-04-10
+BKG-01432,CUST-063,2025-12-14,Charter,Hastings,2903.34,Accepted,2025-11-21
+BKG-01433,CUST-059,2025-09-27,Charter,Hastings,1163.58,Accepted,2025-08-25
+BKG-01434,CUST-089,2025-09-04,Intercity,Wellington,2048.63,Accepted,2025-08-15
+BKG-01435,CUST-012,2025-12-12,Corporate Transfer,Wellington,2087.0,Accepted,2025-11-21
+BKG-01436,CUST-040,2025-10-10,School Contract,Napier,1131.11,Accepted,2025-09-16
+BKG-01437,CUST-041,2025-07-27,School Contract,Wellington,1933.05,Pending,2025-07-15
+BKG-01438,CUST-076,2025-12-26,Charter,Hastings,1608.53,Declined,2025-12-02
+BKG-01439,CUST-088,2025-10-02,Urban Service,Hastings,1796.44,Declined,2025-09-15
+BKG-01440,CUST-021,2025-07-12,Charter,Palmerston North,1510.84,Accepted,2025-06-15
+BKG-01441,CUST-020,2025-03-03,Urban Service,Napier,1625.02,Declined,2025-01-28
+BKG-01442,CUST-046,2025-09-05,Corporate Transfer,Wellington,408.54,Accepted,2025-08-11
+BKG-01443,CUST-060,2025-03-04,Charter,Palmerston North,2252.54,Accepted,2025-01-31
+BKG-01444,CUST-065,2025-05-04,Intercity,Hastings,1543.63,Declined,2025-04-24
+BKG-01445,CUST-002,2025-12-04,Corporate Transfer,Hastings,599.9,Pending,2025-11-01
+BKG-01446,CUST-055,2025-02-02,Intercity,Wellington,2943.6,Accepted,2025-01-23
+BKG-01447,CUST-030,2025-11-23,Corporate Transfer,Hastings,1070.85,Accepted,2025-10-28
+BKG-01448,CUST-012,2025-09-01,Corporate Transfer,Napier,2401.9,Declined,2025-08-16
+BKG-01449,CUST-081,2025-05-13,School Contract,Napier,1654.22,Accepted,2025-04-25
+BKG-01450,CUST-012,2025-06-24,Charter,Hastings,1092.0,Accepted,2025-06-18
+BKG-01451,CUST-006,2025-10-18,School Contract,Palmerston North,1539.09,Accepted,2025-09-19
+BKG-01452,CUST-021,2025-09-30,Corporate Transfer,Palmerston North,1452.47,Accepted,2025-09-04
+BKG-01453,CUST-024,2025-07-11,Corporate Transfer,Hastings,728.03,Declined,2025-06-24
+BKG-01454,CUST-065,2025-11-13,Intercity,Palmerston North,1538.22,Declined,2025-11-09
+BKG-01455,CUST-090,2025-03-13,School Contract,Napier,881.96,Declined,2025-02-27
+BKG-01456,CUST-024,2025-11-21,Charter,Hastings,219.5,Accepted,2025-11-14
+BKG-01457,CUST-086,2025-12-25,Urban Service,Napier,2673.84,Pending,2025-11-22
+BKG-01458,CUST-026,2025-10-20,Corporate Transfer,Wellington,1292.92,Declined,2025-10-04
+BKG-01459,CUST-034,2025-10-23,School Contract,Hastings,949.18,Accepted,2025-09-28
+BKG-01460,CUST-072,2025-07-23,Charter,Wellington,765.31,Pending,2025-07-10
+BKG-01461,CUST-087,2025-01-16,School Contract,Wellington,1635.99,Declined,2025-01-03
+BKG-01462,CUST-026,2025-11-12,School Contract,Napier,459.97,Accepted,2025-10-10
+BKG-01463,CUST-080,2025-06-11,Intercity,Napier,2429.71,Declined,2025-05-21
+BKG-01464,CUST-086,2025-04-16,Intercity,Napier,1560.77,Declined,2025-03-31
+BKG-01465,CUST-038,2025-01-08,Corporate Transfer,Napier,2802.92,Accepted,2024-12-29
+BKG-01466,CUST-070,2025-10-21,Corporate Transfer,Palmerston North,1176.01,Declined,2025-09-24
+BKG-01467,CUST-074,2025-03-03,School Contract,Hastings,646.93,Declined,2025-02-21
+BKG-01468,CUST-049,2025-08-10,Intercity,Wellington,964.89,Declined,2025-08-08
+BKG-01469,CUST-050,2025-05-09,Corporate Transfer,Wellington,1622.69,Pending,2025-04-08
+BKG-01470,CUST-025,2025-11-27,School Contract,Napier,1931.62,Declined,2025-11-21
+BKG-01471,CUST-004,2025-08-13,School Contract,Hastings,970.08,Pending,2025-07-28
+BKG-01472,CUST-046,2025-11-21,Corporate Transfer,Wellington,1735.54,Declined,2025-11-15
+BKG-01473,CUST-041,2025-08-24,Urban Service,Palmerston North,1396.28,Accepted,2025-08-14
+BKG-01474,CUST-073,2025-08-13,Corporate Transfer,Wellington,1455.51,Accepted,2025-08-01
+BKG-01475,CUST-040,2025-01-11,Intercity,Palmerston North,1481.91,Accepted,2025-01-02
+BKG-01476,CUST-087,2025-11-28,School Contract,Hastings,1041.35,Pending,2025-11-05
+BKG-01477,CUST-004,2025-01-02,Intercity,Hastings,1833.85,Accepted,2024-12-09
+BKG-01478,CUST-024,2025-07-22,Charter,Napier,1914.78,Accepted,2025-07-05
+BKG-01479,CUST-012,2025-06-05,Intercity,Palmerston North,2483.76,Accepted,2025-05-24
+BKG-01480,CUST-041,2025-07-01,Corporate Transfer,Palmerston North,1356.08,Accepted,2025-06-18
+BKG-01481,CUST-061,2025-10-24,Intercity,Palmerston North,1867.77,Accepted,2025-10-05
+BKG-01482,CUST-048,2025-06-04,Urban Service,Napier,1032.52,Accepted,2025-05-05
+BKG-01483,CUST-050,2025-03-04,Corporate Transfer,Napier,428.75,Accepted,2025-02-17
+BKG-01484,CUST-085,2025-02-28,Intercity,Wellington,777.65,Declined,2025-02-21
+BKG-01485,CUST-076,2025-08-10,Urban Service,Palmerston North,1137.93,Declined,2025-07-19
+BKG-01486,CUST-021,2025-05-21,School Contract,Wellington,1096.59,Accepted,2025-04-27
+BKG-01487,CUST-012,2025-01-20,Urban Service,Hastings,978.32,Declined,2024-12-27
+BKG-01488,CUST-014,2025-11-14,School Contract,Hastings,601.72,Accepted,2025-10-18
+BKG-01489,CUST-075,2025-07-10,Urban Service,Hastings,1097.47,Accepted,2025-06-21
+BKG-01490,CUST-001,2025-08-25,Charter,Palmerston North,791.74,Pending,2025-08-20
+BKG-01491,CUST-059,2025-08-09,Intercity,Wellington,1848.64,Declined,2025-08-02
+BKG-01492,CUST-021,2025-11-29,Urban Service,Napier,853.46,Accepted,2025-11-24
+BKG-01493,CUST-007,2025-09-07,Intercity,Hastings,903.88,Accepted,2025-08-15
+BKG-01494,CUST-021,2025-08-21,Urban Service,Hastings,2127.98,Accepted,2025-08-08
+BKG-01495,CUST-005,2025-01-25,School Contract,Hastings,1797.7,Accepted,2025-01-21
+BKG-01496,CUST-075,2025-05-21,Urban Service,Napier,2032.61,Declined,2025-05-12
+BKG-01497,CUST-051,2025-09-13,School Contract,Napier,2815.4,Accepted,2025-08-31
+BKG-01498,CUST-043,2025-01-18,Intercity,Palmerston North,1925.91,Accepted,2025-01-10
+BKG-01499,CUST-035,2025-12-17,Charter,Palmerston North,376.04,Accepted,2025-11-18
+BKG-01500,CUST-087,2025-03-04,School Contract,Napier,1550.62,Declined,2025-02-11
+BKG-01501,CUST-073,2025-03-04,Intercity,Palmerston North,1351.54,Accepted,2025-02-16
+BKG-01502,CUST-056,2025-02-19,School Contract,Palmerston North,1807.62,Accepted,2025-02-17
+BKG-01503,CUST-049,2025-10-06,Urban Service,Hastings,572.39,Declined,2025-09-25
+BKG-01504,CUST-002,2025-08-29,Urban Service,Hastings,1722.09,Pending,2025-08-21
+BKG-01505,CUST-085,2025-05-15,Charter,Wellington,575.38,Declined,2025-05-03
+BKG-01506,CUST-080,2025-10-31,Corporate Transfer,Palmerston North,1098.07,Accepted,2025-10-12
+BKG-01507,CUST-051,2025-07-13,Intercity,Napier,2431.53,Accepted,2025-06-29
+BKG-01508,CUST-059,2025-06-27,Charter,Hastings,2612.42,Declined,2025-06-10
+BKG-01509,CUST-081,2025-01-24,Corporate Transfer,Napier,1218.01,Accepted,2025-01-20
+BKG-01510,CUST-082,2025-02-15,Urban Service,Hastings,2062.88,Accepted,2025-02-07
+BKG-01511,CUST-057,2025-06-16,Intercity,Napier,543.93,Pending,2025-06-14
+BKG-01512,CUST-006,2025-08-14,Intercity,Hastings,964.67,Accepted,2025-07-22
+BKG-01513,CUST-066,2025-06-19,School Contract,Palmerston North,1106.89,Pending,2025-06-12
+BKG-01514,CUST-010,2025-10-13,Intercity,Wellington,2569.35,Accepted,2025-09-13
+BKG-01515,CUST-002,2025-12-17,Corporate Transfer,Wellington,418.19,Declined,2025-11-28
+BKG-01516,CUST-046,2025-09-22,Urban Service,Napier,630.77,Pending,2025-08-29
+BKG-01517,CUST-024,2025-01-31,Urban Service,Hastings,1153.33,Accepted,2025-01-28
+BKG-01518,CUST-087,2025-04-04,Charter,Napier,2493.53,Declined,2025-03-11
+BKG-01519,CUST-020,2025-07-24,Corporate Transfer,Hastings,1314.52,Pending,2025-07-05
+BKG-01520,CUST-009,2025-08-11,Charter,Wellington,2007.77,Accepted,2025-07-10
+BKG-01521,CUST-076,2025-12-27,Charter,Palmerston North,1999.22,Accepted,2025-11-25
+BKG-01522,CUST-068,2025-03-22,Intercity,Hastings,1705.78,Accepted,2025-03-10
+BKG-01523,CUST-090,2025-01-14,School Contract,Palmerston North,1553.2,Accepted,2025-01-11
+BKG-01524,CUST-014,2025-01-08,School Contract,Wellington,2143.13,Declined,2024-12-29
+BKG-01525,CUST-036,2025-04-10,Corporate Transfer,Wellington,1093.32,Accepted,2025-03-22
+BKG-01526,CUST-012,2025-05-19,Urban Service,Palmerston North,2386.14,Declined,2025-05-05
+BKG-01527,CUST-034,2025-03-22,Urban Service,Napier,1892.86,Accepted,2025-02-27
+BKG-01528,CUST-023,2025-05-01,Intercity,Napier,224.29,Accepted,2025-04-25
+BKG-01529,CUST-012,2025-09-20,Corporate Transfer,Hastings,1089.17,Accepted,2025-08-23
+BKG-01530,CUST-032,2025-05-13,Intercity,Hastings,2516.68,Declined,2025-04-27
+BKG-01531,CUST-030,2025-10-22,Intercity,Palmerston North,1324.55,Accepted,2025-10-19
+BKG-01532,CUST-003,2025-09-04,School Contract,Palmerston North,1089.96,Pending,2025-08-13
+BKG-01533,CUST-088,2025-01-03,Intercity,Palmerston North,1610.44,Accepted,2024-12-30
+BKG-01534,CUST-016,2025-07-23,Intercity,Hastings,1918.76,Accepted,2025-07-04
+BKG-01535,CUST-073,2025-11-25,School Contract,Palmerston North,1778.96,Accepted,2025-10-27
+BKG-01536,CUST-048,2025-10-09,Charter,Wellington,648.58,Declined,2025-10-06
+BKG-01537,CUST-051,2025-09-23,School Contract,Wellington,2983.39,Accepted,2025-09-07
+BKG-01538,CUST-006,2025-11-10,Intercity,Napier,598.55,Accepted,2025-10-30
+BKG-01539,CUST-001,2025-04-29,School Contract,Napier,603.39,Accepted,2025-04-08
+BKG-01540,CUST-063,2025-09-23,School Contract,Wellington,899.09,Accepted,2025-08-24
+BKG-01541,CUST-055,2025-11-14,Urban Service,Napier,482.85,Accepted,2025-10-24
+BKG-01542,CUST-068,2025-09-22,Intercity,Hastings,2210.15,Pending,2025-09-02
+BKG-01543,CUST-012,2025-12-07,Charter,Napier,1559.87,Accepted,2025-12-04
+BKG-01544,CUST-074,2025-09-24,Urban Service,Napier,346.2,Accepted,2025-09-07
+BKG-01545,CUST-005,2025-11-10,Intercity,Wellington,1133.49,Accepted,2025-11-06
+BKG-01546,CUST-073,2025-01-27,Urban Service,Wellington,1331.18,Accepted,2025-01-17
+BKG-01547,CUST-042,2025-09-06,School Contract,Napier,1071.22,Accepted,2025-09-02
+BKG-01548,CUST-032,2025-11-10,School Contract,Hastings,1344.68,Accepted,2025-10-08
+BKG-01549,CUST-055,2025-01-29,Corporate Transfer,Napier,1011.77,Accepted,2025-01-22
+BKG-01550,CUST-042,2025-05-27,Intercity,Hastings,2653.51,Accepted,2025-05-11
+BKG-01551,CUST-035,2025-03-04,Corporate Transfer,Napier,756.96,Declined,2025-02-20
+BKG-01552,CUST-009,2025-09-05,Charter,Palmerston North,997.6,Accepted,2025-08-27
+BKG-01553,CUST-049,2025-12-21,Charter,Wellington,1406.83,Accepted,2025-12-05
+BKG-01554,CUST-038,2025-02-12,Urban Service,Palmerston North,1134.86,Accepted,2025-01-20
+BKG-01555,CUST-012,2025-07-11,School Contract,Hastings,1429.13,Accepted,2025-06-30
+BKG-01556,CUST-083,2025-11-11,School Contract,Hastings,1427.33,Accepted,2025-10-15
+BKG-01557,CUST-007,2025-05-27,Intercity,Palmerston North,2158.68,Accepted,2025-05-02
+BKG-01558,CUST-062,2025-01-26,Urban Service,Wellington,1323.25,Pending,2025-01-01
+BKG-01559,CUST-007,2025-12-19,Corporate Transfer,Palmerston North,1336.97,Accepted,2025-12-16
+BKG-01560,CUST-084,2025-03-02,Corporate Transfer,Wellington,788.49,Declined,2025-02-08
+BKG-01561,CUST-090,2025-06-12,Corporate Transfer,Palmerston North,585.27,Accepted,2025-05-30
+BKG-01562,CUST-082,2025-04-25,Charter,Palmerston North,1231.65,Accepted,2025-04-13
+BKG-01563,CUST-018,2025-03-19,Intercity,Palmerston North,1949.24,Accepted,2025-02-13
+BKG-01564,CUST-011,2025-07-19,Intercity,Wellington,1663.17,Accepted,2025-07-09
+BKG-01565,CUST-021,2025-01-29,Intercity,Napier,2017.49,Accepted,2025-01-25
+BKG-01566,CUST-054,2025-06-25,Intercity,Hastings,1339.96,Accepted,2025-06-04
+BKG-01567,CUST-007,2025-08-18,Corporate Transfer,Wellington,2541.71,Pending,2025-08-10
+BKG-01568,CUST-082,2025-09-29,Intercity,Palmerston North,564.8,Accepted,2025-09-27
+BKG-01569,CUST-057,2025-11-20,Urban Service,Hastings,894.28,Pending,2025-11-17
+BKG-01570,CUST-052,2025-09-05,School Contract,Hastings,2796.19,Declined,2025-08-05
+BKG-01571,CUST-043,2025-04-10,Charter,Wellington,1043.27,Accepted,2025-03-12
+BKG-01572,CUST-005,2025-03-17,Intercity,Palmerston North,311.32,Accepted,2025-02-20
+BKG-01573,CUST-058,2025-10-22,Intercity,Wellington,1350.1,Pending,2025-10-20
+BKG-01574,CUST-012,2025-09-22,Corporate Transfer,Palmerston North,1562.73,Declined,2025-08-29
+BKG-01575,CUST-035,2025-08-24,Intercity,Hastings,1217.23,Accepted,2025-07-21
+BKG-01576,CUST-024,2025-05-22,Corporate Transfer,Wellington,2107.8,Accepted,2025-05-11
+BKG-01577,CUST-030,2025-03-21,Urban Service,Hastings,1119.91,Accepted,2025-02-20
+BKG-01578,CUST-031,2025-07-04,Charter,Wellington,1414.7,Accepted,2025-06-20
+BKG-01579,CUST-011,2025-02-12,Corporate Transfer,Palmerston North,344.34,Accepted,2025-01-17
+BKG-01580,CUST-031,2025-05-16,School Contract,Napier,502.87,Accepted,2025-04-22
+BKG-01581,CUST-018,2025-01-11,Urban Service,Wellington,517.76,Accepted,2025-01-04
+BKG-01582,CUST-032,2025-04-12,Intercity,Hastings,769.4,Accepted,2025-03-24
+BKG-01583,CUST-030,2025-09-10,Urban Service,Palmerston North,1269.57,Accepted,2025-09-07
+BKG-01584,CUST-062,2025-03-04,Intercity,Napier,1261.45,Declined,2025-02-18
+BKG-01585,CUST-026,2025-06-13,Charter,Napier,924.78,Accepted,2025-06-11
+BKG-01586,CUST-061,2025-04-20,Charter,Palmerston North,1061.46,Accepted,2025-03-31
+BKG-01587,CUST-057,2025-07-14,Urban Service,Palmerston North,2255.93,Declined,2025-07-06
+BKG-01588,CUST-073,2025-06-17,Corporate Transfer,Hastings,428.66,Declined,2025-05-29
+BKG-01589,CUST-033,2025-08-15,Intercity,Napier,1490.23,Accepted,2025-07-15
+BKG-01590,CUST-051,2025-03-31,Intercity,Wellington,1293.1,Declined,2025-03-10
+BKG-01591,CUST-042,2025-10-25,Intercity,Hastings,458.34,Declined,2025-10-21
+BKG-01592,CUST-080,2025-07-05,Charter,Palmerston North,923.94,Accepted,2025-06-08
+BKG-01593,CUST-089,2025-09-13,Corporate Transfer,Napier,2766.63,Declined,2025-09-04
+BKG-01594,CUST-077,2025-03-21,Charter,Hastings,612.94,Pending,2025-02-16
+BKG-01595,CUST-063,2025-10-31,School Contract,Napier,1061.61,Accepted,2025-10-15
+BKG-01596,CUST-065,2025-10-18,Corporate Transfer,Wellington,1192.34,Accepted,2025-09-29
+BKG-01597,CUST-066,2025-11-14,Charter,Wellington,1728.47,Pending,2025-10-16
+BKG-01598,CUST-040,2025-01-07,Charter,Wellington,1938.9,Accepted,2024-12-11
+BKG-01599,CUST-022,2025-11-17,School Contract,Palmerston North,545.8,Pending,2025-11-03
+BKG-01600,CUST-005,2025-08-12,Urban Service,Palmerston North,1432.63,Accepted,2025-08-06
+BKG-01601,CUST-039,2025-10-14,Corporate Transfer,Napier,1338.7,Accepted,2025-09-13
+BKG-01602,CUST-009,2025-04-06,Urban Service,Wellington,1198.26,Accepted,2025-03-10
+BKG-01603,CUST-012,2025-01-19,Intercity,Palmerston North,495.02,Accepted,2024-12-22
+BKG-01604,CUST-027,2025-06-09,Charter,Wellington,1059.08,Accepted,2025-06-02
+BKG-01605,CUST-087,2025-03-23,Urban Service,Hastings,590.61,Accepted,2025-03-21
+BKG-01606,CUST-053,2025-08-29,School Contract,Wellington,1879.98,Accepted,2025-08-16
+BKG-01607,CUST-009,2025-02-02,Urban Service,Napier,1471.74,Accepted,2025-01-14
+BKG-01608,CUST-009,2025-04-23,Urban Service,Hastings,1659.94,Accepted,2025-04-01
+BKG-01609,CUST-069,2025-05-17,School Contract,Hastings,2057.4,Accepted,2025-05-14
+BKG-01610,CUST-070,2025-02-10,Corporate Transfer,Hastings,1465.51,Declined,2025-01-07
+BKG-01611,CUST-014,2025-06-16,School Contract,Hastings,822.52,Accepted,2025-05-22
+BKG-01612,CUST-082,2025-06-03,Urban Service,Napier,2321.47,Accepted,2025-05-09
+BKG-01613,CUST-016,2025-11-26,Charter,Napier,1522.92,Declined,2025-10-30
+BKG-01614,CUST-001,2025-09-21,Intercity,Palmerston North,2213.23,Declined,2025-08-25
+BKG-01615,CUST-069,2025-07-24,School Contract,Napier,891.61,Accepted,2025-07-17
+BKG-01616,CUST-039,2025-07-31,Corporate Transfer,Hastings,2206.68,Accepted,2025-07-23
+BKG-01617,CUST-052,2025-05-06,Urban Service,Palmerston North,615.65,Pending,2025-04-18
+BKG-01618,CUST-032,2025-09-27,Intercity,Palmerston North,1637.96,Accepted,2025-09-16
+BKG-01619,CUST-032,2025-01-25,Corporate Transfer,Wellington,1731.5,Pending,2025-01-03
+BKG-01620,CUST-082,2025-07-30,Corporate Transfer,Wellington,2442.82,Pending,2025-06-26
+BKG-01621,CUST-038,2025-10-09,Corporate Transfer,Wellington,1643.45,Declined,2025-10-05
+BKG-01622,CUST-034,2025-10-28,School Contract,Wellington,501.49,Accepted,2025-10-09
+BKG-01623,CUST-074,2025-08-24,Urban Service,Napier,557.62,Declined,2025-08-16
+BKG-01624,CUST-067,2025-03-19,School Contract,Napier,1814.36,Accepted,2025-03-03
+BKG-01625,CUST-009,2025-11-18,Urban Service,Hastings,1830.72,Accepted,2025-10-19
+BKG-01626,CUST-038,2025-09-03,Urban Service,Napier,453.15,Declined,2025-08-24
+BKG-01627,CUST-037,2025-06-11,Charter,Wellington,192.63,Accepted,2025-05-29
+BKG-01628,CUST-046,2025-04-16,Intercity,Wellington,1761.89,Declined,2025-03-23
+BKG-01629,CUST-088,2025-09-04,Corporate Transfer,Napier,1294.76,Accepted,2025-08-23
+BKG-01630,CUST-036,2025-12-07,Charter,Hastings,999.35,Accepted,2025-11-11
+BKG-01631,CUST-014,2025-06-01,Intercity,Hastings,1480.78,Accepted,2025-05-30
+BKG-01632,CUST-079,2025-06-30,Urban Service,Wellington,1644.81,Accepted,2025-06-11
+BKG-01633,CUST-049,2025-08-10,Intercity,Wellington,1017.36,Accepted,2025-07-14
+BKG-01634,CUST-029,2025-03-23,Urban Service,Wellington,1946.16,Accepted,2025-03-07
+BKG-01635,CUST-075,2025-07-08,Urban Service,Hastings,2725.59,Declined,2025-06-12
+BKG-01636,CUST-033,2025-05-10,Charter,Napier,551.02,Declined,2025-04-25
+BKG-01637,CUST-037,2025-07-05,School Contract,Hastings,1698.14,Accepted,2025-06-25
+BKG-01638,CUST-038,2025-08-20,Urban Service,Palmerston North,704.15,Declined,2025-08-07
+BKG-01639,CUST-065,2025-01-26,Charter,Wellington,1146.16,Pending,2024-12-29
+BKG-01640,CUST-067,2025-02-05,School Contract,Palmerston North,1115.6,Declined,2025-01-26
+BKG-01641,CUST-077,2025-08-08,Corporate Transfer,Palmerston North,650.44,Accepted,2025-07-08
+BKG-01642,CUST-084,2025-09-04,Corporate Transfer,Napier,1809.12,Declined,2025-08-03
+BKG-01643,CUST-016,2025-12-01,School Contract,Palmerston North,1747.95,Accepted,2025-11-12
+BKG-01644,CUST-040,2025-02-17,Corporate Transfer,Napier,1141.37,Accepted,2025-02-15
+BKG-01645,CUST-077,2025-09-22,Corporate Transfer,Hastings,1481.23,Accepted,2025-09-06
+BKG-01646,CUST-026,2025-04-17,School Contract,Napier,1121.18,Pending,2025-03-14
+BKG-01647,CUST-067,2025-09-05,Urban Service,Wellington,2019.09,Accepted,2025-08-29
+BKG-01648,CUST-025,2025-03-08,Corporate Transfer,Hastings,1322.45,Accepted,2025-02-18
+BKG-01649,CUST-048,2025-02-17,Intercity,Hastings,1604.03,Accepted,2025-01-20
+BKG-01650,CUST-086,2025-09-15,Intercity,Hastings,1113.89,Pending,2025-09-06
+BKG-01651,CUST-049,2025-11-24,Corporate Transfer,Napier,975.3,Accepted,2025-11-05
+BKG-01652,CUST-026,2025-07-23,School Contract,Palmerston North,1570.95,Accepted,2025-06-29
+BKG-01653,CUST-053,2025-10-10,Corporate Transfer,Wellington,412.89,Declined,2025-09-27
+BKG-01654,CUST-063,2025-11-29,School Contract,Hastings,994.53,Accepted,2025-11-11
+BKG-01655,CUST-019,2025-01-27,Charter,Wellington,2396.28,Accepted,2024-12-25
+BKG-01656,CUST-089,2025-01-01,Charter,Napier,1478.93,Accepted,2024-12-20
+BKG-01657,CUST-068,2025-03-11,Intercity,Palmerston North,1550.8,Declined,2025-03-01
+BKG-01658,CUST-064,2025-12-13,Charter,Hastings,617.38,Declined,2025-11-15
+BKG-01659,CUST-047,2025-06-20,Charter,Palmerston North,1816.91,Pending,2025-06-12
+BKG-01660,CUST-018,2025-11-24,Charter,Wellington,2324.15,Accepted,2025-11-07
+BKG-01661,CUST-077,2025-02-19,Urban Service,Hastings,957.59,Accepted,2025-02-05
+BKG-01662,CUST-005,2025-05-20,Corporate Transfer,Napier,1548.84,Pending,2025-05-05
+BKG-01663,CUST-073,2025-09-19,Urban Service,Wellington,2286.19,Declined,2025-09-01
+BKG-01664,CUST-052,2025-05-28,School Contract,Napier,2113.42,Accepted,2025-05-08
+BKG-01665,CUST-023,2025-06-16,Charter,Palmerston North,1488.82,Declined,2025-06-01
+BKG-01666,CUST-061,2025-09-09,Urban Service,Wellington,878.12,Declined,2025-08-11
+BKG-01667,CUST-009,2025-11-10,School Contract,Wellington,2408.31,Accepted,2025-10-24
+BKG-01668,CUST-036,2025-01-10,Urban Service,Palmerston North,2782.17,Accepted,2025-01-04
+BKG-01669,CUST-048,2025-06-07,School Contract,Napier,1430.5,Declined,2025-05-13
+BKG-01670,CUST-074,2025-09-09,Charter,Palmerston North,2965.38,Accepted,2025-08-07
+BKG-01671,CUST-057,2025-09-08,Urban Service,Hastings,777.26,Pending,2025-08-28
+BKG-01672,CUST-045,2025-06-30,School Contract,Wellington,410.08,Accepted,2025-06-08
+BKG-01673,CUST-025,2025-01-27,School Contract,Napier,2085.72,Accepted,2024-12-31
+BKG-01674,CUST-075,2025-12-01,Urban Service,Hastings,688.03,Accepted,2025-11-12
+BKG-01675,CUST-040,2025-03-10,Corporate Transfer,Wellington,449.84,Declined,2025-02-09
+BKG-01676,CUST-047,2025-07-02,Corporate Transfer,Napier,465.33,Accepted,2025-06-24
+BKG-01677,CUST-054,2025-06-10,Intercity,Palmerston North,1829.84,Declined,2025-05-21
+BKG-01678,CUST-073,2025-01-16,School Contract,Wellington,268.61,Accepted,2024-12-29
+BKG-01679,CUST-022,2025-11-02,Charter,Napier,1537.61,Accepted,2025-10-07
+BKG-01680,CUST-039,2025-03-25,Intercity,Hastings,832.96,Pending,2025-03-14
+BKG-01681,CUST-048,2025-05-03,Corporate Transfer,Palmerston North,1046.89,Accepted,2025-04-01
+BKG-01682,CUST-024,2025-02-03,Intercity,Napier,693.5,Accepted,2025-01-05
+BKG-01683,CUST-075,2025-09-18,Corporate Transfer,Hastings,1289.69,Accepted,2025-08-26
+BKG-01684,CUST-075,2025-04-14,Charter,Wellington,706.52,Declined,2025-03-13
+BKG-01685,CUST-042,2025-10-04,Intercity,Wellington,2683.64,Accepted,2025-10-02
+BKG-01686,CUST-090,2025-10-03,Charter,Hastings,1649.15,Pending,2025-09-23
+BKG-01687,CUST-079,2025-08-22,Urban Service,Napier,2511.74,Declined,2025-07-20
+BKG-01688,CUST-047,2025-09-30,Corporate Transfer,Wellington,308.43,Accepted,2025-09-08
+BKG-01689,CUST-089,2025-10-10,Charter,Napier,2577.93,Accepted,2025-09-06
+BKG-01690,CUST-019,2025-04-12,School Contract,Hastings,2263.67,Declined,2025-04-07
+BKG-01691,CUST-050,2025-04-01,Corporate Transfer,Napier,922.22,Accepted,2025-03-11
+BKG-01692,CUST-024,2025-09-16,Charter,Hastings,2530.46,Accepted,2025-08-15
+BKG-01693,CUST-027,2025-03-04,Charter,Hastings,1574.32,Accepted,2025-02-13
+BKG-01694,CUST-022,2025-12-06,Corporate Transfer,Hastings,825.83,Accepted,2025-11-04
+BKG-01695,CUST-005,2025-10-02,Corporate Transfer,Wellington,415.03,Accepted,2025-09-19
+BKG-01696,CUST-031,2025-11-03,Intercity,Wellington,1579.07,Accepted,2025-10-22
+BKG-01697,CUST-046,2025-08-12,School Contract,Palmerston North,1584.59,Accepted,2025-07-22
+BKG-01698,CUST-013,2025-08-12,Urban Service,Hastings,2003.36,Pending,2025-07-10
+BKG-01699,CUST-015,2025-04-02,Charter,Wellington,1605.24,Accepted,2025-03-25
+BKG-01700,CUST-074,2025-10-31,Corporate Transfer,Wellington,1081.69,Accepted,2025-10-27
+BKG-01701,CUST-079,2025-05-29,Urban Service,Palmerston North,1365.24,Accepted,2025-05-12
+BKG-01702,CUST-003,2025-02-28,Charter,Wellington,2200.58,Accepted,2025-01-28
+BKG-01703,CUST-028,2025-06-25,Intercity,Palmerston North,946.65,Accepted,2025-06-21
+BKG-01704,CUST-066,2025-07-13,Corporate Transfer,Wellington,2255.37,Accepted,2025-06-26
+BKG-01705,CUST-040,2025-05-02,School Contract,Wellington,1647.26,Accepted,2025-04-16
+BKG-01706,CUST-041,2025-08-19,Urban Service,Hastings,1196.03,Declined,2025-08-11
+BKG-01707,CUST-007,2025-06-10,Corporate Transfer,Napier,994.81,Accepted,2025-05-22
+BKG-01708,CUST-063,2025-03-28,Urban Service,Wellington,969.74,Accepted,2025-03-19
+BKG-01709,CUST-006,2025-07-23,Charter,Wellington,1357.27,Declined,2025-07-03
+BKG-01710,CUST-072,2025-02-11,Intercity,Wellington,940.66,Pending,2025-01-17
+BKG-01711,CUST-069,2025-01-21,School Contract,Palmerston North,1951.41,Accepted,2024-12-29
+BKG-01712,CUST-033,2025-05-22,Intercity,Napier,606.49,Accepted,2025-05-05
+BKG-01713,CUST-034,2025-08-31,Charter,Wellington,449.71,Declined,2025-08-12
+BKG-01714,CUST-044,2025-07-01,Charter,Palmerston North,2410.07,Accepted,2025-06-14
+BKG-01715,CUST-028,2025-08-18,Urban Service,Wellington,2756.39,Accepted,2025-07-29
+BKG-01716,CUST-037,2025-03-04,Corporate Transfer,Hastings,2371.18,Accepted,2025-02-01
+BKG-01717,CUST-057,2025-10-25,Intercity,Wellington,1211.06,Declined,2025-10-01
+BKG-01718,CUST-040,2025-05-15,School Contract,Hastings,1079.21,Declined,2025-04-12
+BKG-01719,CUST-021,2025-07-15,School Contract,Napier,1203.91,Pending,2025-06-27
+BKG-01720,CUST-083,2025-12-26,Intercity,Napier,2093.73,Accepted,2025-11-24
+BKG-01721,CUST-015,2025-08-08,Intercity,Hastings,1833.4,Accepted,2025-07-13
+BKG-01722,CUST-062,2025-05-14,Charter,Palmerston North,1960.69,Declined,2025-04-21
+BKG-01723,CUST-045,2025-08-01,Corporate Transfer,Napier,1827.22,Accepted,2025-07-13
+BKG-01724,CUST-049,2025-09-05,Corporate Transfer,Wellington,747.38,Accepted,2025-08-04
+BKG-01725,CUST-023,2025-03-26,Charter,Wellington,1423.1,Declined,2025-03-07
+BKG-01726,CUST-085,2025-05-20,School Contract,Hastings,369.92,Accepted,2025-05-10
+BKG-01727,CUST-049,2025-04-01,Corporate Transfer,Wellington,1721.56,Declined,2025-03-08
+BKG-01728,CUST-002,2025-05-29,Intercity,Wellington,2461.22,Accepted,2025-05-19
+BKG-01729,CUST-007,2025-06-01,Intercity,Hastings,1015.41,Accepted,2025-05-05
+BKG-01730,CUST-053,2025-11-14,Urban Service,Napier,1716.46,Pending,2025-10-28
+BKG-01731,CUST-002,2025-12-02,Charter,Napier,1245.84,Accepted,2025-11-13
+BKG-01732,CUST-056,2025-08-06,Urban Service,Napier,1778.44,Declined,2025-07-10
+BKG-01733,CUST-068,2025-05-07,Charter,Hastings,808.4,Declined,2025-04-09
+BKG-01734,CUST-017,2025-10-26,Corporate Transfer,Napier,797.28,Accepted,2025-09-27
+BKG-01735,CUST-084,2025-06-26,Corporate Transfer,Wellington,565.94,Accepted,2025-06-24
+BKG-01736,CUST-045,2025-02-15,Charter,Palmerston North,886.22,Declined,2025-01-13
+BKG-01737,CUST-029,2025-03-24,Intercity,Hastings,1864.38,Accepted,2025-03-07
+BKG-01738,CUST-005,2025-04-25,Corporate Transfer,Hastings,1208.97,Accepted,2025-04-09
+BKG-01739,CUST-003,2025-01-29,Urban Service,Palmerston North,2009.44,Accepted,2025-01-11
+BKG-01740,CUST-046,2025-11-25,Intercity,Wellington,2853.6,Accepted,2025-11-21
+BKG-01741,CUST-047,2025-06-23,Corporate Transfer,Hastings,333.74,Accepted,2025-05-23
+BKG-01742,CUST-079,2025-12-21,Corporate Transfer,Palmerston North,2438.86,Accepted,2025-12-19
+BKG-01743,CUST-080,2025-10-29,Corporate Transfer,Wellington,2370.61,Accepted,2025-10-05
+BKG-01744,CUST-016,2025-04-25,Intercity,Napier,830.99,Declined,2025-04-15
+BKG-01745,CUST-064,2025-12-27,Intercity,Palmerston North,517.07,Accepted,2025-11-24
+BKG-01746,CUST-058,2025-02-22,School Contract,Palmerston North,1514.91,Pending,2025-02-18
+BKG-01747,CUST-019,2025-07-28,Corporate Transfer,Palmerston North,227.38,Pending,2025-07-08
+BKG-01748,CUST-037,2025-03-05,Corporate Transfer,Hastings,1051.18,Accepted,2025-02-03
+BKG-01749,CUST-055,2025-05-11,School Contract,Napier,1112.84,Accepted,2025-04-25
+BKG-01750,CUST-002,2025-02-25,School Contract,Palmerston North,1434.73,Accepted,2025-02-02
+BKG-01751,CUST-060,2025-10-13,Intercity,Napier,2283.19,Declined,2025-10-06
+BKG-01752,CUST-036,2025-05-26,Intercity,Napier,1286.77,Pending,2025-05-14
+BKG-01753,CUST-081,2025-09-13,Intercity,Hastings,1437.01,Accepted,2025-09-01
+BKG-01754,CUST-058,2025-04-05,Urban Service,Napier,726.76,Declined,2025-03-18
+BKG-01755,CUST-052,2025-11-02,Urban Service,Wellington,789.01,Accepted,2025-10-06
+BKG-01756,CUST-049,2025-03-13,Intercity,Palmerston North,1342.67,Declined,2025-02-26
+BKG-01757,CUST-019,2025-01-16,Intercity,Wellington,1756.52,Accepted,2025-01-11
+BKG-01758,CUST-089,2025-08-31,Intercity,Napier,2208.88,Accepted,2025-08-13
+BKG-01759,CUST-015,2025-03-11,School Contract,Palmerston North,1303.09,Pending,2025-02-24
+BKG-01760,CUST-058,2025-02-13,School Contract,Hastings,1325.93,Pending,2025-02-11
+BKG-01761,CUST-074,2025-08-17,Corporate Transfer,Napier,814.7,Pending,2025-07-21
+BKG-01762,CUST-022,2025-07-20,School Contract,Wellington,2325.89,Accepted,2025-06-20
+BKG-01763,CUST-087,2025-02-26,School Contract,Palmerston North,1678.41,Accepted,2025-01-25
+BKG-01764,CUST-068,2025-09-09,Intercity,Wellington,1561.36,Pending,2025-08-15
+BKG-01765,CUST-013,2025-03-01,Intercity,Napier,1438.63,Accepted,2025-02-19
+BKG-01766,CUST-074,2025-01-16,School Contract,Hastings,2991.68,Accepted,2024-12-19
+BKG-01767,CUST-001,2025-09-09,Charter,Wellington,1866.07,Declined,2025-08-18
+BKG-01768,CUST-009,2025-10-09,Charter,Palmerston North,2739.17,Accepted,2025-09-28
+BKG-01769,CUST-024,2025-12-02,Charter,Palmerston North,577.48,Accepted,2025-11-24
+BKG-01770,CUST-019,2025-04-27,School Contract,Hastings,2131.08,Accepted,2025-04-10
+BKG-01771,CUST-009,2025-06-21,Urban Service,Napier,987.99,Accepted,2025-06-06
+BKG-01772,CUST-046,2025-05-20,School Contract,Napier,1726.32,Pending,2025-05-06
+BKG-01773,CUST-009,2025-11-02,Corporate Transfer,Hastings,1819.13,Accepted,2025-10-18
+BKG-01774,CUST-002,2025-11-10,Urban Service,Palmerston North,1111.18,Accepted,2025-10-20
+BKG-01775,CUST-085,2025-04-01,School Contract,Napier,1588.98,Accepted,2025-03-10
+BKG-01776,CUST-023,2025-08-20,School Contract,Hastings,800.71,Accepted,2025-08-09
+BKG-01777,CUST-090,2025-12-07,Corporate Transfer,Hastings,925.2,Accepted,2025-11-09
+BKG-01778,CUST-016,2025-12-03,School Contract,Wellington,1665.17,Accepted,2025-11-17
+BKG-01779,CUST-010,2025-11-17,Urban Service,Hastings,435.25,Declined,2025-11-02
+BKG-01780,CUST-087,2025-06-28,School Contract,Hastings,1133.43,Declined,2025-06-17
+BKG-01781,CUST-056,2025-05-31,Charter,Hastings,1735.79,Accepted,2025-05-10
+BKG-01782,CUST-060,2025-10-22,Charter,Wellington,659.8,Accepted,2025-10-11
+BKG-01783,CUST-063,2025-01-16,Urban Service,Wellington,1160.5,Declined,2024-12-24
+BKG-01784,CUST-037,2025-01-30,Corporate Transfer,Palmerston North,2755.69,Accepted,2025-01-12
+BKG-01785,CUST-086,2025-05-21,Urban Service,Napier,252.33,Accepted,2025-05-08
+BKG-01786,CUST-023,2025-04-16,Intercity,Wellington,912.59,Accepted,2025-03-23
+BKG-01787,CUST-056,2025-05-13,School Contract,Wellington,1869.9,Accepted,2025-05-09
+BKG-01788,CUST-048,2025-05-27,Intercity,Palmerston North,907.82,Accepted,2025-04-23
+BKG-01789,CUST-078,2025-06-27,Intercity,Napier,1559.18,Accepted,2025-06-24
+BKG-01790,CUST-040,2025-06-01,Corporate Transfer,Napier,985.57,Accepted,2025-05-22
+BKG-01791,CUST-074,2025-11-28,Urban Service,Hastings,1560.84,Accepted,2025-11-17
+BKG-01792,CUST-004,2025-08-28,Charter,Napier,638.42,Accepted,2025-08-03
+BKG-01793,CUST-021,2025-06-18,Charter,Hastings,1488.47,Accepted,2025-05-30
+BKG-01794,CUST-070,2025-06-17,Corporate Transfer,Wellington,1829.28,Declined,2025-05-23
+BKG-01795,CUST-022,2025-01-07,Urban Service,Palmerston North,1919.56,Accepted,2024-12-19
+BKG-01796,CUST-060,2025-10-13,Corporate Transfer,Hastings,918.85,Pending,2025-09-25
+BKG-01797,CUST-055,2025-11-22,School Contract,Palmerston North,2208.75,Accepted,2025-11-07
+BKG-01798,CUST-079,2025-02-23,Charter,Napier,769.66,Accepted,2025-01-30
+BKG-01799,CUST-013,2025-03-22,Urban Service,Wellington,803.44,Pending,2025-03-20
+BKG-01800,CUST-050,2025-04-18,Charter,Napier,495.74,Pending,2025-03-30

@@ -1,0 +1,121 @@
+source_file,source_row_number,incident_id,incident_date,vehicle_id,depot,incident_category,severity,lost_time_flag,resolution_status
+excel/incident_register.csv,2,INC-0001,2025-02-25,BUS-023,Palmerston North,Health and Safety,Low,No,Under Review
+excel/incident_register.csv,3,INC-0002,2025-07-16,BUS-041,Napier,Vehicle Damage,Medium,No,Open
+excel/incident_register.csv,4,INC-0003,2025-12-09,BUS-027,Palmerston North,Health and Safety,Low,No,Closed
+excel/incident_register.csv,5,INC-0004,2025-05-29,BUS-002,Hastings,Vehicle Damage,Low,Yes,Closed
+excel/incident_register.csv,6,INC-0005,2025-03-22,BUS-002,Hastings,Health and Safety,Medium,No,Open
+excel/incident_register.csv,7,INC-0006,2025-10-17,BUS-003,Palmerston North,Health and Safety,Medium,No,Open
+excel/incident_register.csv,8,INC-0007,2025-08-13,BUS-020,Wellington,Passenger Incident,Medium,Yes,Closed
+excel/incident_register.csv,9,INC-0008,2025-06-02,BUS-001,Napier,Near Miss,High,Yes,Under Review
+excel/incident_register.csv,10,INC-0009,2025-12-18,BUS-015,Palmerston North,Near Miss,Low,No,Under Review
+excel/incident_register.csv,11,INC-0010,2025-07-30,BUS-024,Wellington,Vehicle Damage,Low,Yes,Open
+excel/incident_register.csv,12,INC-0011,2025-09-29,BUS-007,Palmerston North,Near Miss,Medium,No,Closed
+excel/incident_register.csv,13,INC-0012,2025-11-07,BUS-041,Napier,Health and Safety,High,Yes,Open
+excel/incident_register.csv,14,INC-0013,2025-06-04,BUS-015,Palmerston North,Near Miss,Medium,No,Open
+excel/incident_register.csv,15,INC-0014,2025-01-01,BUS-039,Palmerston North,Vehicle Damage,Medium,No,Closed
+excel/incident_register.csv,16,INC-0015,2025-06-17,BUS-011,Palmerston North,Vehicle Damage,High,Yes,Open
+excel/incident_register.csv,17,INC-0016,2025-05-05,BUS-041,Napier,Passenger Incident,Medium,No,Under Review
+excel/incident_register.csv,18,INC-0017,2025-03-02,BUS-015,Palmerston North,Roadside Breakdown,Medium,Yes,Open
+excel/incident_register.csv,19,INC-0018,2025-05-18,BUS-020,Wellington,Passenger Incident,Low,No,Closed
+excel/incident_register.csv,20,INC-0019,2025-09-02,BUS-034,Hastings,Roadside Breakdown,Medium,No,Under Review
+excel/incident_register.csv,21,INC-0020,2025-02-25,BUS-038,Hastings,Health and Safety,High,Yes,Under Review
+excel/incident_register.csv,22,INC-0021,2025-01-27,BUS-026,Hastings,Near Miss,Medium,No,Open
+excel/incident_register.csv,23,INC-0022,2025-05-15,BUS-009,Napier,Near Miss,High,No,Closed
+excel/incident_register.csv,24,INC-0023,2025-04-10,BUS-017,Napier,Passenger Incident,High,No,Under Review
+excel/incident_register.csv,25,INC-0024,2025-11-20,BUS-010,Hastings,Near Miss,High,Yes,Closed
+excel/incident_register.csv,26,INC-0025,2025-02-09,BUS-003,Palmerston North,Vehicle Damage,Low,Yes,Under Review
+excel/incident_register.csv,27,INC-0026,2025-12-09,BUS-001,Napier,Roadside Breakdown,Low,No,Closed
+excel/incident_register.csv,28,INC-0027,2025-10-06,BUS-020,Wellington,Roadside Breakdown,Low,Yes,Under Review
+excel/incident_register.csv,29,INC-0028,2025-11-22,BUS-015,Palmerston North,Roadside Breakdown,High,No,Closed
+excel/incident_register.csv,30,INC-0029,2025-04-24,BUS-017,Napier,Passenger Incident,Low,No,Under Review
+excel/incident_register.csv,31,INC-0030,2025-01-01,BUS-036,Wellington,Vehicle Damage,Low,No,Open
+excel/incident_register.csv,32,INC-0031,2025-10-07,BUS-037,Napier,Vehicle Damage,Medium,Yes,Closed
+excel/incident_register.csv,33,INC-0032,2025-01-28,BUS-037,Napier,Near Miss,Medium,Yes,Closed
+excel/incident_register.csv,34,INC-0033,2025-12-11,BUS-022,Hastings,Vehicle Damage,Medium,No,Open
+excel/incident_register.csv,35,INC-0034,2025-02-18,BUS-019,Palmerston North,Passenger Incident,Low,Yes,Open
+excel/incident_register.csv,36,INC-0035,2025-12-02,BUS-011,Palmerston North,Passenger Incident,Low,Yes,Closed
+excel/incident_register.csv,37,INC-0036,2025-10-06,BUS-010,Hastings,Passenger Incident,Medium,No,Closed
+excel/incident_register.csv,38,INC-0037,2025-05-01,BUS-019,Palmerston North,Passenger Incident,Medium,Yes,Open
+excel/incident_register.csv,39,INC-0038,2025-09-02,BUS-031,Palmerston North,Vehicle Damage,High,Yes,Under Review
+excel/incident_register.csv,40,INC-0039,2025-07-17,BUS-006,Hastings,Roadside Breakdown,Medium,No,Open
+excel/incident_register.csv,41,INC-0040,2025-04-19,BUS-034,Hastings,Vehicle Damage,High,No,Closed
+excel/incident_register.csv,42,INC-0041,2025-08-10,BUS-036,Wellington,Roadside Breakdown,High,Yes,Open
+excel/incident_register.csv,43,INC-0042,2025-04-05,BUS-024,Wellington,Roadside Breakdown,Medium,Yes,Closed
+excel/incident_register.csv,44,INC-0043,2025-11-24,BUS-001,Napier,Vehicle Damage,Medium,Yes,Closed
+excel/incident_register.csv,45,INC-0044,2025-03-12,BUS-008,Wellington,Passenger Incident,High,No,Closed
+excel/incident_register.csv,46,INC-0045,2025-01-11,BUS-011,Palmerston North,Passenger Incident,Low,No,Closed
+excel/incident_register.csv,47,INC-0046,2025-08-25,BUS-009,Napier,Vehicle Damage,Medium,No,Closed
+excel/incident_register.csv,48,INC-0047,2025-09-03,BUS-008,Wellington,Passenger Incident,Low,No,Open
+excel/incident_register.csv,49,INC-0048,2025-06-01,BUS-001,Napier,Vehicle Damage,High,No,Closed
+excel/incident_register.csv,50,INC-0049,2025-05-13,BUS-021,Napier,Health and Safety,Low,No,Under Review
+excel/incident_register.csv,51,INC-0050,2025-11-26,BUS-018,Hastings,Roadside Breakdown,High,Yes,Closed
+excel/incident_register.csv,52,INC-0051,2025-08-18,BUS-036,Wellington,Health and Safety,High,No,Open
+excel/incident_register.csv,53,INC-0052,2025-12-28,BUS-035,Palmerston North,Passenger Incident,Low,Yes,Under Review
+excel/incident_register.csv,54,INC-0053,2025-04-05,BUS-028,Wellington,Roadside Breakdown,Low,Yes,Closed
+excel/incident_register.csv,55,INC-0054,2025-11-04,BUS-042,Hastings,Health and Safety,High,No,Under Review
+excel/incident_register.csv,56,INC-0055,2025-06-30,BUS-040,Wellington,Passenger Incident,High,Yes,Under Review
+excel/incident_register.csv,57,INC-0056,2025-09-13,BUS-023,Palmerston North,Health and Safety,Medium,No,Closed
+excel/incident_register.csv,58,INC-0057,2025-03-05,BUS-041,Napier,Health and Safety,Medium,Yes,Under Review
+excel/incident_register.csv,59,INC-0058,2025-02-24,BUS-035,Palmerston North,Near Miss,Low,Yes,Open
+excel/incident_register.csv,60,INC-0059,2025-10-24,BUS-025,Napier,Health and Safety,Medium,Yes,Closed
+excel/incident_register.csv,61,INC-0060,2025-10-31,BUS-024,Wellington,Vehicle Damage,High,Yes,Open
+excel/incident_register.csv,62,INC-0061,2025-05-07,BUS-004,Wellington,Near Miss,High,No,Closed
+excel/incident_register.csv,63,INC-0062,2025-06-22,BUS-038,Hastings,Vehicle Damage,Medium,No,Open
+excel/incident_register.csv,64,INC-0063,2025-04-04,BUS-014,Hastings,Roadside Breakdown,High,Yes,Closed
+excel/incident_register.csv,65,INC-0064,2025-12-26,BUS-013,Napier,Passenger Incident,High,Yes,Closed
+excel/incident_register.csv,66,INC-0065,2025-10-28,BUS-005,Napier,Vehicle Damage,Low,No,Open
+excel/incident_register.csv,67,INC-0066,2025-10-18,BUS-006,Hastings,Near Miss,High,No,Closed
+excel/incident_register.csv,68,INC-0067,2025-08-13,BUS-036,Wellington,Near Miss,Low,No,Under Review
+excel/incident_register.csv,69,INC-0068,2025-06-01,BUS-008,Wellington,Vehicle Damage,Medium,Yes,Closed
+excel/incident_register.csv,70,INC-0069,2025-03-28,BUS-026,Hastings,Passenger Incident,Medium,No,Closed
+excel/incident_register.csv,71,INC-0070,2025-08-03,BUS-004,Wellington,Passenger Incident,Medium,Yes,Under Review
+excel/incident_register.csv,72,INC-0071,2025-04-13,BUS-024,Wellington,Health and Safety,Low,No,Open
+excel/incident_register.csv,73,INC-0072,2025-09-28,BUS-025,Napier,Health and Safety,High,No,Closed
+excel/incident_register.csv,74,INC-0073,2025-05-02,BUS-009,Napier,Vehicle Damage,Low,No,Closed
+excel/incident_register.csv,75,INC-0074,2025-01-10,BUS-025,Napier,Roadside Breakdown,Low,Yes,Closed
+excel/incident_register.csv,76,INC-0075,2025-11-23,BUS-015,Palmerston North,Roadside Breakdown,Medium,No,Open
+excel/incident_register.csv,77,INC-0076,2025-08-20,BUS-020,Wellington,Health and Safety,Low,No,Open
+excel/incident_register.csv,78,INC-0077,2025-09-20,BUS-038,Hastings,Near Miss,Medium,Yes,Open
+excel/incident_register.csv,79,INC-0078,2025-04-07,BUS-006,Hastings,Vehicle Damage,Low,No,Open
+excel/incident_register.csv,80,INC-0079,2025-03-02,BUS-007,Palmerston North,Roadside Breakdown,Medium,No,Open
+excel/incident_register.csv,81,INC-0080,2025-01-10,BUS-039,Palmerston North,Health and Safety,High,Yes,Closed
+excel/incident_register.csv,82,INC-0081,2025-01-20,BUS-009,Napier,Health and Safety,High,No,Closed
+excel/incident_register.csv,83,INC-0082,2025-01-05,BUS-007,Palmerston North,Vehicle Damage,Low,No,Under Review
+excel/incident_register.csv,84,INC-0083,2025-08-27,BUS-018,Hastings,Roadside Breakdown,Medium,Yes,Closed
+excel/incident_register.csv,85,INC-0084,2025-11-14,BUS-033,Napier,Near Miss,Medium,Yes,Under Review
+excel/incident_register.csv,86,INC-0085,2025-03-29,BUS-019,Palmerston North,Vehicle Damage,Low,No,Closed
+excel/incident_register.csv,87,INC-0086,2025-03-27,BUS-011,Palmerston North,Vehicle Damage,High,Yes,Closed
+excel/incident_register.csv,88,INC-0087,2025-12-25,BUS-018,Hastings,Vehicle Damage,Low,No,Under Review
+excel/incident_register.csv,89,INC-0088,2025-08-10,BUS-010,Hastings,Health and Safety,High,Yes,Open
+excel/incident_register.csv,90,INC-0089,2025-04-30,BUS-013,Napier,Passenger Incident,Medium,No,Open
+excel/incident_register.csv,91,INC-0090,2025-05-03,BUS-012,Wellington,Passenger Incident,Low,Yes,Closed
+excel/incident_register.csv,92,INC-0091,2025-07-21,BUS-035,Palmerston North,Health and Safety,High,No,Open
+excel/incident_register.csv,93,INC-0092,2025-04-22,BUS-031,Palmerston North,Health and Safety,Low,Yes,Closed
+excel/incident_register.csv,94,INC-0093,2025-08-17,BUS-025,Napier,Vehicle Damage,Medium,No,Open
+excel/incident_register.csv,95,INC-0094,2025-11-01,BUS-006,Hastings,Health and Safety,High,No,Closed
+excel/incident_register.csv,96,INC-0095,2025-05-13,BUS-014,Hastings,Roadside Breakdown,High,No,Under Review
+excel/incident_register.csv,97,INC-0096,2025-06-09,BUS-025,Napier,Health and Safety,Medium,No,Open
+excel/incident_register.csv,98,INC-0097,2025-09-24,BUS-015,Palmerston North,Roadside Breakdown,High,No,Closed
+excel/incident_register.csv,99,INC-0098,2025-02-13,BUS-011,Palmerston North,Vehicle Damage,Low,Yes,Under Review
+excel/incident_register.csv,100,INC-0099,2025-04-16,BUS-020,Wellington,Vehicle Damage,Low,No,Under Review
+excel/incident_register.csv,101,INC-0100,2025-03-15,BUS-042,Hastings,Roadside Breakdown,Low,No,Closed
+excel/incident_register.csv,102,INC-0101,2025-05-06,BUS-034,Hastings,Health and Safety,Low,No,Closed
+excel/incident_register.csv,103,INC-0102,2025-10-28,BUS-028,Wellington,Passenger Incident,Medium,Yes,Open
+excel/incident_register.csv,104,INC-0103,2025-10-16,BUS-035,Palmerston North,Vehicle Damage,Medium,No,Closed
+excel/incident_register.csv,105,INC-0104,2025-04-14,BUS-016,Wellington,Passenger Incident,High,No,Open
+excel/incident_register.csv,106,INC-0105,2025-02-23,BUS-003,Palmerston North,Roadside Breakdown,Low,No,Closed
+excel/incident_register.csv,107,INC-0106,2025-07-29,BUS-001,Napier,Near Miss,High,No,Open
+excel/incident_register.csv,108,INC-0107,2025-08-02,BUS-013,Napier,Vehicle Damage,High,Yes,Open
+excel/incident_register.csv,109,INC-0108,2025-04-27,BUS-005,Napier,Health and Safety,High,Yes,Closed
+excel/incident_register.csv,110,INC-0109,2025-09-14,BUS-001,Napier,Roadside Breakdown,Low,No,Open
+excel/incident_register.csv,111,INC-0110,2025-03-27,BUS-039,Palmerston North,Vehicle Damage,High,Yes,Closed
+excel/incident_register.csv,112,INC-0111,2025-05-27,BUS-012,Wellington,Health and Safety,High,No,Open
+excel/incident_register.csv,113,INC-0112,2025-03-09,BUS-013,Napier,Roadside Breakdown,High,No,Closed
+excel/incident_register.csv,114,INC-0113,2025-12-29,BUS-040,Wellington,Passenger Incident,Medium,No,Under Review
+excel/incident_register.csv,115,INC-0114,2025-10-29,BUS-036,Wellington,Passenger Incident,High,Yes,Closed
+excel/incident_register.csv,116,INC-0115,2025-11-11,BUS-036,Wellington,Health and Safety,Medium,No,Open
+excel/incident_register.csv,117,INC-0116,2025-05-26,BUS-016,Wellington,Roadside Breakdown,Low,Yes,Closed
+excel/incident_register.csv,118,INC-0117,2025-10-30,BUS-007,Palmerston North,Near Miss,Low,No,Under Review
+excel/incident_register.csv,119,INC-0118,2025-01-07,BUS-008,Wellington,Passenger Incident,High,Yes,Closed
+excel/incident_register.csv,120,INC-0119,2025-09-05,BUS-013,Napier,Roadside Breakdown,Medium,Yes,Under Review
+excel/incident_register.csv,121,INC-0120,2025-05-17,BUS-028,Wellington,Roadside Breakdown,Low,No,Closed

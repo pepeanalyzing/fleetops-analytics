@@ -1,0 +1,501 @@
+source_file,source_row_number,work_order_id,vehicle_id,depot,opened_date,closed_date,maintenance_type,work_order_status,maintenance_cost_nzd,downtime_days,defect_flag
+ecoachmanager/maintenance_work_orders.csv,2,WO-0001,BUS-036,Wellington,2025-08-23,2025-08-27,Scheduled Service,Awaiting Parts,3147.46,3,No
+ecoachmanager/maintenance_work_orders.csv,3,WO-0002,BUS-009,Napier,2025-10-18,2025-10-24,Tyres,Closed,4709.79,2,Yes
+ecoachmanager/maintenance_work_orders.csv,4,WO-0003,BUS-017,Napier,2025-03-25,2025-04-01,Scheduled Service,Open,2974.75,7,No
+ecoachmanager/maintenance_work_orders.csv,5,WO-0004,BUS-016,Wellington,2025-02-15,2025-02-16,Electrical,Open,1532.78,2,No
+ecoachmanager/maintenance_work_orders.csv,6,WO-0005,BUS-032,Wellington,2025-04-20,2025-04-21,Electrical,Open,2229.1,3,No
+ecoachmanager/maintenance_work_orders.csv,7,WO-0006,BUS-016,Wellington,2025-05-09,2025-05-13,Tyres,Awaiting Parts,4122.89,2,No
+ecoachmanager/maintenance_work_orders.csv,8,WO-0007,BUS-005,Napier,2025-03-19,2025-03-24,Engine,Open,4519.15,7,Yes
+ecoachmanager/maintenance_work_orders.csv,9,WO-0008,BUS-014,Hastings,2025-04-24,2025-04-26,Defect Repair,Open,733.36,0,No
+ecoachmanager/maintenance_work_orders.csv,10,WO-0009,BUS-024,Wellington,2025-07-28,2025-08-01,Tyres,Closed,-450.0,6,No
+ecoachmanager/maintenance_work_orders.csv,11,WO-0010,BUS-035,Palmerston North,2025-04-30,2025-05-02,Electrical,Awaiting Parts,1399.73,5,No
+ecoachmanager/maintenance_work_orders.csv,12,WO-0011,BUS-037,Napier,2025-05-30,2025-06-02,Tyres,Awaiting Parts,2940.67,2,No
+ecoachmanager/maintenance_work_orders.csv,13,WO-0012,BUS-019,Palmerston North,2025-11-29,2025-12-06,Tyres,Awaiting Parts,4853.86,1,No
+ecoachmanager/maintenance_work_orders.csv,14,WO-0013,BUS-035,Palmerston North,2025-12-27,2025-12-27,WOF/COF,Closed,499.08,2,No
+ecoachmanager/maintenance_work_orders.csv,15,WO-0014,BUS-034,Hastings,2025-05-20,2025-05-26,Brakes,Closed,875.4,6,No
+ecoachmanager/maintenance_work_orders.csv,16,WO-0015,BUS-037,Napier,2025-03-08,2025-03-10,Tyres,Closed,1997.9,2,No
+ecoachmanager/maintenance_work_orders.csv,17,WO-0016,BUS-024,Wellington,2025-04-19,2025-04-22,Defect Repair,Closed,3700.56,1,Yes
+ecoachmanager/maintenance_work_orders.csv,18,WO-0017,BUS-022,Hastings,2025-05-04,2025-05-08,Brakes,Awaiting Parts,5401.18,1,Yes
+ecoachmanager/maintenance_work_orders.csv,19,WO-0018,BUS-015,Palmerston North,2025-07-05,2025-07-11,WOF/COF,Awaiting Parts,1889.53,1,Yes
+ecoachmanager/maintenance_work_orders.csv,20,WO-0019,BUS-011,Palmerston North,2025-09-06,2025-09-12,Defect Repair,Closed,1651.94,1,Yes
+ecoachmanager/maintenance_work_orders.csv,21,WO-0020,BUS-020,Palmerston North,2025-01-20,2025-01-25,Defect Repair,Closed,315.31,7,Yes
+ecoachmanager/maintenance_work_orders.csv,22,WO-0021,BUS-004,Wellington,2025-07-29,2025-07-30,Electrical,Closed,3309.56,3,No
+ecoachmanager/maintenance_work_orders.csv,23,WO-0022,BUS-014,Hastings,2025-07-02,2025-07-05,Scheduled Service,Open,3711.69,3,No
+ecoachmanager/maintenance_work_orders.csv,24,WO-0023,BUS-028,Wellington,2025-07-14,2025-07-17,Tyres,Closed,303.83,7,No
+ecoachmanager/maintenance_work_orders.csv,25,WO-0024,BUS-005,Napier,2025-01-31,2025-01-31,Tyres,Closed,490.04,3,Yes
+ecoachmanager/maintenance_work_orders.csv,26,WO-0025,BUS-009,Napier,2025-09-23,2025-09-27,Defect Repair,Awaiting Parts,3316.4,5,Yes
+ecoachmanager/maintenance_work_orders.csv,27,WO-0026,BUS-025,Napier,2025-11-06,2025-11-11,Engine,Open,709.19,5,No
+ecoachmanager/maintenance_work_orders.csv,28,WO-0027,BUS-026,Hastings,2025-03-14,2025-03-21,WOF/COF,Awaiting Parts,721.87,5,Yes
+ecoachmanager/maintenance_work_orders.csv,29,WO-0028,BUS-013,Napier,2025-10-22,2025-10-25,Tyres,Closed,3614.79,5,No
+ecoachmanager/maintenance_work_orders.csv,30,WO-0029,BUS-004,Wellington,2025-09-19,2025-09-20,WOF/COF,Closed,4762.32,6,No
+ecoachmanager/maintenance_work_orders.csv,31,WO-0030,BUS-006,Hastings,2025-10-02,2025-10-08,Brakes,Open,1561.21,4,No
+ecoachmanager/maintenance_work_orders.csv,32,WO-0031,BUS-033,Napier,2025-02-13,2025-02-20,Defect Repair,Open,5171.71,2,No
+ecoachmanager/maintenance_work_orders.csv,33,WO-0032,BUS-019,Palmerston North,2025-11-13,2025-11-20,Brakes,Open,3939.68,7,Yes
+ecoachmanager/maintenance_work_orders.csv,34,WO-0033,BUS-039,Palmerston North,2025-03-23,2025-03-24,Tyres,Closed,1257.77,6,No
+ecoachmanager/maintenance_work_orders.csv,35,WO-0034,BUS-005,Napier,2025-02-03,2025-02-11,Engine,Closed,3517.51,6,No
+ecoachmanager/maintenance_work_orders.csv,36,WO-0035,BUS-014,Hastings,2025-04-05,2025-04-08,Defect Repair,Awaiting Parts,986.68,1,No
+ecoachmanager/maintenance_work_orders.csv,37,WO-0036,BUS-025,Napier,2025-10-06,2025-10-12,Electrical,Closed,5004.78,3,No
+ecoachmanager/maintenance_work_orders.csv,38,WO-0037,BUS-040,Wellington,2025-07-31,2025-08-05,Tyres,Closed,1288.88,2,Yes
+ecoachmanager/maintenance_work_orders.csv,39,WO-0038,BUS-004,Wellington,2025-04-01,2025-04-02,Tyres,Closed,3255.2,5,No
+ecoachmanager/maintenance_work_orders.csv,40,WO-0039,BUS-006,Hastings,2025-03-29,2025-04-03,Defect Repair,Closed,1466.39,5,No
+ecoachmanager/maintenance_work_orders.csv,41,WO-0040,BUS-003,Palmerston North,2025-01-04,2025-01-08,Electrical,Closed,4944.06,5,No
+ecoachmanager/maintenance_work_orders.csv,42,WO-0041,BUS-041,Napier,2025-12-18,2025-12-23,Scheduled Service,Awaiting Parts,3231.59,6,No
+ecoachmanager/maintenance_work_orders.csv,43,WO-0042,BUS-030,Hastings,2025-06-21,2025-06-29,Electrical,Open,827.82,4,Yes
+ecoachmanager/maintenance_work_orders.csv,44,WO-0043,BUS-021,Napier,2025-04-28,2025-04-28,Brakes,Closed,3477.53,1,Yes
+ecoachmanager/maintenance_work_orders.csv,45,WO-0044,BUS-004,Wellington,2025-11-03,2025-11-04,Engine,Open,695.17,0,No
+ecoachmanager/maintenance_work_orders.csv,46,WO-0045,BUS-036,Wellington,2025-12-25,2026-01-02,Brakes,Closed,2788.1,2,Yes
+ecoachmanager/maintenance_work_orders.csv,47,WO-0046,BUS-010,Hastings,2025-09-07,2025-09-14,Scheduled Service,Awaiting Parts,3210.47,2,Yes
+ecoachmanager/maintenance_work_orders.csv,48,WO-0047,BUS-019,Palmerston North,2025-01-30,2025-02-06,WOF/COF,Awaiting Parts,3774.16,7,No
+ecoachmanager/maintenance_work_orders.csv,49,WO-0048,BUS-004,Wellington,2025-06-02,2025-06-05,Tyres,Closed,3072.45,2,No
+ecoachmanager/maintenance_work_orders.csv,50,WO-0049,BUS-001,Napier,2025-06-26,2025-06-27,WOF/COF,Awaiting Parts,1912.21,4,No
+ecoachmanager/maintenance_work_orders.csv,51,WO-0050,BUS-028,Wellington,2025-08-07,2025-08-15,WOF/COF,Awaiting Parts,5066.13,7,No
+ecoachmanager/maintenance_work_orders.csv,52,WO-0051,BUS-019,Palmerston North,2025-11-22,2025-11-29,Engine,Awaiting Parts,2473.15,2,No
+ecoachmanager/maintenance_work_orders.csv,53,WO-0052,BUS-021,Napier,2025-12-16,2025-12-16,WOF/COF,Awaiting Parts,2120.62,0,No
+ecoachmanager/maintenance_work_orders.csv,54,WO-0053,BUS-014,Hastings,2025-06-28,2025-07-06,Defect Repair,Open,5193.44,0,No
+ecoachmanager/maintenance_work_orders.csv,55,WO-0054,BUS-014,Hastings,2025-03-23,2025-03-30,Brakes,Open,1287.53,5,Yes
+ecoachmanager/maintenance_work_orders.csv,56,WO-0055,BUS-016,Wellington,2025-10-04,2025-10-05,Scheduled Service,Open,3206.99,4,No
+ecoachmanager/maintenance_work_orders.csv,57,WO-0056,BUS-021,Napier,2025-10-18,2025-10-26,Scheduled Service,Awaiting Parts,4612.33,0,Yes
+ecoachmanager/maintenance_work_orders.csv,58,WO-0057,BUS-002,Hastings,2025-09-11,2025-09-19,Defect Repair,Closed,3637.15,5,No
+ecoachmanager/maintenance_work_orders.csv,59,WO-0058,BUS-006,Hastings,2025-09-07,2025-09-11,Engine,Awaiting Parts,3312.19,3,No
+ecoachmanager/maintenance_work_orders.csv,60,WO-0059,BUS-039,Palmerston North,2025-05-19,2025-05-27,Defect Repair,Closed,2046.81,1,No
+ecoachmanager/maintenance_work_orders.csv,61,WO-0060,BUS-022,Hastings,2025-04-11,2025-04-16,Scheduled Service,Open,1904.29,6,No
+ecoachmanager/maintenance_work_orders.csv,62,WO-0061,BUS-042,Hastings,2025-04-09,2025-04-10,WOF/COF,Awaiting Parts,979.88,4,No
+ecoachmanager/maintenance_work_orders.csv,63,WO-0062,BUS-007,Palmerston North,2025-12-12,2025-12-17,Brakes,Closed,4298.22,6,No
+ecoachmanager/maintenance_work_orders.csv,64,WO-0063,BUS-001,Napier,2025-02-24,2025-03-02,WOF/COF,Open,4717.47,7,No
+ecoachmanager/maintenance_work_orders.csv,65,WO-0064,BUS-009,Napier,2025-07-22,2025-07-23,Engine,Closed,677.64,7,No
+ecoachmanager/maintenance_work_orders.csv,66,WO-0065,BUS-023,Palmerston North,2025-09-16,2025-09-18,Brakes,Open,1797.46,2,No
+ecoachmanager/maintenance_work_orders.csv,67,WO-0066,BUS-035,Palmerston North,2025-09-24,2025-09-25,Scheduled Service,Awaiting Parts,2145.16,0,No
+ecoachmanager/maintenance_work_orders.csv,68,WO-0067,BUS-022,Hastings,2025-09-26,2025-10-04,Tyres,Closed,432.21,6,No
+ecoachmanager/maintenance_work_orders.csv,69,WO-0068,BUS-031,Palmerston North,2025-02-27,2025-03-01,Scheduled Service,Closed,5328.04,2,No
+ecoachmanager/maintenance_work_orders.csv,70,WO-0069,BUS-038,Hastings,2025-10-05,2025-10-13,Brakes,Awaiting Parts,839.2,0,No
+ecoachmanager/maintenance_work_orders.csv,71,WO-0070,BUS-006,Hastings,2025-06-15,2025-06-18,Engine,Closed,4232.09,1,No
+ecoachmanager/maintenance_work_orders.csv,72,WO-0071,BUS-041,Napier,2025-03-16,2025-03-22,Electrical,Closed,4633.35,0,No
+ecoachmanager/maintenance_work_orders.csv,73,WO-0072,BUS-025,Napier,2025-12-31,2026-01-04,Scheduled Service,Awaiting Parts,3181.41,0,Yes
+ecoachmanager/maintenance_work_orders.csv,74,WO-0073,BUS-015,Palmerston North,2025-03-08,2025-03-14,WOF/COF,Closed,1407.37,5,No
+ecoachmanager/maintenance_work_orders.csv,75,WO-0074,BUS-005,Napier,2025-11-19,2025-11-22,Electrical,Closed,4640.65,1,No
+ecoachmanager/maintenance_work_orders.csv,76,WO-0075,BUS-019,Palmerston North,2025-10-02,2025-10-09,Scheduled Service,Awaiting Parts,3477.84,3,No
+ecoachmanager/maintenance_work_orders.csv,77,WO-0076,BUS-014,Hastings,2025-08-06,2025-08-06,Brakes,Awaiting Parts,4158.82,0,No
+ecoachmanager/maintenance_work_orders.csv,78,WO-0077,BUS-036,Wellington,2025-11-15,2025-11-16,Tyres,Closed,1055.39,1,No
+ecoachmanager/maintenance_work_orders.csv,79,WO-0078,BUS-016,Wellington,2025-02-19,2025-02-20,Scheduled Service,Awaiting Parts,4097.99,6,No
+ecoachmanager/maintenance_work_orders.csv,80,WO-0079,BUS-032,Wellington,2025-05-08,2025-05-11,WOF/COF,Closed,3082.01,1,Yes
+ecoachmanager/maintenance_work_orders.csv,81,WO-0080,BUS-032,Wellington,2025-12-29,2026-01-05,Scheduled Service,Closed,1009.89,1,No
+ecoachmanager/maintenance_work_orders.csv,82,WO-0081,BUS-001,Napier,2025-04-27,2025-04-29,Defect Repair,Awaiting Parts,376.16,6,No
+ecoachmanager/maintenance_work_orders.csv,83,WO-0082,BUS-038,Hastings,2025-12-29,2026-01-02,Electrical,Closed,4145.11,6,No
+ecoachmanager/maintenance_work_orders.csv,84,WO-0083,BUS-009,Napier,2025-09-06,2025-09-09,WOF/COF,Awaiting Parts,1686.01,6,No
+ecoachmanager/maintenance_work_orders.csv,85,WO-0084,BUS-018,Hastings,2025-03-09,2025-03-10,Scheduled Service,Closed,1168.03,3,No
+ecoachmanager/maintenance_work_orders.csv,86,WO-0085,BUS-034,Hastings,2025-04-10,2025-04-13,WOF/COF,Open,2821.21,3,Yes
+ecoachmanager/maintenance_work_orders.csv,87,WO-0086,BUS-011,Palmerston North,2025-01-06,2025-01-06,Electrical,Closed,263.3,5,No
+ecoachmanager/maintenance_work_orders.csv,88,WO-0087,BUS-013,Napier,2025-11-23,2025-11-28,WOF/COF,Closed,3040.69,7,No
+ecoachmanager/maintenance_work_orders.csv,89,WO-0088,BUS-028,Wellington,2025-02-24,2025-03-04,Brakes,Open,2385.02,3,No
+ecoachmanager/maintenance_work_orders.csv,90,WO-0089,BUS-017,Napier,2025-05-11,2025-05-16,Defect Repair,Awaiting Parts,5079.39,3,No
+ecoachmanager/maintenance_work_orders.csv,91,WO-0090,BUS-010,Hastings,2025-01-01,2025-01-02,Scheduled Service,Open,5354.71,0,Yes
+ecoachmanager/maintenance_work_orders.csv,92,WO-0091,BUS-004,Wellington,2025-10-22,2025-10-26,Tyres,Closed,621.91,2,No
+ecoachmanager/maintenance_work_orders.csv,93,WO-0092,BUS-010,Hastings,2025-04-23,2025-04-23,Defect Repair,Closed,385.87,6,No
+ecoachmanager/maintenance_work_orders.csv,94,WO-0093,BUS-031,Palmerston North,2025-10-08,2025-10-15,Brakes,Closed,1611.11,2,No
+ecoachmanager/maintenance_work_orders.csv,95,WO-0094,BUS-024,Wellington,2025-03-13,2025-03-20,Defect Repair,Closed,3530.47,4,Yes
+ecoachmanager/maintenance_work_orders.csv,96,WO-0095,BUS-033,Napier,2025-11-21,2025-11-26,Tyres,Closed,2623.07,7,No
+ecoachmanager/maintenance_work_orders.csv,97,WO-0096,BUS-041,Napier,2025-12-12,2025-12-17,Engine,Closed,2051.03,0,Yes
+ecoachmanager/maintenance_work_orders.csv,98,WO-0097,BUS-004,Wellington,2025-02-18,2025-02-24,Engine,Open,2391.49,7,Yes
+ecoachmanager/maintenance_work_orders.csv,99,WO-0098,BUS-015,Palmerston North,2025-03-08,2025-03-16,Electrical,Awaiting Parts,5125.64,5,No
+ecoachmanager/maintenance_work_orders.csv,100,WO-0099,BUS-032,Wellington,2025-01-08,2025-01-14,Brakes,Awaiting Parts,586.5,1,Yes
+ecoachmanager/maintenance_work_orders.csv,101,WO-0100,BUS-030,Hastings,2025-09-23,2025-09-25,Electrical,Awaiting Parts,4349.01,4,No
+ecoachmanager/maintenance_work_orders.csv,102,WO-0101,BUS-029,Napier,2025-12-10,2025-12-11,Tyres,Open,490.58,4,No
+ecoachmanager/maintenance_work_orders.csv,103,WO-0102,BUS-025,Napier,2025-02-13,2025-02-18,Electrical,Closed,1443.13,1,No
+ecoachmanager/maintenance_work_orders.csv,104,WO-0103,BUS-015,Palmerston North,2025-02-19,2025-02-21,Brakes,Awaiting Parts,1966.16,0,No
+ecoachmanager/maintenance_work_orders.csv,105,WO-0104,BUS-012,Wellington,2025-02-23,2025-02-25,Scheduled Service,Awaiting Parts,2990.11,5,No
+ecoachmanager/maintenance_work_orders.csv,106,WO-0105,BUS-039,Palmerston North,2025-02-14,2025-02-20,Engine,Awaiting Parts,1864.84,3,No
+ecoachmanager/maintenance_work_orders.csv,107,WO-0106,BUS-011,Palmerston North,2025-05-16,2025-05-18,Brakes,Awaiting Parts,1570.59,1,Yes
+ecoachmanager/maintenance_work_orders.csv,108,WO-0107,BUS-040,Wellington,2025-03-24,2025-03-27,Engine,Awaiting Parts,651.19,6,No
+ecoachmanager/maintenance_work_orders.csv,109,WO-0108,BUS-042,Hastings,2025-01-31,2025-02-04,Defect Repair,Closed,3300.9,1,No
+ecoachmanager/maintenance_work_orders.csv,110,WO-0109,BUS-018,Hastings,2025-06-28,2025-07-03,Scheduled Service,Open,1652.75,2,Yes
+ecoachmanager/maintenance_work_orders.csv,111,WO-0110,BUS-021,Napier,2025-03-14,2025-03-15,Tyres,Open,4147.04,5,No
+ecoachmanager/maintenance_work_orders.csv,112,WO-0111,BUS-028,Wellington,2025-12-28,2026-01-01,Tyres,Awaiting Parts,2583.8,7,No
+ecoachmanager/maintenance_work_orders.csv,113,WO-0112,BUS-002,Hastings,2025-08-08,2025-08-10,Tyres,Closed,4811.08,7,No
+ecoachmanager/maintenance_work_orders.csv,114,WO-0113,BUS-003,Palmerston North,2025-09-26,2025-10-04,WOF/COF,Closed,1385.18,7,Yes
+ecoachmanager/maintenance_work_orders.csv,115,WO-0114,BUS-015,Palmerston North,2025-09-04,2025-09-04,WOF/COF,Closed,644.86,7,Yes
+ecoachmanager/maintenance_work_orders.csv,116,WO-0115,BUS-035,Palmerston North,2025-09-14,2025-09-15,Defect Repair,Closed,5420.11,1,No
+ecoachmanager/maintenance_work_orders.csv,117,WO-0116,BUS-034,Hastings,2025-08-14,2025-08-15,WOF/COF,Closed,1173.59,4,No
+ecoachmanager/maintenance_work_orders.csv,118,WO-0117,BUS-022,Hastings,2025-02-27,2025-03-05,WOF/COF,Awaiting Parts,1150.07,1,No
+ecoachmanager/maintenance_work_orders.csv,119,WO-0118,BUS-036,Wellington,2025-11-29,2025-12-03,WOF/COF,Closed,2302.82,7,No
+ecoachmanager/maintenance_work_orders.csv,120,WO-0119,BUS-024,Wellington,2025-09-09,2025-09-09,Scheduled Service,Open,3769.56,5,No
+ecoachmanager/maintenance_work_orders.csv,121,WO-0120,BUS-009,Napier,2025-05-02,2025-05-08,Defect Repair,Open,3571.39,3,Yes
+ecoachmanager/maintenance_work_orders.csv,122,WO-0121,BUS-015,Palmerston North,2025-04-04,2025-04-07,Engine,Awaiting Parts,1316.63,3,No
+ecoachmanager/maintenance_work_orders.csv,123,WO-0122,BUS-012,Wellington,2025-04-21,2025-04-24,Engine,Open,2030.14,2,No
+ecoachmanager/maintenance_work_orders.csv,124,WO-0123,BUS-007,Palmerston North,2025-09-24,2025-09-28,WOF/COF,Closed,2540.72,4,No
+ecoachmanager/maintenance_work_orders.csv,125,WO-0124,BUS-020,Wellington,2025-12-22,2025-12-25,Defect Repair,Awaiting Parts,4224.19,6,Yes
+ecoachmanager/maintenance_work_orders.csv,126,WO-0125,BUS-031,Palmerston North,2025-05-13,2025-05-14,WOF/COF,Open,1685.42,3,No
+ecoachmanager/maintenance_work_orders.csv,127,WO-0126,BUS-002,Hastings,2025-06-29,2025-07-05,Tyres,Closed,4329.96,4,No
+ecoachmanager/maintenance_work_orders.csv,128,WO-0127,BUS-040,Wellington,2025-10-04,2025-10-12,Defect Repair,Closed,437.29,2,Yes
+ecoachmanager/maintenance_work_orders.csv,129,WO-0128,BUS-035,Palmerston North,2025-09-02,2025-09-08,WOF/COF,Awaiting Parts,1780.92,1,Yes
+ecoachmanager/maintenance_work_orders.csv,130,WO-0129,BUS-020,Wellington,2025-01-03,2025-01-03,Defect Repair,Awaiting Parts,3283.69,0,No
+ecoachmanager/maintenance_work_orders.csv,131,WO-0130,BUS-037,Napier,2025-09-28,2025-10-01,Scheduled Service,Closed,921.56,0,No
+ecoachmanager/maintenance_work_orders.csv,132,WO-0131,BUS-039,Palmerston North,2025-06-21,2025-06-25,Defect Repair,Open,4719.14,1,Yes
+ecoachmanager/maintenance_work_orders.csv,133,WO-0132,BUS-002,Hastings,2025-08-01,2025-08-01,Defect Repair,Closed,4413.76,4,No
+ecoachmanager/maintenance_work_orders.csv,134,WO-0133,BUS-032,Wellington,2025-09-23,2025-09-28,Defect Repair,Awaiting Parts,1814.61,4,No
+ecoachmanager/maintenance_work_orders.csv,135,WO-0134,BUS-024,Wellington,2025-06-13,2025-06-15,Electrical,Closed,4861.48,0,No
+ecoachmanager/maintenance_work_orders.csv,136,WO-0135,BUS-002,Hastings,2025-01-21,2025-01-21,Brakes,Awaiting Parts,2269.42,5,No
+ecoachmanager/maintenance_work_orders.csv,137,WO-0136,BUS-024,Wellington,2025-03-23,2025-03-26,WOF/COF,Open,4413.11,4,No
+ecoachmanager/maintenance_work_orders.csv,138,WO-0137,BUS-029,Napier,2025-02-08,2025-02-14,Brakes,Closed,2513.69,4,Yes
+ecoachmanager/maintenance_work_orders.csv,139,WO-0138,BUS-031,Palmerston North,2025-01-16,2025-01-23,WOF/COF,Open,1397.99,2,No
+ecoachmanager/maintenance_work_orders.csv,140,WO-0139,BUS-018,Hastings,2025-09-02,2025-09-03,Tyres,Closed,4707.56,4,No
+ecoachmanager/maintenance_work_orders.csv,141,WO-0140,BUS-006,Hastings,2025-06-19,2025-06-25,Brakes,Open,2548.87,4,No
+ecoachmanager/maintenance_work_orders.csv,142,WO-0141,BUS-019,Palmerston North,2025-07-20,2025-07-22,WOF/COF,Open,3448.69,3,No
+ecoachmanager/maintenance_work_orders.csv,143,WO-0142,BUS-014,Hastings,2025-04-17,2025-04-17,Brakes,Open,3310.07,2,No
+ecoachmanager/maintenance_work_orders.csv,144,WO-0143,BUS-037,Napier,2025-10-19,2025-10-22,WOF/COF,Open,2115.93,4,No
+ecoachmanager/maintenance_work_orders.csv,145,WO-0144,BUS-011,Palmerston North,2025-07-28,2025-08-04,WOF/COF,Closed,3593.86,4,No
+ecoachmanager/maintenance_work_orders.csv,146,WO-0145,BUS-032,Wellington,2025-08-01,2025-08-03,Scheduled Service,Open,2689.72,6,No
+ecoachmanager/maintenance_work_orders.csv,147,WO-0146,BUS-007,Palmerston North,2025-12-18,2025-12-19,Defect Repair,Awaiting Parts,3629.08,7,Yes
+ecoachmanager/maintenance_work_orders.csv,148,WO-0147,BUS-030,Hastings,2025-02-16,2025-02-23,Engine,Open,2382.79,5,No
+ecoachmanager/maintenance_work_orders.csv,149,WO-0148,BUS-012,Wellington,2025-09-10,2025-09-13,WOF/COF,Awaiting Parts,1586.63,5,No
+ecoachmanager/maintenance_work_orders.csv,150,WO-0149,BUS-014,Hastings,2025-08-19,2025-08-23,Engine,Open,4064.63,3,No
+ecoachmanager/maintenance_work_orders.csv,151,WO-0150,BUS-007,Palmerston North,2025-10-29,2025-11-04,Engine,Open,741.6,1,No
+ecoachmanager/maintenance_work_orders.csv,152,WO-0151,BUS-041,Napier,2025-11-27,2025-12-04,Defect Repair,Closed,5172.96,2,No
+ecoachmanager/maintenance_work_orders.csv,153,WO-0152,BUS-028,Wellington,2025-02-03,2025-02-11,Tyres,Closed,2399.4,0,No
+ecoachmanager/maintenance_work_orders.csv,154,WO-0153,BUS-022,Hastings,2025-10-18,2025-10-25,Scheduled Service,Open,1051.86,5,Yes
+ecoachmanager/maintenance_work_orders.csv,155,WO-0154,BUS-019,Palmerston North,2025-05-30,2025-06-05,Scheduled Service,Awaiting Parts,2450.64,0,No
+ecoachmanager/maintenance_work_orders.csv,156,WO-0155,BUS-004,Wellington,2025-12-18,2025-12-22,Tyres,Closed,440.7,0,No
+ecoachmanager/maintenance_work_orders.csv,157,WO-0156,BUS-028,Wellington,2025-02-21,2025-02-24,Electrical,Closed,2428.88,4,No
+ecoachmanager/maintenance_work_orders.csv,158,WO-0157,BUS-006,Hastings,2025-07-20,2025-07-20,Engine,Closed,1819.09,6,No
+ecoachmanager/maintenance_work_orders.csv,159,WO-0158,BUS-021,Napier,2025-03-30,2025-03-31,Defect Repair,Awaiting Parts,2655.07,0,No
+ecoachmanager/maintenance_work_orders.csv,160,WO-0159,BUS-015,Palmerston North,2025-04-10,2025-04-10,Scheduled Service,Closed,4389.46,6,Yes
+ecoachmanager/maintenance_work_orders.csv,161,WO-0160,BUS-027,Palmerston North,2025-12-27,2026-01-04,Tyres,Awaiting Parts,4213.46,0,No
+ecoachmanager/maintenance_work_orders.csv,162,WO-0161,BUS-012,Wellington,2025-10-01,2025-10-03,Tyres,Awaiting Parts,1662.17,2,No
+ecoachmanager/maintenance_work_orders.csv,163,WO-0162,BUS-024,Wellington,2025-10-05,2025-10-12,Electrical,Open,3256.35,4,No
+ecoachmanager/maintenance_work_orders.csv,164,WO-0163,BUS-010,Hastings,2025-12-31,2026-01-06,Scheduled Service,Open,3339.55,7,No
+ecoachmanager/maintenance_work_orders.csv,165,WO-0164,BUS-023,Palmerston North,2025-10-21,2025-10-22,Brakes,Closed,5360.08,0,Yes
+ecoachmanager/maintenance_work_orders.csv,166,WO-0165,BUS-037,Napier,2025-01-23,2025-01-25,Engine,Closed,3926.1,2,Yes
+ecoachmanager/maintenance_work_orders.csv,167,WO-0166,BUS-001,Napier,2025-02-13,2025-02-18,Engine,Awaiting Parts,1113.42,2,No
+ecoachmanager/maintenance_work_orders.csv,168,WO-0167,BUS-009,Napier,2025-07-02,2025-07-05,Brakes,Open,3481.12,3,No
+ecoachmanager/maintenance_work_orders.csv,169,WO-0168,BUS-013,Napier,2025-09-21,2025-09-27,Tyres,Open,3482.63,6,No
+ecoachmanager/maintenance_work_orders.csv,170,WO-0169,BUS-007,Palmerston North,2025-04-16,2025-04-21,Electrical,Closed,3394.81,4,Yes
+ecoachmanager/maintenance_work_orders.csv,171,WO-0170,BUS-032,Wellington,2025-10-19,2025-10-22,Engine,Closed,357.99,6,Yes
+ecoachmanager/maintenance_work_orders.csv,172,WO-0171,BUS-020,Wellington,2025-03-13,2025-03-16,WOF/COF,Closed,2681.68,1,No
+ecoachmanager/maintenance_work_orders.csv,173,WO-0172,BUS-010,Hastings,2025-05-03,2025-05-05,Engine,Awaiting Parts,2394.71,1,No
+ecoachmanager/maintenance_work_orders.csv,174,WO-0173,BUS-019,Palmerston North,2025-08-20,2025-08-27,Defect Repair,Closed,5263.1,2,No
+ecoachmanager/maintenance_work_orders.csv,175,WO-0174,BUS-014,Hastings,2025-05-23,2025-05-28,Electrical,Awaiting Parts,941.6,5,No
+ecoachmanager/maintenance_work_orders.csv,176,WO-0175,BUS-018,Hastings,2025-01-14,2025-01-22,WOF/COF,Closed,2053.51,4,No
+ecoachmanager/maintenance_work_orders.csv,177,WO-0176,BUS-037,Napier,2025-09-04,2025-09-08,Defect Repair,Open,4594.44,0,No
+ecoachmanager/maintenance_work_orders.csv,178,WO-0177,BUS-024,Wellington,2025-01-11,2025-01-17,Scheduled Service,Open,1263.13,4,No
+ecoachmanager/maintenance_work_orders.csv,179,WO-0178,BUS-029,Napier,2025-05-08,2025-05-16,Defect Repair,Awaiting Parts,1846.13,1,No
+ecoachmanager/maintenance_work_orders.csv,180,WO-0179,BUS-037,Napier,2025-07-07,2025-07-12,Tyres,Closed,1598.15,2,Yes
+ecoachmanager/maintenance_work_orders.csv,181,WO-0180,BUS-033,Napier,2025-07-18,2025-07-21,WOF/COF,Open,4664.55,4,No
+ecoachmanager/maintenance_work_orders.csv,182,WO-0181,BUS-007,Palmerston North,2025-06-22,2025-06-27,Scheduled Service,Closed,570.05,1,No
+ecoachmanager/maintenance_work_orders.csv,183,WO-0182,BUS-014,Hastings,2025-02-06,2025-02-07,Engine,Awaiting Parts,4583.92,5,Yes
+ecoachmanager/maintenance_work_orders.csv,184,WO-0183,BUS-021,Napier,2025-01-10,2025-01-13,Defect Repair,Awaiting Parts,3140.94,3,No
+ecoachmanager/maintenance_work_orders.csv,185,WO-0184,BUS-024,Wellington,2025-01-21,2025-01-29,Electrical,Closed,1330.18,3,Yes
+ecoachmanager/maintenance_work_orders.csv,186,WO-0185,BUS-001,Napier,2025-04-20,2025-04-22,Defect Repair,Open,1177.24,2,Yes
+ecoachmanager/maintenance_work_orders.csv,187,WO-0186,BUS-026,Hastings,2025-05-31,2025-05-31,Engine,Open,3898.22,0,Yes
+ecoachmanager/maintenance_work_orders.csv,188,WO-0187,BUS-002,Hastings,2025-03-03,2025-03-03,WOF/COF,Closed,5326.02,6,No
+ecoachmanager/maintenance_work_orders.csv,189,WO-0188,BUS-030,Hastings,2025-03-01,2025-03-02,Defect Repair,Closed,1108.38,0,Yes
+ecoachmanager/maintenance_work_orders.csv,190,WO-0189,BUS-019,Palmerston North,2025-02-14,2025-02-22,WOF/COF,Open,5166.19,3,Yes
+ecoachmanager/maintenance_work_orders.csv,191,WO-0190,BUS-015,Palmerston North,2025-12-18,2025-12-18,WOF/COF,Awaiting Parts,5254.9,3,Yes
+ecoachmanager/maintenance_work_orders.csv,192,WO-0191,BUS-019,Palmerston North,2025-08-16,2025-08-19,Engine,Closed,2600.69,1,No
+ecoachmanager/maintenance_work_orders.csv,193,WO-0192,BUS-014,Hastings,2025-01-12,2025-01-14,Scheduled Service,Open,2316.43,6,No
+ecoachmanager/maintenance_work_orders.csv,194,WO-0193,BUS-041,Napier,2025-08-10,2025-08-15,Engine,Open,5274.05,0,No
+ecoachmanager/maintenance_work_orders.csv,195,WO-0194,BUS-016,Wellington,2025-10-22,2025-10-26,Electrical,Closed,1736.12,7,No
+ecoachmanager/maintenance_work_orders.csv,196,WO-0195,BUS-013,Napier,2025-04-22,2025-04-23,Tyres,Open,3763.51,6,Yes
+ecoachmanager/maintenance_work_orders.csv,197,WO-0196,BUS-005,Napier,2025-11-14,2025-11-15,Brakes,Closed,2876.46,7,Yes
+ecoachmanager/maintenance_work_orders.csv,198,WO-0197,BUS-019,Palmerston North,2025-06-16,2025-06-22,Scheduled Service,Awaiting Parts,3369.94,7,No
+ecoachmanager/maintenance_work_orders.csv,199,WO-0198,BUS-003,Palmerston North,2025-09-24,2025-09-25,Brakes,Awaiting Parts,2174.34,3,No
+ecoachmanager/maintenance_work_orders.csv,200,WO-0199,BUS-018,Hastings,2025-09-12,2025-09-19,Scheduled Service,Awaiting Parts,5220.05,0,No
+ecoachmanager/maintenance_work_orders.csv,201,WO-0200,BUS-038,Hastings,2025-02-08,2025-02-14,Scheduled Service,Closed,603.62,0,No
+ecoachmanager/maintenance_work_orders.csv,202,WO-0201,BUS-008,Wellington,2025-10-11,2025-10-18,Defect Repair,Open,3440.82,2,No
+ecoachmanager/maintenance_work_orders.csv,203,WO-0202,BUS-036,Wellington,2025-10-26,2025-10-30,Engine,Closed,3701.26,6,No
+ecoachmanager/maintenance_work_orders.csv,204,WO-0203,BUS-011,Palmerston North,2025-01-23,2025-01-27,Scheduled Service,Open,251.45,7,Yes
+ecoachmanager/maintenance_work_orders.csv,205,WO-0204,BUS-018,Hastings,2025-12-27,2025-12-31,Defect Repair,Open,1849.0,2,No
+ecoachmanager/maintenance_work_orders.csv,206,WO-0205,BUS-003,Palmerston North,2025-11-22,2025-11-27,Brakes,Closed,4299.68,7,No
+ecoachmanager/maintenance_work_orders.csv,207,WO-0206,BUS-026,Hastings,2025-04-05,2025-04-12,Engine,Closed,465.94,6,No
+ecoachmanager/maintenance_work_orders.csv,208,WO-0207,BUS-025,Napier,2025-09-09,2025-09-11,Electrical,Awaiting Parts,1892.43,1,Yes
+ecoachmanager/maintenance_work_orders.csv,209,WO-0208,BUS-001,Napier,2025-07-24,2025-07-26,WOF/COF,Open,4876.5,3,No
+ecoachmanager/maintenance_work_orders.csv,210,WO-0209,BUS-039,Palmerston North,2025-05-24,2025-05-31,WOF/COF,Awaiting Parts,1960.27,2,Yes
+ecoachmanager/maintenance_work_orders.csv,211,WO-0210,BUS-014,Hastings,2025-09-30,2025-10-06,Brakes,Open,554.41,1,Yes
+ecoachmanager/maintenance_work_orders.csv,212,WO-0211,BUS-015,Palmerston North,2025-08-08,2025-08-13,Tyres,Awaiting Parts,4624.1,2,No
+ecoachmanager/maintenance_work_orders.csv,213,WO-0212,BUS-010,Hastings,2025-07-15,2025-07-23,Brakes,Awaiting Parts,5096.25,4,Yes
+ecoachmanager/maintenance_work_orders.csv,214,WO-0213,BUS-010,Hastings,2025-03-07,2025-03-14,Defect Repair,Closed,1856.54,6,No
+ecoachmanager/maintenance_work_orders.csv,215,WO-0214,BUS-002,Hastings,2025-10-15,2025-10-22,Electrical,Open,5013.56,6,No
+ecoachmanager/maintenance_work_orders.csv,216,WO-0215,BUS-028,Wellington,2025-03-13,2025-03-16,Tyres,Closed,837.65,4,No
+ecoachmanager/maintenance_work_orders.csv,217,WO-0216,BUS-021,Napier,2025-10-28,2025-11-04,Electrical,Closed,1983.59,4,No
+ecoachmanager/maintenance_work_orders.csv,218,WO-0217,BUS-016,Wellington,2025-07-05,2025-07-06,Electrical,Closed,4427.19,1,No
+ecoachmanager/maintenance_work_orders.csv,219,WO-0218,BUS-010,Hastings,2025-01-08,2025-01-08,Brakes,Closed,3609.22,0,No
+ecoachmanager/maintenance_work_orders.csv,220,WO-0219,BUS-041,Napier,2025-03-22,2025-03-23,Tyres,Closed,588.1,3,No
+ecoachmanager/maintenance_work_orders.csv,221,WO-0220,BUS-034,Hastings,2025-04-26,2025-05-01,Tyres,Awaiting Parts,4524.78,2,No
+ecoachmanager/maintenance_work_orders.csv,222,WO-0221,BUS-036,Wellington,2025-08-12,2025-08-19,Brakes,Open,3594.53,0,No
+ecoachmanager/maintenance_work_orders.csv,223,WO-0222,BUS-040,Wellington,2025-02-07,2025-02-10,Tyres,Closed,2907.28,7,No
+ecoachmanager/maintenance_work_orders.csv,224,WO-0223,BUS-036,Wellington,2025-05-17,2025-05-21,Electrical,Awaiting Parts,2241.86,6,Yes
+ecoachmanager/maintenance_work_orders.csv,225,WO-0224,BUS-032,Wellington,2025-03-19,2025-03-19,Engine,Open,2065.72,3,No
+ecoachmanager/maintenance_work_orders.csv,226,WO-0225,BUS-014,Hastings,2025-05-01,2025-05-07,Engine,Open,4137.13,1,Yes
+ecoachmanager/maintenance_work_orders.csv,227,WO-0226,BUS-024,Wellington,2025-12-22,2025-12-28,Brakes,Open,872.63,2,No
+ecoachmanager/maintenance_work_orders.csv,228,WO-0227,BUS-017,Napier,2025-11-25,2025-11-30,Scheduled Service,Closed,5144.26,5,No
+ecoachmanager/maintenance_work_orders.csv,229,WO-0228,BUS-038,Hastings,2025-05-08,2025-05-12,Defect Repair,Open,2998.21,3,No
+ecoachmanager/maintenance_work_orders.csv,230,WO-0229,BUS-030,Hastings,2025-06-21,2025-06-28,Defect Repair,Closed,855.82,5,No
+ecoachmanager/maintenance_work_orders.csv,231,WO-0230,BUS-020,Wellington,2025-05-11,2025-05-16,Brakes,Closed,1615.42,0,No
+ecoachmanager/maintenance_work_orders.csv,232,WO-0231,BUS-037,Napier,2025-10-24,2025-10-31,WOF/COF,Closed,1261.09,1,No
+ecoachmanager/maintenance_work_orders.csv,233,WO-0232,BUS-037,Napier,2025-03-31,2025-04-07,Brakes,Awaiting Parts,1904.28,1,Yes
+ecoachmanager/maintenance_work_orders.csv,234,WO-0233,BUS-005,Napier,2025-01-19,2025-01-26,Brakes,Awaiting Parts,3159.13,3,Yes
+ecoachmanager/maintenance_work_orders.csv,235,WO-0234,BUS-015,Palmerston North,2025-07-06,2025-07-14,Brakes,Closed,1432.21,7,No
+ecoachmanager/maintenance_work_orders.csv,236,WO-0235,BUS-026,Hastings,2025-11-14,2025-11-14,Tyres,Closed,768.08,4,No
+ecoachmanager/maintenance_work_orders.csv,237,WO-0236,BUS-016,Wellington,2025-04-20,2025-04-26,Scheduled Service,Open,2055.97,3,No
+ecoachmanager/maintenance_work_orders.csv,238,WO-0237,BUS-030,Hastings,2025-05-11,2025-05-15,Brakes,Open,1049.17,6,No
+ecoachmanager/maintenance_work_orders.csv,239,WO-0238,BUS-029,Napier,2025-06-01,2025-06-04,Scheduled Service,Awaiting Parts,4676.33,4,No
+ecoachmanager/maintenance_work_orders.csv,240,WO-0239,BUS-027,Palmerston North,2025-01-07,2025-01-12,Scheduled Service,Closed,803.9,6,Yes
+ecoachmanager/maintenance_work_orders.csv,241,WO-0240,BUS-019,Palmerston North,2025-12-26,2025-12-30,Tyres,Closed,2285.13,2,Yes
+ecoachmanager/maintenance_work_orders.csv,242,WO-0241,BUS-040,Wellington,2025-03-07,2025-03-12,Electrical,Open,4583.07,3,No
+ecoachmanager/maintenance_work_orders.csv,243,WO-0242,BUS-019,Palmerston North,2025-06-18,2025-06-19,Electrical,Awaiting Parts,3887.05,2,Yes
+ecoachmanager/maintenance_work_orders.csv,244,WO-0243,BUS-023,Palmerston North,2025-02-13,2025-02-16,Tyres,Closed,1000.32,0,No
+ecoachmanager/maintenance_work_orders.csv,245,WO-0244,BUS-008,Wellington,2025-05-26,2025-06-01,Brakes,Awaiting Parts,3748.79,4,No
+ecoachmanager/maintenance_work_orders.csv,246,WO-0245,BUS-013,Napier,2025-05-03,2025-05-10,Tyres,Closed,3991.37,2,Yes
+ecoachmanager/maintenance_work_orders.csv,247,WO-0246,BUS-031,Palmerston North,2025-09-01,2025-09-04,Scheduled Service,Closed,281.51,4,No
+ecoachmanager/maintenance_work_orders.csv,248,WO-0247,BUS-031,Palmerston North,2025-09-25,2025-09-29,Scheduled Service,Open,309.56,1,No
+ecoachmanager/maintenance_work_orders.csv,249,WO-0248,BUS-017,Napier,2025-01-05,2025-01-07,Electrical,Closed,4547.97,2,No
+ecoachmanager/maintenance_work_orders.csv,250,WO-0249,BUS-003,Palmerston North,2025-08-16,2025-08-19,WOF/COF,Closed,2598.56,1,No
+ecoachmanager/maintenance_work_orders.csv,251,WO-0250,BUS-031,Palmerston North,2025-10-12,2025-10-17,Engine,Open,4348.13,2,No
+ecoachmanager/maintenance_work_orders.csv,252,WO-0251,BUS-010,Hastings,2025-03-08,2025-03-12,WOF/COF,Awaiting Parts,5067.81,6,No
+ecoachmanager/maintenance_work_orders.csv,253,WO-0252,BUS-008,Wellington,2025-06-10,2025-06-16,Defect Repair,Closed,4167.14,6,Yes
+ecoachmanager/maintenance_work_orders.csv,254,WO-0253,BUS-008,Wellington,2025-12-24,2025-12-26,WOF/COF,Awaiting Parts,2799.19,4,No
+ecoachmanager/maintenance_work_orders.csv,255,WO-0254,BUS-041,Napier,2025-01-23,2025-01-25,Engine,Closed,2331.27,1,Yes
+ecoachmanager/maintenance_work_orders.csv,256,WO-0255,BUS-038,Hastings,2025-08-26,2025-09-02,Electrical,Open,3089.05,2,No
+ecoachmanager/maintenance_work_orders.csv,257,WO-0256,BUS-010,Hastings,2025-05-14,2025-05-17,Defect Repair,Awaiting Parts,1448.29,7,Yes
+ecoachmanager/maintenance_work_orders.csv,258,WO-0257,BUS-012,Wellington,2025-01-21,2025-01-23,Engine,Closed,2187.39,1,No
+ecoachmanager/maintenance_work_orders.csv,259,WO-0258,BUS-038,Hastings,2025-12-12,2025-12-15,Electrical,Awaiting Parts,5336.46,7,No
+ecoachmanager/maintenance_work_orders.csv,260,WO-0259,BUS-030,Hastings,2025-10-12,2025-10-18,Engine,Awaiting Parts,2313.03,0,No
+ecoachmanager/maintenance_work_orders.csv,261,WO-0260,BUS-041,Napier,2025-05-26,2025-05-29,Defect Repair,Awaiting Parts,2564.38,0,No
+ecoachmanager/maintenance_work_orders.csv,262,WO-0261,BUS-014,Hastings,2025-05-22,2025-05-29,Defect Repair,Open,560.33,4,No
+ecoachmanager/maintenance_work_orders.csv,263,WO-0262,BUS-006,Hastings,2025-05-08,2025-05-10,Scheduled Service,Closed,440.22,3,No
+ecoachmanager/maintenance_work_orders.csv,264,WO-0263,BUS-042,Hastings,2025-06-16,2025-06-21,Tyres,Open,662.43,7,No
+ecoachmanager/maintenance_work_orders.csv,265,WO-0264,BUS-021,Napier,2025-06-03,2025-06-08,Scheduled Service,Open,4119.37,0,No
+ecoachmanager/maintenance_work_orders.csv,266,WO-0265,BUS-022,Hastings,2025-08-11,2025-08-17,WOF/COF,Awaiting Parts,1069.56,7,No
+ecoachmanager/maintenance_work_orders.csv,267,WO-0266,BUS-014,Hastings,2025-09-17,2025-09-20,WOF/COF,Closed,2723.52,0,No
+ecoachmanager/maintenance_work_orders.csv,268,WO-0267,BUS-035,Palmerston North,2025-12-01,2025-12-04,Electrical,Closed,1772.06,1,Yes
+ecoachmanager/maintenance_work_orders.csv,269,WO-0268,BUS-007,Palmerston North,2025-04-19,2025-04-19,Scheduled Service,Open,322.46,6,Yes
+ecoachmanager/maintenance_work_orders.csv,270,WO-0269,BUS-005,Napier,2025-12-29,2025-12-29,Engine,Closed,1161.32,4,Yes
+ecoachmanager/maintenance_work_orders.csv,271,WO-0270,BUS-033,Napier,2025-10-06,2025-10-08,Brakes,Open,5368.96,2,Yes
+ecoachmanager/maintenance_work_orders.csv,272,WO-0271,BUS-034,Hastings,2025-07-26,2025-07-31,Engine,Closed,3873.62,0,Yes
+ecoachmanager/maintenance_work_orders.csv,273,WO-0272,BUS-023,Palmerston North,2025-08-02,2025-08-02,Brakes,Closed,2996.68,2,No
+ecoachmanager/maintenance_work_orders.csv,274,WO-0273,BUS-029,Napier,2025-12-27,2025-12-31,Brakes,Closed,3249.63,7,No
+ecoachmanager/maintenance_work_orders.csv,275,WO-0274,BUS-021,Napier,2025-08-19,2025-08-27,Brakes,Closed,1951.5,6,No
+ecoachmanager/maintenance_work_orders.csv,276,WO-0275,BUS-003,Palmerston North,2025-12-28,2026-01-02,Engine,Closed,4262.13,5,Yes
+ecoachmanager/maintenance_work_orders.csv,277,WO-0276,BUS-028,Wellington,2025-12-13,2025-12-16,Defect Repair,Awaiting Parts,4988.77,1,No
+ecoachmanager/maintenance_work_orders.csv,278,WO-0277,BUS-010,Hastings,2025-06-24,2025-06-30,Engine,Closed,1930.19,7,No
+ecoachmanager/maintenance_work_orders.csv,279,WO-0278,BUS-028,Wellington,2025-01-26,2025-01-27,WOF/COF,Open,1637.37,1,No
+ecoachmanager/maintenance_work_orders.csv,280,WO-0279,BUS-017,Napier,2025-01-25,2025-01-30,Brakes,Open,1524.5,5,No
+ecoachmanager/maintenance_work_orders.csv,281,WO-0280,BUS-018,Hastings,2025-04-06,2025-04-13,Tyres,Awaiting Parts,2219.33,5,No
+ecoachmanager/maintenance_work_orders.csv,282,WO-0281,BUS-020,Wellington,2025-08-22,2025-08-22,WOF/COF,Open,1810.54,4,No
+ecoachmanager/maintenance_work_orders.csv,283,WO-0282,BUS-026,Hastings,2025-10-02,2025-10-07,Engine,Closed,531.5,2,No
+ecoachmanager/maintenance_work_orders.csv,284,WO-0283,BUS-041,Napier,2025-09-01,2025-09-09,Tyres,Closed,2108.89,1,No
+ecoachmanager/maintenance_work_orders.csv,285,WO-0284,BUS-024,Wellington,2025-10-21,2025-10-23,Tyres,Closed,2762.14,4,No
+ecoachmanager/maintenance_work_orders.csv,286,WO-0285,BUS-022,Hastings,2025-09-03,2025-09-09,Engine,Closed,3091.11,6,No
+ecoachmanager/maintenance_work_orders.csv,287,WO-0286,BUS-018,Hastings,2025-01-25,2025-01-27,Brakes,Open,3074.35,3,Yes
+ecoachmanager/maintenance_work_orders.csv,288,WO-0287,BUS-020,Wellington,2025-11-20,2025-11-25,Electrical,Awaiting Parts,4992.01,2,No
+ecoachmanager/maintenance_work_orders.csv,289,WO-0288,BUS-032,Wellington,2025-07-28,2025-08-03,Brakes,Awaiting Parts,5106.2,4,No
+ecoachmanager/maintenance_work_orders.csv,290,WO-0289,BUS-019,Palmerston North,2025-06-22,2025-06-28,Engine,Closed,3635.12,0,Yes
+ecoachmanager/maintenance_work_orders.csv,291,WO-0290,BUS-005,Napier,2025-08-12,2025-08-17,Engine,Open,2935.23,4,No
+ecoachmanager/maintenance_work_orders.csv,292,WO-0291,BUS-040,Wellington,2025-08-05,2025-08-09,Brakes,Open,4257.77,0,Yes
+ecoachmanager/maintenance_work_orders.csv,293,WO-0292,BUS-013,Napier,2025-01-12,2025-01-19,Electrical,Closed,304.54,5,No
+ecoachmanager/maintenance_work_orders.csv,294,WO-0293,BUS-030,Hastings,2025-11-08,2025-11-08,Tyres,Open,2266.64,4,No
+ecoachmanager/maintenance_work_orders.csv,295,WO-0294,BUS-004,Wellington,2025-10-10,2025-10-16,Brakes,Awaiting Parts,3838.08,3,Yes
+ecoachmanager/maintenance_work_orders.csv,296,WO-0295,BUS-011,Palmerston North,2025-02-21,2025-02-25,Engine,Closed,4313.18,5,No
+ecoachmanager/maintenance_work_orders.csv,297,WO-0296,BUS-024,Wellington,2025-04-28,2025-05-01,Brakes,Closed,3900.1,7,No
+ecoachmanager/maintenance_work_orders.csv,298,WO-0297,BUS-001,Napier,2025-10-22,2025-10-22,Electrical,Open,950.69,3,Yes
+ecoachmanager/maintenance_work_orders.csv,299,WO-0298,BUS-034,Hastings,2025-03-29,2025-03-30,WOF/COF,Awaiting Parts,1750.22,3,No
+ecoachmanager/maintenance_work_orders.csv,300,WO-0299,BUS-004,Wellington,2025-05-10,2025-05-18,Defect Repair,Closed,4793.64,4,No
+ecoachmanager/maintenance_work_orders.csv,301,WO-0300,BUS-040,Wellington,2025-01-16,2025-01-18,Electrical,Closed,924.05,5,No
+ecoachmanager/maintenance_work_orders.csv,302,WO-0301,BUS-009,Napier,2025-05-30,2025-06-04,Brakes,Closed,5288.87,2,No
+ecoachmanager/maintenance_work_orders.csv,303,WO-0302,BUS-006,Hastings,2025-11-07,2025-11-15,WOF/COF,Open,2241.47,0,No
+ecoachmanager/maintenance_work_orders.csv,304,WO-0303,BUS-041,Napier,2025-01-19,2025-01-19,Defect Repair,Open,270.93,7,No
+ecoachmanager/maintenance_work_orders.csv,305,WO-0304,BUS-039,Palmerston North,2025-11-19,2025-11-26,Brakes,Closed,2836.9,0,No
+ecoachmanager/maintenance_work_orders.csv,306,WO-0305,BUS-007,Palmerston North,2025-12-09,2025-12-15,Brakes,Closed,1800.75,3,No
+ecoachmanager/maintenance_work_orders.csv,307,WO-0306,BUS-007,Palmerston North,2025-04-22,2025-04-24,Engine,Closed,307.79,2,No
+ecoachmanager/maintenance_work_orders.csv,308,WO-0307,BUS-011,Palmerston North,2025-06-20,2025-06-20,Brakes,Closed,1369.32,4,No
+ecoachmanager/maintenance_work_orders.csv,309,WO-0308,BUS-009,Napier,2025-05-12,2025-05-19,Tyres,Open,2970.16,0,No
+ecoachmanager/maintenance_work_orders.csv,310,WO-0309,BUS-038,Hastings,2025-01-26,2025-01-29,WOF/COF,Closed,5253.77,6,No
+ecoachmanager/maintenance_work_orders.csv,311,WO-0310,BUS-009,Napier,2025-01-01,2025-01-05,Scheduled Service,Closed,4263.13,3,Yes
+ecoachmanager/maintenance_work_orders.csv,312,WO-0311,BUS-027,Palmerston North,2025-09-13,2025-09-14,WOF/COF,Open,3154.49,3,No
+ecoachmanager/maintenance_work_orders.csv,313,WO-0312,BUS-033,Napier,2025-06-22,2025-06-23,Engine,Open,3807.06,7,Yes
+ecoachmanager/maintenance_work_orders.csv,314,WO-0313,BUS-027,Palmerston North,2025-08-04,2025-08-09,Tyres,Awaiting Parts,4917.06,6,Yes
+ecoachmanager/maintenance_work_orders.csv,315,WO-0314,BUS-034,Hastings,2025-12-19,2025-12-21,Brakes,Closed,3257.95,2,No
+ecoachmanager/maintenance_work_orders.csv,316,WO-0315,BUS-022,Hastings,2025-04-12,2025-04-17,Defect Repair,Closed,5466.92,5,Yes
+ecoachmanager/maintenance_work_orders.csv,317,WO-0316,BUS-020,Wellington,2025-12-16,2025-12-24,WOF/COF,Open,4233.59,6,No
+ecoachmanager/maintenance_work_orders.csv,318,WO-0317,BUS-036,Wellington,2025-11-01,2025-11-04,Scheduled Service,Closed,5081.99,1,Yes
+ecoachmanager/maintenance_work_orders.csv,319,WO-0318,BUS-001,Napier,2025-06-04,2025-06-11,Brakes,Closed,2236.48,4,No
+ecoachmanager/maintenance_work_orders.csv,320,WO-0319,BUS-026,Hastings,2025-02-05,2025-02-06,Scheduled Service,Closed,2005.64,5,No
+ecoachmanager/maintenance_work_orders.csv,321,WO-0320,BUS-009,Napier,2025-05-21,2025-05-26,WOF/COF,Closed,745.81,7,Yes
+ecoachmanager/maintenance_work_orders.csv,322,WO-0321,BUS-016,Wellington,2025-02-26,2025-02-27,Brakes,Awaiting Parts,2350.64,3,No
+ecoachmanager/maintenance_work_orders.csv,323,WO-0322,BUS-031,Palmerston North,2025-01-01,2025-01-07,Brakes,Awaiting Parts,611.96,3,No
+ecoachmanager/maintenance_work_orders.csv,324,WO-0323,BUS-008,Wellington,2025-02-26,2025-03-01,Brakes,Open,4225.85,4,Yes
+ecoachmanager/maintenance_work_orders.csv,325,WO-0324,BUS-031,Palmerston North,2025-09-25,2025-09-27,Scheduled Service,Awaiting Parts,4952.48,2,No
+ecoachmanager/maintenance_work_orders.csv,326,WO-0325,BUS-021,Napier,2025-12-21,2025-12-26,Defect Repair,Open,1961.06,3,Yes
+ecoachmanager/maintenance_work_orders.csv,327,WO-0326,BUS-009,Napier,2025-10-12,2025-10-12,Brakes,Closed,4073.91,6,No
+ecoachmanager/maintenance_work_orders.csv,328,WO-0327,BUS-009,Napier,2025-04-01,2025-04-02,Defect Repair,Closed,4675.39,0,No
+ecoachmanager/maintenance_work_orders.csv,329,WO-0328,BUS-036,Wellington,2025-03-25,2025-03-31,Tyres,Closed,473.0,3,No
+ecoachmanager/maintenance_work_orders.csv,330,WO-0329,BUS-027,Palmerston North,2025-01-12,2025-01-14,Scheduled Service,Awaiting Parts,2632.88,7,No
+ecoachmanager/maintenance_work_orders.csv,331,WO-0330,BUS-039,Palmerston North,2025-08-22,2025-08-30,Electrical,Awaiting Parts,4575.29,2,Yes
+ecoachmanager/maintenance_work_orders.csv,332,WO-0331,BUS-041,Napier,2025-01-13,2025-01-16,Engine,Open,5142.65,3,No
+ecoachmanager/maintenance_work_orders.csv,333,WO-0332,BUS-001,Napier,2025-11-05,2025-11-09,Tyres,Awaiting Parts,4000.0,4,No
+ecoachmanager/maintenance_work_orders.csv,334,WO-0333,BUS-006,Hastings,2025-12-11,2025-12-15,Defect Repair,Awaiting Parts,5458.59,1,Yes
+ecoachmanager/maintenance_work_orders.csv,335,WO-0334,BUS-004,Wellington,2025-01-25,2025-01-29,Engine,Awaiting Parts,5188.28,6,Yes
+ecoachmanager/maintenance_work_orders.csv,336,WO-0335,BUS-006,Hastings,2025-01-23,2025-01-24,Scheduled Service,Closed,4998.23,0,No
+ecoachmanager/maintenance_work_orders.csv,337,WO-0336,BUS-010,Hastings,2025-04-01,2025-04-03,Engine,Awaiting Parts,2253.88,6,No
+ecoachmanager/maintenance_work_orders.csv,338,WO-0337,BUS-016,Wellington,2025-09-03,2025-09-09,Defect Repair,Closed,2976.55,1,No
+ecoachmanager/maintenance_work_orders.csv,339,WO-0338,BUS-006,Hastings,2025-11-01,2025-11-06,Defect Repair,Awaiting Parts,3801.69,3,No
+ecoachmanager/maintenance_work_orders.csv,340,WO-0339,BUS-012,Wellington,2025-08-01,2025-08-06,Scheduled Service,Closed,1302.99,0,No
+ecoachmanager/maintenance_work_orders.csv,341,WO-0340,BUS-008,Wellington,2025-01-20,2025-01-22,Electrical,Awaiting Parts,569.91,5,No
+ecoachmanager/maintenance_work_orders.csv,342,WO-0341,BUS-028,Wellington,2025-03-31,2025-04-08,Scheduled Service,Open,5449.13,5,No
+ecoachmanager/maintenance_work_orders.csv,343,WO-0342,BUS-001,Napier,2025-11-30,2025-12-01,Defect Repair,Closed,1156.82,2,Yes
+ecoachmanager/maintenance_work_orders.csv,344,WO-0343,BUS-030,Hastings,2025-02-27,2025-03-06,Electrical,Closed,2764.06,5,No
+ecoachmanager/maintenance_work_orders.csv,345,WO-0344,BUS-027,Palmerston North,2025-01-10,2025-01-17,Brakes,Closed,987.0,1,No
+ecoachmanager/maintenance_work_orders.csv,346,WO-0345,BUS-038,Hastings,2025-12-04,2025-12-06,Scheduled Service,Open,585.77,0,No
+ecoachmanager/maintenance_work_orders.csv,347,WO-0346,BUS-005,Napier,2025-12-18,2025-12-26,Tyres,Closed,4455.4,0,No
+ecoachmanager/maintenance_work_orders.csv,348,WO-0347,BUS-032,Wellington,2025-11-16,2025-11-22,Electrical,Closed,4029.85,3,No
+ecoachmanager/maintenance_work_orders.csv,349,WO-0348,BUS-015,Palmerston North,2025-09-15,2025-09-20,Scheduled Service,Closed,1829.84,3,No
+ecoachmanager/maintenance_work_orders.csv,350,WO-0349,BUS-005,Napier,2025-10-30,2025-11-01,Scheduled Service,Open,752.52,7,Yes
+ecoachmanager/maintenance_work_orders.csv,351,WO-0350,BUS-005,Napier,2025-12-04,2025-12-11,Scheduled Service,Open,3087.52,7,No
+ecoachmanager/maintenance_work_orders.csv,352,WO-0351,BUS-031,Palmerston North,2025-01-03,2025-01-11,Brakes,Awaiting Parts,4473.78,6,No
+ecoachmanager/maintenance_work_orders.csv,353,WO-0352,BUS-037,Napier,2025-08-05,2025-08-11,Tyres,Closed,1538.51,0,No
+ecoachmanager/maintenance_work_orders.csv,354,WO-0353,BUS-041,Napier,2025-05-03,2025-05-08,WOF/COF,Closed,3942.56,1,Yes
+ecoachmanager/maintenance_work_orders.csv,355,WO-0354,BUS-020,Wellington,2025-07-11,2025-07-15,Electrical,Awaiting Parts,1817.66,6,No
+ecoachmanager/maintenance_work_orders.csv,356,WO-0355,BUS-033,Napier,2025-07-16,2025-07-23,Scheduled Service,Closed,4813.91,1,Yes
+ecoachmanager/maintenance_work_orders.csv,357,WO-0356,BUS-014,Hastings,2025-11-03,2025-11-07,WOF/COF,Closed,4747.9,1,No
+ecoachmanager/maintenance_work_orders.csv,358,WO-0357,BUS-029,Napier,2025-01-03,2025-01-04,Brakes,Open,2311.02,4,No
+ecoachmanager/maintenance_work_orders.csv,359,WO-0358,BUS-028,Wellington,2025-05-02,2025-05-06,Defect Repair,Awaiting Parts,1045.95,4,No
+ecoachmanager/maintenance_work_orders.csv,360,WO-0359,BUS-034,Hastings,2025-03-25,2025-03-29,WOF/COF,Closed,3428.78,4,Yes
+ecoachmanager/maintenance_work_orders.csv,361,WO-0360,BUS-006,Hastings,2025-09-26,2025-10-02,Scheduled Service,Closed,386.31,1,No
+ecoachmanager/maintenance_work_orders.csv,362,WO-0361,BUS-012,Wellington,2025-01-11,2025-01-14,Brakes,Open,1293.11,7,Yes
+ecoachmanager/maintenance_work_orders.csv,363,WO-0362,BUS-010,Hastings,2025-03-20,2025-03-28,Tyres,Closed,4126.58,2,No
+ecoachmanager/maintenance_work_orders.csv,364,WO-0363,BUS-012,Wellington,2025-04-17,2025-04-23,Brakes,Closed,2172.76,4,Yes
+ecoachmanager/maintenance_work_orders.csv,365,WO-0364,BUS-010,Hastings,2025-09-26,2025-09-27,WOF/COF,Awaiting Parts,4434.9,1,No
+ecoachmanager/maintenance_work_orders.csv,366,WO-0365,BUS-003,Palmerston North,2025-03-15,2025-03-15,Electrical,Closed,1087.42,3,No
+ecoachmanager/maintenance_work_orders.csv,367,WO-0366,BUS-012,Wellington,2025-09-30,2025-10-08,Brakes,Open,5089.72,6,No
+ecoachmanager/maintenance_work_orders.csv,368,WO-0367,BUS-011,Palmerston North,2025-12-03,2025-12-07,Brakes,Closed,4043.72,5,No
+ecoachmanager/maintenance_work_orders.csv,369,WO-0368,BUS-005,Napier,2025-01-14,2025-01-22,Engine,Awaiting Parts,705.33,6,Yes
+ecoachmanager/maintenance_work_orders.csv,370,WO-0369,BUS-026,Hastings,2025-05-25,2025-05-26,Tyres,Awaiting Parts,447.86,5,No
+ecoachmanager/maintenance_work_orders.csv,371,WO-0370,BUS-023,Palmerston North,2025-08-30,2025-08-31,Brakes,Closed,2975.47,5,No
+ecoachmanager/maintenance_work_orders.csv,372,WO-0371,BUS-018,Hastings,2025-11-09,2025-11-16,WOF/COF,Closed,2733.1,1,No
+ecoachmanager/maintenance_work_orders.csv,373,WO-0372,BUS-009,Napier,2025-03-05,2025-03-08,WOF/COF,Open,5446.71,7,No
+ecoachmanager/maintenance_work_orders.csv,374,WO-0373,BUS-005,Napier,2025-03-01,2025-03-09,WOF/COF,Closed,2397.36,1,No
+ecoachmanager/maintenance_work_orders.csv,375,WO-0374,BUS-038,Hastings,2025-01-30,2025-02-06,Tyres,Closed,3803.09,3,No
+ecoachmanager/maintenance_work_orders.csv,376,WO-0375,BUS-009,Napier,2025-03-05,2025-03-06,Scheduled Service,Awaiting Parts,3733.62,6,No
+ecoachmanager/maintenance_work_orders.csv,377,WO-0376,BUS-009,Napier,2025-01-15,2025-01-23,WOF/COF,Awaiting Parts,3470.19,3,No
+ecoachmanager/maintenance_work_orders.csv,378,WO-0377,BUS-021,Napier,2025-09-02,2025-09-07,Defect Repair,Closed,4812.37,1,No
+ecoachmanager/maintenance_work_orders.csv,379,WO-0378,BUS-021,Napier,2025-07-06,2025-07-07,Engine,Awaiting Parts,3097.49,5,No
+ecoachmanager/maintenance_work_orders.csv,380,WO-0379,BUS-004,Wellington,2025-11-26,2025-12-02,Electrical,Closed,4010.04,3,No
+ecoachmanager/maintenance_work_orders.csv,381,WO-0380,BUS-038,Hastings,2025-03-27,2025-03-28,Tyres,Closed,4676.35,1,No
+ecoachmanager/maintenance_work_orders.csv,382,WO-0381,BUS-017,Napier,2025-04-18,2025-04-24,Defect Repair,Closed,4166.2,5,Yes
+ecoachmanager/maintenance_work_orders.csv,383,WO-0382,BUS-001,Napier,2025-12-31,2026-01-08,Tyres,Closed,3571.89,4,Yes
+ecoachmanager/maintenance_work_orders.csv,384,WO-0383,BUS-022,Hastings,2025-08-07,2025-08-14,Tyres,Closed,1650.1,2,No
+ecoachmanager/maintenance_work_orders.csv,385,WO-0384,BUS-018,Hastings,2025-07-16,2025-07-17,Scheduled Service,Closed,3724.63,3,No
+ecoachmanager/maintenance_work_orders.csv,386,WO-0385,BUS-036,Wellington,2025-02-12,2025-02-12,Brakes,Open,3697.85,5,No
+ecoachmanager/maintenance_work_orders.csv,387,WO-0386,BUS-037,Napier,2025-10-28,2025-11-01,Electrical,Closed,3709.27,5,Yes
+ecoachmanager/maintenance_work_orders.csv,388,WO-0387,BUS-042,Hastings,2025-07-02,2025-07-09,WOF/COF,Closed,2535.5,4,No
+ecoachmanager/maintenance_work_orders.csv,389,WO-0388,BUS-022,Hastings,2025-02-17,2025-02-18,Brakes,Closed,4026.02,6,No
+ecoachmanager/maintenance_work_orders.csv,390,WO-0389,BUS-005,Napier,2025-09-24,2025-09-24,Tyres,Closed,5423.83,4,No
+ecoachmanager/maintenance_work_orders.csv,391,WO-0390,BUS-002,Hastings,2025-03-27,2025-03-28,Engine,Closed,4293.16,1,No
+ecoachmanager/maintenance_work_orders.csv,392,WO-0391,BUS-013,Napier,2025-03-06,2025-03-12,Engine,Awaiting Parts,5030.5,3,No
+ecoachmanager/maintenance_work_orders.csv,393,WO-0392,BUS-019,Palmerston North,2025-09-18,2025-09-23,WOF/COF,Awaiting Parts,347.69,6,No
+ecoachmanager/maintenance_work_orders.csv,394,WO-0393,BUS-005,Napier,2025-02-27,2025-03-04,Scheduled Service,Awaiting Parts,4558.38,0,Yes
+ecoachmanager/maintenance_work_orders.csv,395,WO-0394,BUS-022,Hastings,2025-03-21,2025-03-22,Scheduled Service,Open,2509.23,6,No
+ecoachmanager/maintenance_work_orders.csv,396,WO-0395,BUS-024,Wellington,2025-10-17,2025-10-22,Engine,Closed,1934.22,5,No
+ecoachmanager/maintenance_work_orders.csv,397,WO-0396,BUS-022,Hastings,2025-06-25,2025-07-01,Defect Repair,Awaiting Parts,5462.81,4,No
+ecoachmanager/maintenance_work_orders.csv,398,WO-0397,BUS-003,Palmerston North,2025-08-22,2025-08-25,Brakes,Open,523.78,1,No
+ecoachmanager/maintenance_work_orders.csv,399,WO-0398,BUS-005,Napier,2025-06-11,2025-06-16,Scheduled Service,Closed,3833.39,7,No
+ecoachmanager/maintenance_work_orders.csv,400,WO-0399,BUS-028,Wellington,2025-07-24,2025-07-29,Tyres,Closed,2199.14,3,No
+ecoachmanager/maintenance_work_orders.csv,401,WO-0400,BUS-021,Napier,2025-12-03,2025-12-05,Engine,Awaiting Parts,2284.75,4,No
+ecoachmanager/maintenance_work_orders.csv,402,WO-0401,BUS-039,Palmerston North,2025-10-18,2025-10-22,Electrical,Open,5010.15,7,No
+ecoachmanager/maintenance_work_orders.csv,403,WO-0402,BUS-038,Hastings,2025-08-01,2025-08-01,Scheduled Service,Closed,3201.12,0,No
+ecoachmanager/maintenance_work_orders.csv,404,WO-0403,BUS-026,Hastings,2025-09-17,2025-09-18,Engine,Closed,4328.93,4,No
+ecoachmanager/maintenance_work_orders.csv,405,WO-0404,BUS-032,Wellington,2025-05-07,2025-05-08,WOF/COF,Closed,3245.29,3,No
+ecoachmanager/maintenance_work_orders.csv,406,WO-0405,BUS-031,Palmerston North,2025-09-10,2025-09-13,Tyres,Closed,4411.71,7,No
+ecoachmanager/maintenance_work_orders.csv,407,WO-0406,BUS-003,Palmerston North,2025-04-26,2025-05-04,Engine,Closed,2928.84,2,No
+ecoachmanager/maintenance_work_orders.csv,408,WO-0407,BUS-024,Wellington,2025-12-09,2025-12-16,Scheduled Service,Closed,1047.92,6,No
+ecoachmanager/maintenance_work_orders.csv,409,WO-0408,BUS-031,Palmerston North,2025-01-08,2025-01-10,Scheduled Service,Closed,3373.62,6,Yes
+ecoachmanager/maintenance_work_orders.csv,410,WO-0409,BUS-003,Palmerston North,2025-12-03,2025-12-06,Tyres,Closed,5279.27,4,No
+ecoachmanager/maintenance_work_orders.csv,411,WO-0410,BUS-014,Hastings,2025-01-25,2025-02-02,Tyres,Awaiting Parts,5161.19,7,No
+ecoachmanager/maintenance_work_orders.csv,412,WO-0411,BUS-039,Palmerston North,2025-07-11,2025-07-11,Defect Repair,Closed,2423.28,3,No
+ecoachmanager/maintenance_work_orders.csv,413,WO-0412,BUS-003,Palmerston North,2025-06-26,2025-06-30,WOF/COF,Awaiting Parts,4826.48,2,No
+ecoachmanager/maintenance_work_orders.csv,414,WO-0413,BUS-030,Hastings,2025-05-21,2025-05-24,WOF/COF,Open,1357.02,6,Yes
+ecoachmanager/maintenance_work_orders.csv,415,WO-0414,BUS-030,Hastings,2025-03-06,2025-03-09,Engine,Closed,2752.57,6,No
+ecoachmanager/maintenance_work_orders.csv,416,WO-0415,BUS-034,Hastings,2025-12-16,2025-12-19,Scheduled Service,Closed,3482.17,1,No
+ecoachmanager/maintenance_work_orders.csv,417,WO-0416,BUS-014,Hastings,2025-11-15,2025-11-17,Defect Repair,Awaiting Parts,725.31,1,No
+ecoachmanager/maintenance_work_orders.csv,418,WO-0417,BUS-001,Napier,2025-08-14,2025-08-19,Scheduled Service,Closed,1129.38,5,No
+ecoachmanager/maintenance_work_orders.csv,419,WO-0418,BUS-018,Hastings,2025-09-24,2025-09-24,Scheduled Service,Closed,4089.97,3,No
+ecoachmanager/maintenance_work_orders.csv,420,WO-0419,BUS-017,Napier,2025-03-15,2025-03-16,Brakes,Awaiting Parts,1974.03,3,No
+ecoachmanager/maintenance_work_orders.csv,421,WO-0420,BUS-025,Napier,2025-09-29,2025-09-30,Brakes,Awaiting Parts,2952.92,6,No
+ecoachmanager/maintenance_work_orders.csv,422,WO-0421,BUS-017,Napier,2025-02-09,2025-02-09,Electrical,Open,2874.25,6,No
+ecoachmanager/maintenance_work_orders.csv,423,WO-0422,BUS-025,Napier,2025-11-26,2025-11-30,Engine,Closed,3592.25,5,No
+ecoachmanager/maintenance_work_orders.csv,424,WO-0423,BUS-018,Hastings,2025-09-12,2025-09-17,Tyres,Awaiting Parts,1015.18,1,No
+ecoachmanager/maintenance_work_orders.csv,425,WO-0424,BUS-023,Palmerston North,2025-02-07,2025-02-14,Scheduled Service,Closed,290.84,0,No
+ecoachmanager/maintenance_work_orders.csv,426,WO-0425,BUS-002,Hastings,2025-06-10,2025-06-11,Engine,Awaiting Parts,3256.19,6,Yes
+ecoachmanager/maintenance_work_orders.csv,427,WO-0426,BUS-018,Hastings,2025-07-14,2025-07-15,WOF/COF,Closed,4887.64,1,No
+ecoachmanager/maintenance_work_orders.csv,428,WO-0427,BUS-013,Napier,2025-01-24,2025-01-25,Electrical,Awaiting Parts,5293.99,0,No
+ecoachmanager/maintenance_work_orders.csv,429,WO-0428,BUS-035,Palmerston North,2025-09-17,2025-09-20,Brakes,Closed,1723.96,1,No
+ecoachmanager/maintenance_work_orders.csv,430,WO-0429,BUS-013,Napier,2025-12-13,2025-12-15,Scheduled Service,Awaiting Parts,2006.8,5,No
+ecoachmanager/maintenance_work_orders.csv,431,WO-0430,BUS-007,Palmerston North,2025-10-26,2025-10-31,Engine,Open,2465.58,1,No
+ecoachmanager/maintenance_work_orders.csv,432,WO-0431,BUS-003,Palmerston North,2025-12-09,2025-12-09,Scheduled Service,Awaiting Parts,5057.39,7,No
+ecoachmanager/maintenance_work_orders.csv,433,WO-0432,BUS-002,Hastings,2025-05-21,2025-05-22,Brakes,Awaiting Parts,3022.65,3,No
+ecoachmanager/maintenance_work_orders.csv,434,WO-0433,BUS-005,Napier,2025-01-17,2025-01-22,Tyres,Awaiting Parts,3322.23,6,Yes
+ecoachmanager/maintenance_work_orders.csv,435,WO-0434,BUS-001,Napier,2025-01-30,2025-02-02,WOF/COF,Closed,337.98,2,No
+ecoachmanager/maintenance_work_orders.csv,436,WO-0435,BUS-020,Wellington,2025-03-31,2025-04-05,Engine,Awaiting Parts,2654.74,7,Yes
+ecoachmanager/maintenance_work_orders.csv,437,WO-0436,BUS-019,Palmerston North,2025-03-31,2025-04-08,WOF/COF,Open,451.84,5,No
+ecoachmanager/maintenance_work_orders.csv,438,WO-0437,BUS-007,Palmerston North,2025-01-10,2025-01-13,Brakes,Closed,2125.18,0,No
+ecoachmanager/maintenance_work_orders.csv,439,WO-0438,BUS-008,Wellington,2025-06-29,2025-07-03,WOF/COF,Closed,3076.14,1,No
+ecoachmanager/maintenance_work_orders.csv,440,WO-0439,BUS-013,Napier,2025-06-04,2025-06-10,Defect Repair,Closed,4484.12,6,No
+ecoachmanager/maintenance_work_orders.csv,441,WO-0440,BUS-001,Napier,2025-03-18,2025-03-25,Electrical,Closed,4737.6,1,No
+ecoachmanager/maintenance_work_orders.csv,442,WO-0441,BUS-032,Wellington,2025-06-01,2025-06-04,Defect Repair,Closed,3978.77,0,No
+ecoachmanager/maintenance_work_orders.csv,443,WO-0442,BUS-022,Hastings,2025-05-31,2025-06-01,Scheduled Service,Awaiting Parts,572.38,2,No
+ecoachmanager/maintenance_work_orders.csv,444,WO-0443,BUS-037,Napier,2025-11-26,2025-11-28,Engine,Awaiting Parts,3338.66,6,Yes
+ecoachmanager/maintenance_work_orders.csv,445,WO-0444,BUS-030,Hastings,2025-06-23,2025-06-27,Electrical,Open,1289.36,5,No
+ecoachmanager/maintenance_work_orders.csv,446,WO-0445,BUS-035,Palmerston North,2025-06-02,2025-06-02,Brakes,Awaiting Parts,2944.04,6,Yes
+ecoachmanager/maintenance_work_orders.csv,447,WO-0446,BUS-024,Wellington,2025-11-04,2025-11-11,Electrical,Open,2499.57,4,Yes
+ecoachmanager/maintenance_work_orders.csv,448,WO-0447,BUS-015,Palmerston North,2025-04-13,2025-04-20,Scheduled Service,Awaiting Parts,1986.49,0,No
+ecoachmanager/maintenance_work_orders.csv,449,WO-0448,BUS-041,Napier,2025-09-12,2025-09-19,Engine,Open,2068.02,5,Yes
+ecoachmanager/maintenance_work_orders.csv,450,WO-0449,BUS-005,Napier,2025-02-09,2025-02-17,Defect Repair,Closed,306.79,0,No
+ecoachmanager/maintenance_work_orders.csv,451,WO-0450,BUS-010,Hastings,2025-05-20,2025-05-21,Brakes,Awaiting Parts,1695.92,7,Yes
+ecoachmanager/maintenance_work_orders.csv,452,WO-0451,BUS-011,Palmerston North,2025-08-18,2025-08-19,Brakes,Awaiting Parts,4580.34,5,No
+ecoachmanager/maintenance_work_orders.csv,453,WO-0452,BUS-013,Napier,2025-09-18,2025-09-21,Brakes,Closed,2739.79,7,No
+ecoachmanager/maintenance_work_orders.csv,454,WO-0453,BUS-034,Hastings,2025-12-09,2025-12-11,Tyres,Awaiting Parts,4367.81,7,No
+ecoachmanager/maintenance_work_orders.csv,455,WO-0454,BUS-001,Napier,2025-03-13,2025-03-21,Engine,Closed,2809.05,6,No
+ecoachmanager/maintenance_work_orders.csv,456,WO-0455,BUS-033,Napier,2025-09-09,2025-09-12,Electrical,Open,4981.02,4,No
+ecoachmanager/maintenance_work_orders.csv,457,WO-0456,BUS-032,Wellington,2025-06-06,2025-06-11,Brakes,Open,4244.51,5,No
+ecoachmanager/maintenance_work_orders.csv,458,WO-0457,BUS-039,Palmerston North,2025-05-01,2025-05-09,Scheduled Service,Open,1654.24,1,No
+ecoachmanager/maintenance_work_orders.csv,459,WO-0458,BUS-004,Wellington,2025-07-30,2025-07-31,Engine,Awaiting Parts,2795.98,5,No
+ecoachmanager/maintenance_work_orders.csv,460,WO-0459,BUS-030,Hastings,2025-11-17,2025-11-23,Brakes,Open,1575.87,7,No
+ecoachmanager/maintenance_work_orders.csv,461,WO-0460,BUS-020,Wellington,2025-02-25,2025-02-25,Scheduled Service,Closed,4824.72,5,No
+ecoachmanager/maintenance_work_orders.csv,462,WO-0461,BUS-026,Hastings,2025-02-14,2025-02-15,Tyres,Open,3797.28,6,No
+ecoachmanager/maintenance_work_orders.csv,463,WO-0462,BUS-041,Napier,2025-07-25,2025-07-27,Scheduled Service,Closed,744.0,5,No
+ecoachmanager/maintenance_work_orders.csv,464,WO-0463,BUS-019,Palmerston North,2025-10-14,2025-10-16,Defect Repair,Closed,5099.86,0,No
+ecoachmanager/maintenance_work_orders.csv,465,WO-0464,BUS-015,Palmerston North,2025-06-16,2025-06-19,Electrical,Closed,4995.37,4,No
+ecoachmanager/maintenance_work_orders.csv,466,WO-0465,BUS-032,Wellington,2025-07-27,2025-07-27,Scheduled Service,Open,721.13,2,No
+ecoachmanager/maintenance_work_orders.csv,467,WO-0466,BUS-001,Napier,2025-08-15,2025-08-19,Brakes,Awaiting Parts,4964.59,7,Yes
+ecoachmanager/maintenance_work_orders.csv,468,WO-0467,BUS-017,Napier,2025-06-17,2025-06-20,WOF/COF,Closed,5087.9,4,No
+ecoachmanager/maintenance_work_orders.csv,469,WO-0468,BUS-029,Napier,2025-02-23,2025-03-03,Defect Repair,Closed,5359.57,4,No
+ecoachmanager/maintenance_work_orders.csv,470,WO-0469,BUS-011,Palmerston North,2025-05-06,2025-05-11,Defect Repair,Closed,3822.0,0,Yes
+ecoachmanager/maintenance_work_orders.csv,471,WO-0470,BUS-007,Palmerston North,2025-04-05,2025-04-07,Defect Repair,Closed,905.98,4,No
+ecoachmanager/maintenance_work_orders.csv,472,WO-0471,BUS-027,Palmerston North,2025-03-23,2025-03-25,Brakes,Closed,2089.54,6,No
+ecoachmanager/maintenance_work_orders.csv,473,WO-0472,BUS-029,Napier,2025-11-04,2025-11-06,Scheduled Service,Closed,1655.06,0,Yes
+ecoachmanager/maintenance_work_orders.csv,474,WO-0473,BUS-014,Hastings,2025-02-03,2025-02-06,Tyres,Closed,3752.26,7,No
+ecoachmanager/maintenance_work_orders.csv,475,WO-0474,BUS-022,Hastings,2025-02-04,2025-02-11,Brakes,Closed,2743.5,4,No
+ecoachmanager/maintenance_work_orders.csv,476,WO-0475,BUS-026,Hastings,2025-06-02,2025-06-09,Tyres,Open,815.99,5,Yes
+ecoachmanager/maintenance_work_orders.csv,477,WO-0476,BUS-032,Wellington,2025-12-02,2025-12-08,Scheduled Service,Closed,1502.27,5,No
+ecoachmanager/maintenance_work_orders.csv,478,WO-0477,BUS-014,Hastings,2025-07-08,2025-07-14,Scheduled Service,Closed,3083.88,6,No
+ecoachmanager/maintenance_work_orders.csv,479,WO-0478,BUS-042,Hastings,2025-07-06,2025-07-14,Defect Repair,Closed,1652.37,1,No
+ecoachmanager/maintenance_work_orders.csv,480,WO-0479,BUS-002,Hastings,2025-02-09,2025-02-13,Tyres,Closed,2680.18,2,Yes
+ecoachmanager/maintenance_work_orders.csv,481,WO-0480,BUS-030,Hastings,2025-07-09,2025-07-11,Scheduled Service,Closed,4095.22,6,No
+ecoachmanager/maintenance_work_orders.csv,482,WO-0481,BUS-037,Napier,2025-12-08,2025-12-08,WOF/COF,Awaiting Parts,1638.18,4,No
+ecoachmanager/maintenance_work_orders.csv,483,WO-0482,BUS-020,Wellington,2025-08-26,2025-09-03,Defect Repair,Closed,406.03,0,No
+ecoachmanager/maintenance_work_orders.csv,484,WO-0483,BUS-028,Wellington,2025-06-09,2025-06-15,Electrical,Open,1014.72,5,No
+ecoachmanager/maintenance_work_orders.csv,485,WO-0484,BUS-009,Napier,2025-06-17,2025-06-21,Scheduled Service,Closed,1529.6,4,Yes
+ecoachmanager/maintenance_work_orders.csv,486,WO-0485,BUS-021,Napier,2025-08-25,2025-08-31,Electrical,Closed,2595.41,6,No
+ecoachmanager/maintenance_work_orders.csv,487,WO-0486,BUS-004,Wellington,2025-11-07,2025-11-09,WOF/COF,Closed,3495.56,7,Yes
+ecoachmanager/maintenance_work_orders.csv,488,WO-0487,BUS-022,Hastings,2025-03-01,2025-03-03,Electrical,Closed,1337.33,2,No
+ecoachmanager/maintenance_work_orders.csv,489,WO-0488,BUS-010,Hastings,2025-10-26,2025-10-31,Tyres,Closed,2071.17,3,No
+ecoachmanager/maintenance_work_orders.csv,490,WO-0489,BUS-003,Palmerston North,2025-03-17,2025-03-23,Brakes,Closed,3960.23,7,No
+ecoachmanager/maintenance_work_orders.csv,491,WO-0490,BUS-013,Napier,2025-04-04,2025-04-08,Scheduled Service,Closed,1179.94,7,No
+ecoachmanager/maintenance_work_orders.csv,492,WO-0491,BUS-015,Palmerston North,2025-01-14,2025-01-20,Engine,Awaiting Parts,5179.17,0,No
+ecoachmanager/maintenance_work_orders.csv,493,WO-0492,BUS-011,Palmerston North,2025-07-11,2025-07-17,Brakes,Closed,5397.56,5,No
+ecoachmanager/maintenance_work_orders.csv,494,WO-0493,BUS-035,Palmerston North,2025-12-03,2025-12-03,WOF/COF,Closed,1987.24,0,No
+ecoachmanager/maintenance_work_orders.csv,495,WO-0494,BUS-016,Wellington,2025-08-08,2025-08-08,WOF/COF,Closed,4319.61,0,Yes
+ecoachmanager/maintenance_work_orders.csv,496,WO-0495,BUS-033,Napier,2025-08-13,2025-08-13,Brakes,Open,4334.03,3,Yes
+ecoachmanager/maintenance_work_orders.csv,497,WO-0496,BUS-005,Napier,2025-06-18,2025-06-19,Tyres,Awaiting Parts,2523.39,4,No
+ecoachmanager/maintenance_work_orders.csv,498,WO-0497,BUS-039,Palmerston North,2025-02-27,2025-03-04,Defect Repair,Open,1697.48,7,No
+ecoachmanager/maintenance_work_orders.csv,499,WO-0498,BUS-011,Palmerston North,2025-05-20,2025-05-21,Scheduled Service,Closed,1892.1,0,No
+ecoachmanager/maintenance_work_orders.csv,500,WO-0499,BUS-014,Hastings,2025-03-03,2025-03-04,Electrical,Closed,611.56,3,No
+ecoachmanager/maintenance_work_orders.csv,501,WO-0500,BUS-042,Hastings,2025-11-15,2025-11-16,Tyres,Closed,2303.42,5,Yes

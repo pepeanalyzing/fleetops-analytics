@@ -1,0 +1,36 @@
+# PURPOSE: Define automated data-quality tests for the FleetOps staging model.
+
+version: 2
+
+models:
+  - name: stg_vehicle_trip_activity
+    description: >
+      Staging model for FleetOps vehicle trip activity.
+      Preserves source records and adds data-quality classifications.
+
+    columns:
+      - name: eroad_trip_id
+        description: Unique identifier for each vehicle trip.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: vehicle_id
+        description: Identifier of the vehicle assigned to the trip.
+        data_tests:
+          - not_null
+
+      - name: trip_date
+        description: Date on which the trip occurred.
+        data_tests:
+          - not_null
+
+      - name: time_quality_status
+        description: Classification of trip time integrity.
+        data_tests:
+          - not_null
+
+      - name: job_reference_status
+        description: Classification of job-reference completeness.
+        data_tests:
+          - not_null

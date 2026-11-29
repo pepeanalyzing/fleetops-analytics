@@ -1,0 +1,76 @@
+source_file,source_row_number,driver_id,driver_name,home_depot,employment_type,licence_class,driver_status
+ecoachmanager/drivers.csv,2,DRV-001,Driver 001,Napier,Full-time,V,Active
+ecoachmanager/drivers.csv,3,DRV-002,Driver 002,Wellington,Full-time,V,Active
+ecoachmanager/drivers.csv,4,DRV-003,Driver 003,Wellington,Casual,P,Active
+ecoachmanager/drivers.csv,5,DRV-004,Driver 004,Wellington,Casual,V,Inactive
+ecoachmanager/drivers.csv,6,DRV-005,Driver 005,Palmerston North,Full-time,P,Inactive
+ecoachmanager/drivers.csv,7,DRV-006,Driver 006,Hastings,Casual,P,Active
+ecoachmanager/drivers.csv,8,DRV-007,Driver 007,Hastings,Part-time,V,Active
+ecoachmanager/drivers.csv,9,DRV-008,Driver 008,Napier,Casual,P,Active
+ecoachmanager/drivers.csv,10,DRV-009,Driver 009,Hastings,Part-time,V,Active
+ecoachmanager/drivers.csv,11,DRV-010,Driver 010,Napier,Full-time,P,Active
+ecoachmanager/drivers.csv,12,DRV-011,Driver 011,Palmerston North,Casual,P,Active
+ecoachmanager/drivers.csv,13,DRV-012,Driver 012,Hastings,Part-time,P,Active
+ecoachmanager/drivers.csv,14,DRV-013,Driver 013,Hastings,Part-time,P,Active
+ecoachmanager/drivers.csv,15,DRV-014,Driver 014,Hastings,Full-time,P,Active
+ecoachmanager/drivers.csv,16,DRV-015,Driver 015,Wellington,Part-time,V,Active
+ecoachmanager/drivers.csv,17,DRV-016,Driver 016,Wellington,Casual,P,Active
+ecoachmanager/drivers.csv,18,DRV-017,Driver 017,Palmerston North,Casual,P,Active
+ecoachmanager/drivers.csv,19,DRV-018,Driver 018,Wellington,Part-time,P,Active
+ecoachmanager/drivers.csv,20,DRV-019,Driver 019,Wellington,Full-time,V,Active
+ecoachmanager/drivers.csv,21,DRV-020,Driver 020,Wellington,Casual,P,Active
+ecoachmanager/drivers.csv,22,DRV-021,Driver 021,Hastings,Casual,V,Inactive
+ecoachmanager/drivers.csv,23,DRV-022,Driver 022,Hastings,Casual,P,Inactive
+ecoachmanager/drivers.csv,24,DRV-023,Driver 023,Palmerston North,Full-time,V,Inactive
+ecoachmanager/drivers.csv,25,DRV-024,Driver 024,Hastings,Casual,P,Active
+ecoachmanager/drivers.csv,26,DRV-025,Driver 025,Palmerston North,Full-time,P,Active
+ecoachmanager/drivers.csv,27,DRV-026,Driver 026,Wellington,Full-time,V,Inactive
+ecoachmanager/drivers.csv,28,DRV-027,Driver 027,Napier,Full-time,P,Inactive
+ecoachmanager/drivers.csv,29,DRV-028,Driver 028,Hastings,Casual,P,Active
+ecoachmanager/drivers.csv,30,DRV-029,Driver 029,Palmerston North,Casual,P,Inactive
+ecoachmanager/drivers.csv,31,DRV-030,Driver 030,Napier,Casual,P,Active
+ecoachmanager/drivers.csv,32,DRV-031,Driver 031,Palmerston North,Part-time,P,Inactive
+ecoachmanager/drivers.csv,33,DRV-032,Driver 032,Palmerston North,Full-time,P,Active
+ecoachmanager/drivers.csv,34,DRV-033,Driver 033,Palmerston North,Full-time,P,Inactive
+ecoachmanager/drivers.csv,35,DRV-034,Driver 034,Wellington,Part-time,V,Active
+ecoachmanager/drivers.csv,36,DRV-035,Driver 035,Napier,Part-time,P,Active
+ecoachmanager/drivers.csv,37,DRV-036,Driver 036,Palmerston North,Part-time,P,Active
+ecoachmanager/drivers.csv,38,DRV-037,Driver 037,Napier,Casual,P,Active
+ecoachmanager/drivers.csv,39,DRV-038,Driver 038,Hastings,Full-time,P,Inactive
+ecoachmanager/drivers.csv,40,DRV-039,Driver 039,Hastings,Casual,P,Active
+ecoachmanager/drivers.csv,41,DRV-040,Driver 040,Napier,Part-time,P,Active
+ecoachmanager/drivers.csv,42,DRV-041,Driver 041,Palmerston North,Full-time,P,Active
+ecoachmanager/drivers.csv,43,DRV-042,Driver 042,Palmerston North,Part-time,V,Active
+ecoachmanager/drivers.csv,44,DRV-043,Driver 043,Hastings,Casual,P,Active
+ecoachmanager/drivers.csv,45,DRV-044,Driver 044,Palmerston North,Part-time,P,Active
+ecoachmanager/drivers.csv,46,DRV-045,Driver 045,Palmerston North,Part-time,V,Active
+ecoachmanager/drivers.csv,47,DRV-046,Driver 046,Hastings,Part-time,V,Inactive
+ecoachmanager/drivers.csv,48,DRV-047,Driver 047,Wellington,Casual,P,Inactive
+ecoachmanager/drivers.csv,49,DRV-048,Driver 048,Wellington,Part-time,P,Active
+ecoachmanager/drivers.csv,50,DRV-049,Driver 049,Hastings,Casual,P,Inactive
+ecoachmanager/drivers.csv,51,DRV-050,Driver 050,Wellington,Casual,P,Active
+ecoachmanager/drivers.csv,52,DRV-051,Driver 051,Napier,Part-time,P,Inactive
+ecoachmanager/drivers.csv,53,DRV-052,Driver 052,Napier,Casual,P,Active
+ecoachmanager/drivers.csv,54,DRV-053,Driver 053,Palmerston North,Full-time,P,Active
+ecoachmanager/drivers.csv,55,DRV-054,Driver 054,Wellington,Full-time,P,Active
+ecoachmanager/drivers.csv,56,DRV-055,Driver 055,Napier,Part-time,P,Active
+ecoachmanager/drivers.csv,57,DRV-056,Driver 056,Hastings,Part-time,P,Active
+ecoachmanager/drivers.csv,58,DRV-057,Driver 057,Wellington,Part-time,P,Active
+ecoachmanager/drivers.csv,59,DRV-058,Driver 058,Wellington,Casual,P,Active
+ecoachmanager/drivers.csv,60,DRV-059,Driver 059,Napier,Part-time,P,Inactive
+ecoachmanager/drivers.csv,61,DRV-060,Driver 060,Palmerston North,Casual,V,Inactive
+ecoachmanager/drivers.csv,62,DRV-061,Driver 061,Hastings,Full-time,P,Active
+ecoachmanager/drivers.csv,63,DRV-062,Driver 062,Hastings,Full-time,P,Active
+ecoachmanager/drivers.csv,64,DRV-063,Driver 063,Palmerston North,Casual,P,Inactive
+ecoachmanager/drivers.csv,65,DRV-064,Driver 064,Hastings,Full-time,P,Inactive
+ecoachmanager/drivers.csv,66,DRV-065,Driver 065,Palmerston North,Full-time,V,Inactive
+ecoachmanager/drivers.csv,67,DRV-066,Driver 066,Palmerston North,Full-time,P,Active
+ecoachmanager/drivers.csv,68,DRV-067,Driver 067,Palmerston North,Full-time,V,Active
+ecoachmanager/drivers.csv,69,DRV-068,Driver 068,Wellington,Full-time,V,Active
+ecoachmanager/drivers.csv,70,DRV-069,Driver 069,Wellington,Part-time,P,Active
+ecoachmanager/drivers.csv,71,DRV-070,Driver 070,Hastings,Part-time,P,Active
+ecoachmanager/drivers.csv,72,DRV-071,Driver 071,Hastings,Casual,P,Active
+ecoachmanager/drivers.csv,73,DRV-072,Driver 072,Wellington,Casual,P,Inactive
+ecoachmanager/drivers.csv,74,DRV-073,Driver 073,Palmerston North,Casual,P,Active
+ecoachmanager/drivers.csv,75,DRV-074,Driver 074,Palmerston North,Part-time,V,Active
+ecoachmanager/drivers.csv,76,DRV-075,Driver 075,Napier,Full-time,P,Active

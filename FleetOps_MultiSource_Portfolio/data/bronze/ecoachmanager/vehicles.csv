@@ -1,0 +1,43 @@
+vehicle_id,registration,vehicle_type,make,model_year,home_depot,seats,fuel_type,status
+BUS-001,NZ1000,Mini Coach,MAN,2016,Napier,20,Diesel,Active
+BUS-002,NZ1001,Mini Coach,Scania,2016,Hastings,25,Diesel,Active
+BUS-003,NZ1002,Urban Bus,Yutong,2016,Palmerston North,53,Diesel,Active
+BUS-004,NZ1003,Urban Bus,Yutong,2019,Wellington,25,Diesel,Active
+BUS-005,NZ1004,Urban Bus,Yutong,2024,Napier,45,Diesel,Active
+BUS-006,NZ1005,Coach,Mercedes-Benz,2018,Hastings,57,Diesel,Active
+BUS-007,NZ1006,Coach,Yutong,2021,Palmerston North,53,Diesel,Active
+BUS-008,NZ1007,Urban Bus,Yutong,2019,Wellington,21,Diesel,Active
+BUS-009,NZ1008,School Bus,Mercedes-Benz,2025,Napier,45,Diesel,Active
+BUS-010,NZ1009,Urban Bus,Scania,2024,Hastings,53,Diesel,Active
+BUS-011,NZ1010,Urban Bus,MAN,2018,Palmerston North,53,Diesel,Active
+BUS-012,NZ1011,Urban Bus,Mercedes-Benz,2018,Wellington,24,Diesel,Active
+BUS-013,NZ1012,Coach,Scania,2015,Napier,45,Diesel,Active
+BUS-014,NZ1013,Urban Bus,Mercedes-Benz,2024,Hastings,57,Diesel,Active
+BUS-015,NZ1014,Coach,Scania,2020,Palmerston North,25,Diesel,Active
+BUS-016,NZ1015,Coach,MAN,2015,Wellington,25,Diesel,Active
+BUS-017,NZ1016,Coach,Scania,2016,Napier,25,Diesel,Active
+BUS-018,NZ1017,Urban Bus,Yutong,2025,Hastings,45,Diesel,Active
+BUS-019,NZ1018,School Bus,Mercedes-Benz,2017,Palmerston North,25,Diesel,Active
+BUS-020,NZ1019,Mini Coach,Mercedes-Benz,2015,Wellington,57,Diesel,Active
+BUS-021,NZ1020,School Bus,Scania,2015,Napier,45,Diesel,Active
+BUS-022,NZ1021,Mini Coach,Yutong,2019,Hastings,45,Diesel,Standby
+BUS-023,NZ1022,Coach,Volvo,2019,Palmerston North,25,Diesel,Active
+BUS-024,NZ1023,Urban Bus,Yutong,2021,Wellington,45,Diesel,Active
+BUS-025,NZ1024,School Bus,Volvo,2024,Napier,53,Diesel,Active
+BUS-026,NZ1025,Urban Bus,MAN,2023,Hastings,57,Diesel,Active
+BUS-027,NZ1026,Mini Coach,Scania,2016,Palmerston North,53,Diesel,Active
+BUS-028,NZ1027,Coach,Volvo,2022,Wellington,21,Diesel,Active
+BUS-029,NZ1028,Coach,Scania,2023,Napier,57,Diesel,Active
+BUS-030,NZ1029,Urban Bus,MAN,2015,Hastings,53,Diesel,Active
+BUS-031,NZ1030,Mini Coach,Scania,2022,Palmerston North,23,Diesel,Standby
+BUS-032,NZ1031,Urban Bus,Mercedes-Benz,2015,Wellington,57,Diesel,Active
+BUS-033,NZ1032,Coach,Scania,2015,Napier,45,Diesel,Active
+BUS-034,NZ1033,Mini Coach,Scania,2021,Hastings,25,Diesel,Active
+BUS-035,NZ1034,Mini Coach,MAN,2021,Palmerston North,53,Diesel,Active
+BUS-036,NZ1035,School Bus,MAN,2020,Wellington,25,Diesel,Active
+BUS-037,NZ1036,School Bus,Yutong,2022,Napier,53,Diesel,Active
+BUS-038,NZ1037,Coach,Yutong,2017,Hastings,22,Diesel,Active
+BUS-039,NZ1038,Urban Bus,MAN,2025,Palmerston North,45,Diesel,Active
+BUS-040,NZ1039,Coach,Volvo,2017,Wellington,45,Diesel,Active
+BUS-041,NZ1040,Coach,Yutong,2017,Napier,45,Diesel,Active
+BUS-042,NZ1041,School Bus,Yutong,2019,Hastings,53,Diesel,Active
