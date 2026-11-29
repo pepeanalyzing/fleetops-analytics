@@ -28,7 +28,7 @@ flowchart TD
     C --> E
     E --> F
     F --> G
-'```
+```
 
 ## 3. Architecture Components
 
