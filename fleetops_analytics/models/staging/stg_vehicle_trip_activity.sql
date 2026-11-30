@@ -8,7 +8,7 @@ WITH source_data AS (
     -- PURPOSE: Load the existing Python-generated Silver CSV.
     SELECT *
     FROM read_csv_auto(
-        'FleetOps_MultiSource_Portfolio/data/silver/eroad/vehicle_trip_activity.csv',
+       '../FleetOps_MultiSource_Portfolio/data/silver/eroad/vehicle_trip_activity.csv',
         header = true
     )
 

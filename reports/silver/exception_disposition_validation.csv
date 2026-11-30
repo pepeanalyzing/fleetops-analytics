@@ -1,0 +1,7 @@
+dataset,field,original_count,exception_count,variance,status
+Fuel Transactions,litres,1,1,0,PASS
+Jobs,planned_distance_km,1,1,0,PASS
+Jobs,scheduled_end,679,679,0,PASS
+Maintenance Work Orders,maintenance_cost_nzd,1,1,0,PASS
+Vehicle Trip Activity,depot,1,1,0,PASS
+Vehicle Trip Activity,distance_km,1,1,0,PASS

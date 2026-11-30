@@ -1,0 +1,10 @@
+check,status,detail
+Silver datasets,PASS,11 CSV datasets found
+Candidate-key validation,PASS,11 of 11 datasets passed
+Referential integrity,PASS,6 of 6 relationships passed
+Source-lineage validation,PASS,11 of 11 datasets passed
+Bronze-to-Silver reconciliation,PASS,Bronze: 12875; Excluded: 4; Silver: 12871
+Duplicate exclusion log,PASS,4 duplicate exclusions recorded
+Data-quality exception report,PASS,684 exceptions recorded
+Exception disposition validation,PASS,6 of 6 categories matched
+Transformation log,PASS,15 log entries found

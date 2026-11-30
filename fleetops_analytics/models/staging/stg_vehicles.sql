@@ -16,6 +16,6 @@ SELECT
     status
 
 FROM read_csv_auto(
-    'FleetOps_MultiSource_Portfolio/data/silver/ecoachmanager/vehicles.csv',
+    '../FleetOps_MultiSource_Portfolio/data/silver/ecoachmanager/vehicles.csv',
     header = true
 )

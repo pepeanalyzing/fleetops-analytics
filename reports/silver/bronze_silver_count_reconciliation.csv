@@ -1,0 +1,12 @@
+dataset,bronze_records,excluded_duplicates,expected_silver_records,actual_silver_records,variance,status
+ecoachmanager/drivers.csv,75,0,75,75,0,PASS
+ecoachmanager/invoices.csv,1652,0,1652,1652,0,PASS
+ecoachmanager/jobs.csv,1801,1,1800,1800,0,PASS
+ecoachmanager/maintenance_work_orders.csv,501,1,500,500,0,PASS
+ecoachmanager/quotes.csv,1800,0,1800,1800,0,PASS
+ecoachmanager/vehicles.csv,42,0,42,42,0,PASS
+eroad/fuel_transactions.csv,2201,1,2200,2200,0,PASS
+eroad/vehicle_trip_activity.csv,1691,1,1690,1690,0,PASS
+excel/finance_general_ledger.csv,2800,0,2800,2800,0,PASS
+excel/incident_register.csv,120,0,120,120,0,PASS
+excel/monthly_operating_budget.csv,192,0,192,192,0,PASS

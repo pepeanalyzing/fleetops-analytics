@@ -1,0 +1,114 @@
+dataset,column,total_records,non_null_values,null_values,distinct_values,sample_values
+ecoachmanager/drivers.csv,source_file,75,75,0,1,ecoachmanager/drivers.csv | ecoachmanager/drivers.csv | ecoachmanager/drivers.csv
+ecoachmanager/drivers.csv,source_row_number,75,75,0,75,2 | 3 | 4
+ecoachmanager/drivers.csv,driver_id,75,75,0,75,DRV-001 | DRV-002 | DRV-003
+ecoachmanager/drivers.csv,driver_name,75,75,0,75,Driver 001 | Driver 002 | Driver 003
+ecoachmanager/drivers.csv,home_depot,75,75,0,4,Napier | Wellington | Wellington
+ecoachmanager/drivers.csv,employment_type,75,75,0,3,Full-time | Full-time | Casual
+ecoachmanager/drivers.csv,licence_class,75,75,0,2,V | V | P
+ecoachmanager/drivers.csv,driver_status,75,75,0,2,Active | Active | Active
+ecoachmanager/invoices.csv,source_file,1652,1652,0,1,ecoachmanager/invoices.csv | ecoachmanager/invoices.csv | ecoachmanager/invoices.csv
+ecoachmanager/invoices.csv,source_row_number,1652,1652,0,1652,2 | 3 | 4
+ecoachmanager/invoices.csv,invoice_id,1652,1652,0,1652,INV-00001 | INV-00002 | INV-00003
+ecoachmanager/invoices.csv,job_id,1652,1652,0,1652,JOB-00001 | JOB-00002 | JOB-00003
+ecoachmanager/invoices.csv,booking_id,1652,1652,0,1652,BKG-00001 | BKG-00002 | BKG-00003
+ecoachmanager/invoices.csv,invoice_date,1652,1652,0,364,2025-06-28 | 2025-02-15 | 2025-12-11
+ecoachmanager/invoices.csv,customer_id,1652,1652,0,90,CUST-078 | CUST-026 | CUST-053
+ecoachmanager/invoices.csv,invoice_amount_nzd,1652,1652,0,1645,1518.7 | 810.47 | 693.48
+ecoachmanager/invoices.csv,invoice_status,1652,1652,0,3,Paid | Paid | Overdue
+ecoachmanager/jobs.csv,source_file,1800,1800,0,1,ecoachmanager/jobs.csv | ecoachmanager/jobs.csv | ecoachmanager/jobs.csv
+ecoachmanager/jobs.csv,source_row_number,1800,1800,0,1800,2 | 3 | 4
+ecoachmanager/jobs.csv,job_id,1800,1800,0,1800,JOB-00001 | JOB-00002 | JOB-00003
+ecoachmanager/jobs.csv,booking_id,1800,1800,0,1800,BKG-00001 | BKG-00002 | BKG-00003
+ecoachmanager/jobs.csv,customer_id,1800,1800,0,90,CUST-078 | CUST-026 | CUST-053
+ecoachmanager/jobs.csv,service_date,1800,1800,0,365,2025-06-28 | 2025-02-15 | 2025-12-11
+ecoachmanager/jobs.csv,service_type,1800,1800,0,5,Urban Service | Charter | Charter
+ecoachmanager/jobs.csv,depot,1800,1800,0,4,Palmerston North | Palmerston North | Palmerston North
+ecoachmanager/jobs.csv,vehicle_id,1800,1800,0,42,BUS-031 | BUS-003 | BUS-039
+ecoachmanager/jobs.csv,driver_id,1800,1800,0,75,DRV-051 | DRV-034 | DRV-068
+ecoachmanager/jobs.csv,scheduled_start,1800,1800,0,1537,2025-06-28 07:00 | 2025-02-15 07:00 | 2025-12-11 17:00
+ecoachmanager/jobs.csv,scheduled_end,1800,1800,0,1538,2025-06-28 06:00 | 2025-02-15 12:00 | 2025-12-11 09:00
+ecoachmanager/jobs.csv,job_status,1800,1800,0,4,Completed | Completed | Completed
+ecoachmanager/jobs.csv,planned_distance_km,1800,1799,1,1421,266.7 | 188.3 | 115.5
+ecoachmanager/jobs.csv,quoted_revenue_nzd,1800,1800,0,1794,1483.39 | 807.78 | 661.22
+ecoachmanager/maintenance_work_orders.csv,source_file,500,500,0,1,ecoachmanager/maintenance_work_orders.csv | ecoachmanager/maintenance_work_orders.csv | ecoachmanager/maintenance_work_orders.csv
+ecoachmanager/maintenance_work_orders.csv,source_row_number,500,500,0,500,2 | 3 | 4
+ecoachmanager/maintenance_work_orders.csv,work_order_id,500,500,0,500,WO-0001 | WO-0002 | WO-0003
+ecoachmanager/maintenance_work_orders.csv,vehicle_id,500,500,0,42,BUS-036 | BUS-009 | BUS-017
+ecoachmanager/maintenance_work_orders.csv,depot,500,500,0,4,Wellington | Napier | Napier
+ecoachmanager/maintenance_work_orders.csv,opened_date,500,500,0,273,2025-08-23 | 2025-10-18 | 2025-03-25
+ecoachmanager/maintenance_work_orders.csv,closed_date,500,500,0,279,2025-08-27 | 2025-10-24 | 2025-04-01
+ecoachmanager/maintenance_work_orders.csv,maintenance_type,500,500,0,7,Scheduled Service | Tyres | Scheduled Service
+ecoachmanager/maintenance_work_orders.csv,work_order_status,500,500,0,3,Awaiting Parts | Closed | Open
+ecoachmanager/maintenance_work_orders.csv,maintenance_cost_nzd,500,500,0,500,3147.46 | 4709.79 | 2974.75
+ecoachmanager/maintenance_work_orders.csv,downtime_days,500,500,0,8,3 | 2 | 7
+ecoachmanager/maintenance_work_orders.csv,defect_flag,500,500,0,2,No | Yes | No
+ecoachmanager/quotes.csv,source_file,1800,1800,0,1,ecoachmanager/quotes.csv | ecoachmanager/quotes.csv | ecoachmanager/quotes.csv
+ecoachmanager/quotes.csv,source_row_number,1800,1800,0,1800,2 | 3 | 4
+ecoachmanager/quotes.csv,booking_id,1800,1800,0,1800,BKG-00001 | BKG-00002 | BKG-00003
+ecoachmanager/quotes.csv,customer_id,1800,1800,0,90,CUST-078 | CUST-026 | CUST-053
+ecoachmanager/quotes.csv,service_date,1800,1800,0,365,2025-06-28 | 2025-02-15 | 2025-12-11
+ecoachmanager/quotes.csv,service_type,1800,1800,0,5,Urban Service | Charter | Charter
+ecoachmanager/quotes.csv,depot,1800,1800,0,4,Palmerston North | Palmerston North | Palmerston North
+ecoachmanager/quotes.csv,quoted_amount_nzd,1800,1800,0,1794,1483.39 | 807.78 | 661.22
+ecoachmanager/quotes.csv,quote_status,1800,1800,0,3,Pending | Accepted | Accepted
+ecoachmanager/quotes.csv,quote_date,1800,1800,0,377,2025-06-24 | 2025-01-27 | 2025-11-18
+ecoachmanager/vehicles.csv,source_file,42,42,0,1,ecoachmanager/vehicles.csv | ecoachmanager/vehicles.csv | ecoachmanager/vehicles.csv
+ecoachmanager/vehicles.csv,source_row_number,42,42,0,42,2 | 3 | 4
+ecoachmanager/vehicles.csv,vehicle_id,42,42,0,42,BUS-001 | BUS-002 | BUS-003
+ecoachmanager/vehicles.csv,registration,42,42,0,42,NZ1000 | NZ1001 | NZ1002
+ecoachmanager/vehicles.csv,vehicle_type,42,42,0,4,Mini Coach | Mini Coach | Urban Bus
+ecoachmanager/vehicles.csv,make,42,42,0,5,MAN | Scania | Yutong
+ecoachmanager/vehicles.csv,model_year,42,42,0,11,2016 | 2016 | 2016
+ecoachmanager/vehicles.csv,home_depot,42,42,0,4,Napier | Hastings | Palmerston North
+ecoachmanager/vehicles.csv,seats,42,42,0,9,20 | 25 | 53
+ecoachmanager/vehicles.csv,fuel_type,42,42,0,1,Diesel | Diesel | Diesel
+ecoachmanager/vehicles.csv,status,42,42,0,2,Active | Active | Active
+eroad/fuel_transactions.csv,source_file,2200,2200,0,1,eroad/fuel_transactions.csv | eroad/fuel_transactions.csv | eroad/fuel_transactions.csv
+eroad/fuel_transactions.csv,source_row_number,2200,2200,0,2200,2 | 3 | 4
+eroad/fuel_transactions.csv,fuel_transaction_id,2200,2200,0,2200,FUEL-00001 | FUEL-00002 | FUEL-00003
+eroad/fuel_transactions.csv,vehicle_id,2200,2200,0,42,BUS-031 | BUS-042 | BUS-042
+eroad/fuel_transactions.csv,transaction_datetime,2200,2200,0,1869,2025-04-28 19:00 | 2025-10-16 17:00 | 2025-06-09 21:00
+eroad/fuel_transactions.csv,depot,2200,2200,0,4,Palmerston North | Hastings | Hastings
+eroad/fuel_transactions.csv,litres,2200,2199,1,2080,228.63 | 93.65 | 40.36
+eroad/fuel_transactions.csv,price_per_litre_nzd,2200,2200,0,492,2.087 | 1.96 | 2.027
+eroad/fuel_transactions.csv,fuel_cost_nzd,2200,2200,0,2136,477.18 | 183.53 | 81.83
+eroad/fuel_transactions.csv,odometer_km,2200,2200,0,2192,53930 | 365228 | 461048
+eroad/vehicle_trip_activity.csv,source_file,1690,1690,0,1,eroad/vehicle_trip_activity.csv | eroad/vehicle_trip_activity.csv | eroad/vehicle_trip_activity.csv
+eroad/vehicle_trip_activity.csv,source_row_number,1690,1690,0,1690,2 | 3 | 4
+eroad/vehicle_trip_activity.csv,eroad_trip_id,1690,1690,0,1690,ER-00001 | ER-00002 | ER-00003
+eroad/vehicle_trip_activity.csv,vehicle_id,1690,1690,0,42,BUS-031 | BUS-003 | BUS-039
+eroad/vehicle_trip_activity.csv,trip_date,1690,1690,0,364,2025-06-28 | 2025-02-15 | 2025-12-11
+eroad/vehicle_trip_activity.csv,start_time,1690,1690,0,1466,2025-06-28 07:00 | 2025-02-15 07:00 | 2025-12-11 17:00
+eroad/vehicle_trip_activity.csv,end_time,1690,1530,160,1343,2025-06-28 06:00 | 2025-02-15 12:00 | 2025-12-11 09:00
+eroad/vehicle_trip_activity.csv,depot,1690,1690,0,5,Palmerston North | Palmerston North | Palmerston North
+eroad/vehicle_trip_activity.csv,linked_job_reference,1690,1259,431,1259,JOB-00001 | JOB-00002 | JOB-00003
+eroad/vehicle_trip_activity.csv,distance_km,1690,1689,1,1390,288.8 | 203.2 | 100.4
+eroad/vehicle_trip_activity.csv,engine_hours,1690,1690,0,772,6.5 | 5.22 | 1.86
+eroad/vehicle_trip_activity.csv,idle_minutes,1690,1690,0,113,21 | 31 | 47
+eroad/vehicle_trip_activity.csv,trip_category,1690,1690,0,6,Urban Service | Charter | Charter
+excel/finance_general_ledger.csv,source_file,2800,2800,0,1,excel/finance_general_ledger.csv | excel/finance_general_ledger.csv | excel/finance_general_ledger.csv
+excel/finance_general_ledger.csv,source_row_number,2800,2800,0,2800,2 | 3 | 4
+excel/finance_general_ledger.csv,ledger_transaction_id,2800,2800,0,2800,GL-000001 | GL-000002 | GL-000003
+excel/finance_general_ledger.csv,transaction_date,2800,2800,0,365,2025-10-21 | 2025-03-15 | 2025-12-26
+excel/finance_general_ledger.csv,depot,2800,2800,0,4,Wellington | Napier | Napier
+excel/finance_general_ledger.csv,cost_category,2800,2800,0,4,Fuel | Fuel | Fuel
+excel/finance_general_ledger.csv,reference,2800,2800,0,2800,FUEL-00980 | FUEL-01207 | FUEL-01241
+excel/finance_general_ledger.csv,amount_nzd,2800,2800,0,2763,164.06 | 204.42 | 123.15
+excel/finance_general_ledger.csv,source_system,2800,2800,0,1,Finance Export | Finance Export | Finance Export
+excel/incident_register.csv,source_file,120,120,0,1,excel/incident_register.csv | excel/incident_register.csv | excel/incident_register.csv
+excel/incident_register.csv,source_row_number,120,120,0,120,2 | 3 | 4
+excel/incident_register.csv,incident_id,120,120,0,120,INC-0001 | INC-0002 | INC-0003
+excel/incident_register.csv,incident_date,120,120,0,106,2025-02-25 | 2025-07-16 | 2025-12-09
+excel/incident_register.csv,vehicle_id,120,120,0,39,BUS-023 | BUS-041 | BUS-027
+excel/incident_register.csv,depot,120,120,0,4,Palmerston North | Napier | Palmerston North
+excel/incident_register.csv,incident_category,120,120,0,5,Health and Safety | Vehicle Damage | Health and Safety
+excel/incident_register.csv,severity,120,120,0,3,Low | Medium | Low
+excel/incident_register.csv,lost_time_flag,120,120,0,2,No | No | No
+excel/incident_register.csv,resolution_status,120,120,0,3,Under Review | Open | Closed
+excel/monthly_operating_budget.csv,source_file,192,192,0,1,excel/monthly_operating_budget.csv | excel/monthly_operating_budget.csv | excel/monthly_operating_budget.csv
+excel/monthly_operating_budget.csv,source_row_number,192,192,0,192,2 | 3 | 4
+excel/monthly_operating_budget.csv,period_month,192,192,0,12,2025-01-01 | 2025-01-01 | 2025-01-01
+excel/monthly_operating_budget.csv,depot,192,192,0,4,Napier | Napier | Napier
+excel/monthly_operating_budget.csv,cost_category,192,192,0,4,Fuel | Maintenance | Driver Labour
+excel/monthly_operating_budget.csv,budget_nzd,192,192,0,192,18150.17 | 12219.37 | 45253.76

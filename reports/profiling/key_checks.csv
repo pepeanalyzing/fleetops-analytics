@@ -1,0 +1,12 @@
+source_file,key,duplicate_key_rows,null_key_rows,status
+ecoachmanager/drivers.csv,driver_id,0,0,CHECKED
+ecoachmanager/invoices.csv,invoice_id,0,0,CHECKED
+ecoachmanager/jobs.csv,job_id,2,0,CHECKED
+ecoachmanager/maintenance_work_orders.csv,work_order_id,2,0,CHECKED
+ecoachmanager/quotes.csv,booking_id,0,0,CHECKED
+ecoachmanager/vehicles.csv,vehicle_id,0,0,CHECKED
+eroad/fuel_transactions.csv,fuel_transaction_id,2,0,CHECKED
+eroad/vehicle_trip_activity.csv,eroad_trip_id,2,0,CHECKED
+excel/finance_general_ledger.csv,ledger_transaction_id,0,0,CHECKED
+excel/incident_register.csv,incident_id,0,0,CHECKED
+excel/monthly_operating_budget.csv,period_month + depot + cost_category,0,0,CHECKED

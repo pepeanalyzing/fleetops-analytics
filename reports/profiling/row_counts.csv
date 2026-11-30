@@ -1,0 +1,12 @@
+source_file,rows,columns,load_status,error
+ecoachmanager/drivers.csv,75,6,OK,
+ecoachmanager/invoices.csv,1652,7,OK,
+ecoachmanager/jobs.csv,1801,13,OK,
+ecoachmanager/maintenance_work_orders.csv,501,10,OK,
+ecoachmanager/quotes.csv,1800,8,OK,
+ecoachmanager/vehicles.csv,42,9,OK,
+eroad/fuel_transactions.csv,2201,8,OK,
+eroad/vehicle_trip_activity.csv,1691,11,OK,
+excel/finance_general_ledger.csv,2800,7,OK,
+excel/incident_register.csv,120,8,OK,
+excel/monthly_operating_budget.csv,192,4,OK,

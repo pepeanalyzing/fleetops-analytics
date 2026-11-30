@@ -1,0 +1,12 @@
+dataset,primary_key,total_records,missing_keys,duplicate_key_records,status
+Drivers,driver_id,75,0,0,PASS
+Invoices,invoice_id,1652,0,0,PASS
+Jobs,job_id,1800,0,0,PASS
+Maintenance,work_order_id,500,0,0,PASS
+Quotes,booking_id,1800,0,0,PASS
+Vehicles,vehicle_id,42,0,0,PASS
+Fuel,fuel_transaction_id,2200,0,0,PASS
+EROAD Trips,eroad_trip_id,1690,0,0,PASS
+Finance GL,ledger_transaction_id,2800,0,0,PASS
+Incidents,incident_id,120,0,0,PASS
+Operating Budget,period_month + depot + cost_category,192,0,0,PASS

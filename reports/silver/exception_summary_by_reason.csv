@@ -1,0 +1,7 @@
+reason,exception_count
+Scheduled end time precedes scheduled start time; source-data anomaly. Retain original timestamps and investigate.,679
+Missing fuel litres; exclude from volume and unit-cost calculations until resolved.,1
+Missing planned distance; investigate source job record.,1
+Missing trip distance; exclude from distance-based calculations until resolved.,1
+Negative maintenance cost requires investigation; do not treat as ordinary spend.,1
+"Value appears to be a region, not a canonical depot; resolve using vehicle master.",1

@@ -1,0 +1,12 @@
+source_file,exact_duplicate_rows
+ecoachmanager/drivers.csv,0
+ecoachmanager/invoices.csv,0
+ecoachmanager/jobs.csv,1
+ecoachmanager/maintenance_work_orders.csv,1
+ecoachmanager/quotes.csv,0
+ecoachmanager/vehicles.csv,0
+eroad/fuel_transactions.csv,1
+eroad/vehicle_trip_activity.csv,1
+excel/finance_general_ledger.csv,0
+excel/incident_register.csv,0
+excel/monthly_operating_budget.csv,0

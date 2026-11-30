@@ -1,0 +1,12 @@
+table_name,expected_rows,actual_rows,variance,status
+vehicles,42,42,0,PASS
+drivers,75,75,0,PASS
+jobs,1800,1800,0,PASS
+invoices,1652,1652,0,PASS
+quotes,1800,1800,0,PASS
+maintenance_work_orders,500,500,0,PASS
+fuel_transactions,2200,2200,0,PASS
+vehicle_trip_activity,1690,1690,0,PASS
+finance_general_ledger,2800,2800,0,PASS
+incident_register,120,120,0,PASS
+monthly_operating_budget,192,192,0,PASS

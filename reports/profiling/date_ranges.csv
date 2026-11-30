@@ -1,0 +1,14 @@
+source_file,column,nonblank_values,unparseable_values,min_date,max_date
+ecoachmanager/invoices.csv,invoice_date,1652,0,2025-01-01 00:00:00,2025-12-31 00:00:00
+ecoachmanager/jobs.csv,service_date,1801,0,2025-01-01 00:00:00,2025-12-31 00:00:00
+ecoachmanager/maintenance_work_orders.csv,opened_date,501,0,2025-01-01 00:00:00,2025-12-31 00:00:00
+ecoachmanager/maintenance_work_orders.csv,closed_date,501,0,2025-01-02 00:00:00,2026-01-08 00:00:00
+ecoachmanager/quotes.csv,service_date,1800,0,2025-01-01 00:00:00,2025-12-31 00:00:00
+ecoachmanager/quotes.csv,quote_date,1800,0,2024-12-02 00:00:00,2025-12-24 00:00:00
+eroad/fuel_transactions.csv,transaction_datetime,2201,0,2025-01-01 05:00:00,2025-12-31 19:00:00
+eroad/vehicle_trip_activity.csv,trip_date,1691,0,2025-01-01 00:00:00,2025-12-31 00:00:00
+eroad/vehicle_trip_activity.csv,start_time,1691,0,2025-01-01 06:00:00,2025-12-31 16:00:00
+eroad/vehicle_trip_activity.csv,end_time,1531,0,2025-01-01 12:00:00,2025-12-31 17:00:00
+excel/finance_general_ledger.csv,transaction_date,2800,0,2025-01-01 00:00:00,2025-12-31 00:00:00
+excel/incident_register.csv,incident_date,120,0,2025-01-01 00:00:00,2025-12-29 00:00:00
+excel/monthly_operating_budget.csv,period_month,192,0,2025-01-01 00:00:00,2025-12-01 00:00:00

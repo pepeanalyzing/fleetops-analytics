@@ -1,0 +1,7 @@
+source,target,relationship,source_records_checked,unmatched_records,status
+Jobs,Vehicles,vehicle_id -> vehicle_id,1800,0,PASS
+Jobs,Drivers,driver_id -> driver_id,1800,0,PASS
+Invoices,Jobs,job_id -> job_id,1652,0,PASS
+EROAD Trips,Vehicles,vehicle_id -> vehicle_id,1690,0,PASS
+Maintenance,Vehicles,vehicle_id -> vehicle_id,500,0,PASS
+Fuel,Vehicles,vehicle_id -> vehicle_id,2200,0,PASS

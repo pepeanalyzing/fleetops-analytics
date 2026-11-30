@@ -1,0 +1,7 @@
+dataset,field,exception_count,issue,disposition,business_impact,resolution_status
+Jobs,scheduled_end,679,Scheduled end time precedes scheduled start time.,Retain original timestamps; investigate source anomaly. Do not calculate reliable scheduled durations from affected records.,"May distort scheduled duration, operational efficiency and punctuality analysis.",Open
+Jobs,planned_distance_km,1,Missing planned distance.,Retain record; exclude from calculations requiring planned distance until resolved.,May affect planned-versus-actual distance comparisons.,Open
+Fuel Transactions,litres,1,Missing fuel litres.,Retain record; exclude from fuel-volume and unit-cost calculations until resolved.,May affect fuel consumption and cost-per-litre analysis.,Open
+Vehicle Trip Activity,distance_km,1,Missing trip distance.,Retain record; exclude from distance-based calculations until resolved.,May affect fleet distance and vehicle utilisation analysis.,Open
+Maintenance Work Orders,maintenance_cost_nzd,1,Negative maintenance cost of NZD -450.,Retain and investigate; do not automatically classify as ordinary maintenance expenditure.,May affect maintenance expenditure and financial reporting.,Open
+Vehicle Trip Activity,depot,1,Hawkes Bay appears to be a region rather than a canonical depot.,Retain original value; investigate and resolve using the vehicle master.,May affect depot-level fleet and operational reporting.,Open

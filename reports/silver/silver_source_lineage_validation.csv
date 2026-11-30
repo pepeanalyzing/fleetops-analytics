@@ -1,0 +1,12 @@
+dataset,silver_records,missing_lineage,invalid_row_numbers,missing_bronze_files,out_of_range_rows,mismatched_records,duplicate_lineage,status
+ecoachmanager\drivers.csv,75,0,0,0,0,0,0,PASS
+ecoachmanager\invoices.csv,1652,0,0,0,0,0,0,PASS
+ecoachmanager\jobs.csv,1800,0,0,0,0,0,0,PASS
+ecoachmanager\maintenance_work_orders.csv,500,0,0,0,0,0,0,PASS
+ecoachmanager\quotes.csv,1800,0,0,0,0,0,0,PASS
+ecoachmanager\vehicles.csv,42,0,0,0,0,0,0,PASS
+eroad\fuel_transactions.csv,2200,0,0,0,0,0,0,PASS
+eroad\vehicle_trip_activity.csv,1690,0,0,0,0,0,0,PASS
+excel\finance_general_ledger.csv,2800,0,0,0,0,0,0,PASS
+excel\incident_register.csv,120,0,0,0,0,0,0,PASS
+excel\monthly_operating_budget.csv,192,0,0,0,0,0,0,PASS
